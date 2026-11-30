@@ -99,7 +99,12 @@ export default function Footer({ onPageChange }: FooterProps) {
               </li>
               <li>
                 <PageLink page="industry-dentists" onNavigate={() => handleLinkClick('industry-dentists')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  For dentists and clinics
+                  For dentists
+                </PageLink>
+              </li>
+              <li>
+                <PageLink page="industry-doctors" onNavigate={() => handleLinkClick('industry-doctors')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
+                  For doctors and clinics
                 </PageLink>
               </li>
               <li>
@@ -115,6 +120,11 @@ export default function Footer({ onPageChange }: FooterProps) {
               <li>
                 <PageLink page="industry-textile" onNavigate={() => handleLinkClick('industry-textile')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
                   For textile businesses
+                </PageLink>
+              </li>
+              <li>
+                <PageLink page="industry-real-estate" onNavigate={() => handleLinkClick('industry-real-estate')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
+                  For builders and real estate
                 </PageLink>
               </li>
               <li>

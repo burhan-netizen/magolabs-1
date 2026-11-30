@@ -1,6 +1,7 @@
 import { PageId } from '../types';
+import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate';
 
 export interface Industry {
   id: IndustryId;
@@ -16,7 +17,15 @@ export interface Industry {
   /** Case study ids from src/data/caseStudies.ts. The first one leads. */
   caseIds: string[];
   faqs: { question: string; answer: string }[];
+  /** Local search section: plain words on website design and SEO for this industry in Surat. */
+  local?: { heading: string; paragraphs: string[] };
 }
+
+const LAUNCH = getPackage('launch');
+const GROWTH = getPackage('growth');
+
+const COST_ANSWER = (what: string) =>
+  `Our website packages start from ${LAUNCH.inrLabel} for a ${what} with up to 5 pages, live in ${LAUNCH.days} days. Most businesses that want enquiries from Google choose Growth, from ${GROWTH.inrLabel}. Every package includes hosting, a CMS and a year of support, with no monthly fees.`;
 
 const TIMELINE_ANSWER =
   'It depends on the package. A Launch website is live in 5 days, Growth in 14 days and Scale in 21 days.';
@@ -24,12 +33,12 @@ const TIMELINE_ANSWER =
 export const INDUSTRIES: Industry[] = [
   {
     id: 'industry-dentists',
-    label: 'Dentists and clinics',
-    eyebrow: 'Websites for dentists and clinics',
+    label: 'Dentists',
+    eyebrow: 'Dentist website design and SEO in Surat',
     headline: 'New patients look you up',
     headlineMark: 'before they book.',
     intro:
-      'A clinic website has two jobs: show a new patient why they can trust you, and make booking easy. We design and build that from scratch.',
+      'A dental clinic website has two jobs: show a new patient why they can trust you, and make booking easy. We design and build websites for dentists in Surat from scratch, with the SEO that helps nearby patients find you.',
     problems: [
       { title: 'Your experience is invisible online.', desc: 'Years of practice mean little to a new patient if there is nothing to find when they search for you.' },
       { title: 'Booking takes too many steps.', desc: 'If a patient has to hunt for your number, they book with the clinic that made it easy.' },
@@ -47,17 +56,27 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       { question: 'Can patients book appointments on the website?', answer: 'Yes. We build a booking flow into the site, along with click-to-call and WhatsApp, so a patient can reach you in one tap.' },
       { question: 'Will my clinic show up on Google Maps?', answer: 'We set up local SEO on the website, and we can set up and manage your Google Business Profile too. Nobody can honestly promise a specific position, but together they give you the best chance.' },
+      { question: 'How much does a dentist website cost in Surat?', answer: COST_ANSWER('dental clinic website') },
+      { question: 'Do you do SEO for dentists in Surat?', answer: 'Yes. We build the website for local search from day one: a page for each treatment, your area named the way patients search, fast pages and clinic schema. Our SEO service and Google Business Profile setup take it further.' },
       { question: 'How long does a clinic website take?', answer: TIMELINE_ANSWER },
     ],
+    local: {
+      heading: 'Website design and SEO for dentists in Surat',
+      paragraphs: [
+        'When someone in Adajan, Vesu or Varachha searches for a dentist, Google shows them the clinics it trusts most: the ones with a clear website, a complete Google Business Profile and real reviews. A dental website built for that search is how a good clinic gets the patients it deserves.',
+        'We build each dentist website around the treatments patients search for, like root canal, implants, braces and teeth whitening, with a page for each one, your clinic timings, a map and booking in one tap. Then we set up SEO and your Google Business Profile so the website and your Maps listing work together.',
+        'One dental clinic we built for went from 25 to 58 patients a day within two months of launch. Results depend on the clinic, but the method is the same: be easy to find, easy to trust and easy to book.',
+      ],
+    },
   },
   {
     id: 'industry-ca-firms',
     label: 'CA firms',
-    eyebrow: 'Websites for chartered accountants',
+    eyebrow: 'CA website design and SEO in Surat',
     headline: 'Clients check your firm online',
     headlineMark: 'before they call.',
     intro:
-      'Even a referred client looks you up first. We build clean, trust-focused websites that make it easy to understand your services and get in touch.',
+      'Even a referred client looks you up first. We build clean, trust-focused websites for CA firms in Surat that make it easy to understand your services and get in touch.',
     problems: [
       { title: 'No website means no way to check.', desc: 'A prospective client who cannot find your firm online has nothing to confirm you are the right choice.' },
       { title: 'An outdated site works against you.', desc: 'It signals the opposite of what a client wants from the firm handling their accounts.' },
@@ -75,8 +94,19 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       { question: 'Our firm has never had a website. Where do we start?', answer: 'Ask for a free website plan. Darshan Galani & Co. started with no website at all, and signed 34 new clients within three months of launch.' },
       { question: 'We already have a website. Can you rebuild it?', answer: 'Yes. Two of the CA firms we work with came to us with an existing website that was not bringing enquiries, and we rebuilt both from scratch.' },
+      { question: 'How much does a CA firm website cost in Surat?', answer: COST_ANSWER('CA firm website') },
+      { question: 'Does the website follow ICAI guidelines?', answer: 'We write CA firm websites to keep to the ICAI guidelines on websites: factual information about the firm, its partners and its services, with no solicitation or claims of being the best. Your firm stays responsible for the final content, so we take you through it before launch.' },
+      { question: 'Do you do SEO for CA firms in Surat?', answer: 'Yes. People search for a CA for GST, income tax, audit or company registration in their area. We build a page for each service you offer and set up local SEO and your Google Business Profile so your firm shows up for those searches.' },
       { question: 'How long does a website for a CA firm take?', answer: TIMELINE_ANSWER },
     ],
+    local: {
+      heading: 'Website design and SEO for CA firms in Surat',
+      paragraphs: [
+        'Business owners in Surat search for a CA for GST registration, income tax returns, audits and company formation. A CA website that explains each of these clearly, in plain words, is what turns that search into a call to your firm.',
+        'We design CA websites with a page for each area of practice, partner profiles and credentials, and an enquiry form and WhatsApp that reach you directly. SEO and your Google Business Profile help your firm show up when someone nearby searches.',
+        'Darshan Galani & Co. had no website at all. Within three months of launching the one we built, the firm signed 34 new clients.',
+      ],
+    },
   },
   {
     id: 'industry-manufacturers',
@@ -109,7 +139,7 @@ export const INDUSTRIES: Industry[] = [
   {
     id: 'industry-textile',
     label: 'Textile businesses',
-    eyebrow: 'Websites for textile businesses',
+    eyebrow: 'Textile website design and SEO in Surat',
     headline: 'Buyers check your mill online',
     headlineMark: 'before they place an order.',
     intro:
@@ -132,8 +162,18 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can our team update the website without a developer?', answer: 'Yes. For Prabhakar Processors, a Surat dyeing and printing mill, we built a custom admin panel so their team manages content on their own.' },
       { question: 'Can the website show our full range of fabrics and processes?', answer: 'Yes. We plan a clear page for each range or process, with photos and specifications, so a buyer understands what you do before they call.' },
       { question: 'Do you work with textile traders as well as mills?', answer: 'Yes. Mills, processors, manufacturers and traders all need the same thing from a website: to look as established online as they are in the market, and to make enquiries easy.' },
+      { question: 'How much does a textile website cost in Surat?', answer: COST_ANSWER('textile business website') },
+      { question: 'Do you do SEO for textile businesses?', answer: 'Yes. Buyers search for the fabric, the process and the city, like rayon fabric manufacturer Surat or digital printing mill Surat. We build pages around those searches so the right buyers find you, not just people who already know your name.' },
       { question: 'How long does a textile business website take?', answer: TIMELINE_ANSWER },
     ],
+    local: {
+      heading: 'Website design and SEO for textile businesses in Surat',
+      paragraphs: [
+        'Surat is the textile capital of India, and buyers know it. When a garment brand, wholesaler or exporter looks for a new supplier, they search for the fabric or process and the city, then compare the mills and traders whose websites answer their questions.',
+        'We build textile websites with a page for each fabric, process or product range, your capacity, machinery and certifications up front, and enquiry forms and WhatsApp that reach your sales team. SEO makes sure those pages show up for the searches buyers actually make.',
+        'Your team keeps it current through a simple admin panel, so new products and photos go live without a developer.',
+      ],
+    },
   },
   {
     id: 'industry-consultants',
@@ -192,6 +232,81 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can the page take payments and deliver the product?', answer: 'Yes. We set up checkout and instant delivery, so a buyer can pay and receive the product in one step.' },
       { question: 'How long does a sales page take?', answer: TIMELINE_ANSWER },
     ],
+  },
+  {
+    id: 'industry-doctors',
+    label: 'Doctors and clinics',
+    eyebrow: 'Doctor and clinic website design and SEO in Surat',
+    headline: 'Patients search for a doctor',
+    headlineMark: 'before they visit.',
+    intro:
+      'Most patients now look up a doctor online before the first visit. We design and build websites for doctors, clinics and hospitals in Surat that show your qualifications clearly and make an appointment one tap away.',
+    problems: [
+      { title: 'Patients cannot check your credentials.', desc: 'Your qualifications and years of practice reassure a new patient, but only if they can find them.' },
+      { title: 'Your timings and location are hard to find.', desc: 'A patient who cannot quickly see when you are available and how to reach you calls another clinic.' },
+      { title: 'Nearby patients find other doctors first.', desc: 'People search for a specialist near them. If your clinic does not show up, you are not considered.' },
+    ],
+    builds: [
+      'Appointment booking, click-to-call and WhatsApp',
+      'Doctor profiles with qualifications and registration',
+      'A clear page for each specialty and treatment',
+      'Clinic timings, location and Google Maps',
+      'Local SEO and Google Business Profile setup',
+      'Fast, mobile-first pages for patients on their phones',
+    ],
+    caseIds: ['drmihirshah'],
+    faqs: [
+      { question: 'Does the website follow NMC rules on advertising?', answer: 'We keep doctor and clinic websites factual, as the NMC conduct rules expect: qualifications, registration, specialties, timings and how to reach you, with no exaggerated claims or guaranteed results. You stay responsible for the final content, so we take you through it before launch.' },
+      { question: 'How much does a doctor or clinic website cost in Surat?', answer: COST_ANSWER('clinic website') },
+      { question: 'Do you do SEO for doctors in Surat?', answer: 'Yes. Patients search for a specialty and an area, like skin specialist in Vesu or orthopaedic doctor in Adajan. We build pages around those searches and set up your Google Business Profile so your clinic shows up.' },
+      { question: 'How long does a clinic website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for doctors in Surat',
+      paragraphs: [
+        'Whether you run a single clinic or a multispeciality hospital, patients in Surat compare doctors on Google before they book. A clear doctor website, with your qualifications, specialties, timings and location, is often what decides which clinic they call.',
+        'We build clinic and hospital websites with a page for each specialty and treatment, doctor profiles, booking in one tap and Google Maps. Then we set up local SEO and your Google Business Profile so nearby patients find you first.',
+        'We work with general physicians, specialists, skin and hair clinics, physiotherapists, eye and IVF centres, and multispeciality hospitals.',
+      ],
+    },
+  },
+  {
+    id: 'industry-real-estate',
+    label: 'Builders and real estate',
+    eyebrow: 'Builder and real estate website design in Surat',
+    headline: 'Home buyers shortlist projects',
+    headlineMark: 'before they visit a site.',
+    intro:
+      'Buyers in Surat compare projects online long before they visit a sample flat. We design and build websites for builders, developers and real estate agents that present each project properly and turn visitors into site visits.',
+    problems: [
+      { title: 'Your projects live only in brochures and WhatsApp.', desc: 'A buyer who searches for your project and finds nothing official starts to doubt it.' },
+      { title: 'Buyers cannot find the details they need.', desc: 'Floor plans, amenities, location and RERA details scattered across PDFs make buyers give up.' },
+      { title: 'Portal leads are shared with everyone.', desc: 'Leads from property portals go to several builders at once. Enquiries from your own website come to you alone.' },
+    ],
+    builds: [
+      'A page for each project with plans and amenities',
+      'RERA registration details shown on every project',
+      'Site visit booking, click-to-call and WhatsApp',
+      'Location maps and nearby landmarks',
+      'Brochure downloads that capture the enquiry',
+      'Admin panel to add projects and update availability',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Will the website show RERA details for our projects?', answer: 'Yes. The RERA Act asks for the project registration number and the authority website address in project advertising, so we show both on every project page. You confirm the details before launch.' },
+      { question: 'Can we add new projects ourselves?', answer: 'Yes. We build an admin panel so your team can add a new project, update plans and mark units as sold without a developer.' },
+      { question: 'How much does a builder or real estate website cost in Surat?', answer: COST_ANSWER('real estate website') },
+      { question: 'Do you do SEO for builders and real estate in Surat?', answer: 'Yes. Buyers search for the area and the home they want, like 3 BHK flats in Vesu or new projects in Pal. We build project and location pages around those searches and set up your Google Business Profile.' },
+      { question: 'How long does a real estate website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for builders and real estate in Surat',
+      paragraphs: [
+        'From Vesu and Pal to Adajan and Dumas Road, Surat buyers research projects on Google and property portals before they visit. A builder website that shows each project clearly, with plans, amenities, location and RERA details, earns their trust before your sales team meets them.',
+        'We build real estate websites for builders, developers and agents: project pages, site visit booking, brochure downloads that capture the enquiry, and an admin panel to keep availability current. SEO and your Google Business Profile help buyers find your projects by area.',
+        'Every enquiry from your own website is yours alone, not shared with other builders on a portal.',
+      ],
+    },
   },
 ];
 

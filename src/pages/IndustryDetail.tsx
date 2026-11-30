@@ -17,6 +17,7 @@ const INDUSTRY_REVIEWS: Partial<Record<string, string[]>> = {
   'industry-ca-firms': ['darshan-galani', 'manish-khandelwal', 'jay-mehta'],
   'industry-manufacturers': ['smit-antala', 'manav-shah'],
   'industry-consultants': ['denish-dalal', 'juhi-bais'],
+  'industry-doctors': ['mihir-shah'],
 };
 
 interface IndustryDetailProps {
@@ -158,6 +159,30 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
         </div>
       </section>
 
+      {/* Local search: website design and SEO for this industry in Surat */}
+      {industry.local && (
+        <section id="industry-local" className="py-20 bg-white font-sans">
+          <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 space-y-5">
+            <span className="eyebrow">In Surat</span>
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900 leading-tight">{industry.local.heading}</h2>
+            {industry.local.paragraphs.map((text) => (
+              <p key={text} className="text-neutral-600 text-base sm:text-lg leading-relaxed">{text}</p>
+            ))}
+            <div className="flex flex-wrap gap-x-6 gap-y-2 pt-2 text-sm font-semibold">
+              <PageLink page="service-web-design" onNavigate={() => navigateTo('service-web-design')} className="inline-flex items-center gap-1.5 text-neutral-900 hover:text-brand-deep transition-colors cursor-pointer">
+                Website design <ArrowRight className="h-3.5 w-3.5" />
+              </PageLink>
+              <PageLink page="service-seo" onNavigate={() => navigateTo('service-seo')} className="inline-flex items-center gap-1.5 text-neutral-900 hover:text-brand-deep transition-colors cursor-pointer">
+                SEO <ArrowRight className="h-3.5 w-3.5" />
+              </PageLink>
+              <PageLink page="service-gbp" onNavigate={() => navigateTo('service-gbp')} className="inline-flex items-center gap-1.5 text-neutral-900 hover:text-brand-deep transition-colors cursor-pointer">
+                Google Business Profile <ArrowRight className="h-3.5 w-3.5" />
+              </PageLink>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* What we build */}
       <section id="industry-builds" className="py-20 bg-neutral-50 font-sans">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -186,6 +211,7 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
       </section>
 
       {/* Work in this industry */}
+      {cases.length > 0 && (
       <section id="industry-work" className="py-20 bg-neutral-50 font-sans">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12 space-y-4">
@@ -224,6 +250,7 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
           </div>
         </div>
       </section>
+      )}
 
       {/* Clients in this industry, in their own words */}
       {INDUSTRY_REVIEWS[industry.id] && (

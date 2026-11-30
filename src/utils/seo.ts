@@ -170,18 +170,18 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     twitterCard: 'summary_large_image'
   },
   'industry-dentists': {
-    title: 'Website Design for Dentists & Clinics | Mago Labs',
-    description: 'Websites for dentists and clinics with appointment booking and local SEO. One clinic went from 25 to 58 patients a day within two months of launch.',
-    ogTitle: 'Websites for Dentists & Clinics | Mago Labs',
+    title: 'Dentist Website Design & SEO in Surat | Mago Labs',
+    description: 'Dentist website design and SEO in Surat: appointment booking, treatment pages and local SEO. One clinic went from 25 to 58 patients a day in two months.',
+    ogTitle: 'Dentist Website Design & SEO in Surat | Mago Labs',
     ogDescription: 'A clinic website that shows your experience and makes booking easy.',
     ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
   'industry-ca-firms': {
-    title: 'Website Design for CA Firms & Accountants | Mago Labs',
-    description: 'Clean, trust-focused websites for chartered accountancy firms. One firm signed 34 new clients within three months of launching its first website.',
-    ogTitle: 'Websites for CA Firms | Mago Labs',
+    title: 'CA Website Design & SEO in Surat | Mago Labs',
+    description: 'Website design and SEO for CA firms in Surat. Trust-focused sites with a page per service. One firm signed 34 new clients within three months of launch.',
+    ogTitle: 'CA Website Design & SEO in Surat | Mago Labs',
     ogDescription: 'A website that lets prospective clients check your firm before they call.',
     ogImage: 'https://www.magolabs.in/og-image-ca-firms.jpg',
     ogType: 'website',
@@ -197,9 +197,9 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     twitterCard: 'summary_large_image'
   },
   'industry-textile': {
-    title: 'Website Design for Textile Businesses in Surat | Mago Labs',
-    description: 'Websites for textile mills, processors, manufacturers and traders: product ranges, capacity, enquiry forms and an admin panel your team can update.',
-    ogTitle: 'Websites for Textile Businesses | Mago Labs',
+    title: 'Textile Website Design & SEO in Surat | Mago Labs',
+    description: 'Website design and SEO for textile mills, processors and traders in Surat: product ranges, capacity, enquiry forms and an admin panel your team can update.',
+    ogTitle: 'Textile Website Design & SEO in Surat | Mago Labs',
     ogDescription: 'A website that shows buyers the real scale of your textile business.',
     ogImage: 'https://www.magolabs.in/og-image-manufacturers.jpg',
     ogType: 'website',
@@ -220,6 +220,24 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogTitle: 'Sales Pages for Digital Products | Mago Labs',
     ogDescription: 'A sales page that explains, earns trust and takes the order on its own.',
     ogImage: 'https://www.magolabs.in/og-image-copywriting.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-doctors': {
+    title: 'Doctor & Clinic Website Design in Surat | Mago Labs',
+    description: 'Website design and SEO for doctors, clinics and hospitals in Surat: doctor profiles, specialty pages, appointment booking and Google Maps setup.',
+    ogTitle: 'Doctor & Clinic Website Design in Surat | Mago Labs',
+    ogDescription: 'A clinic website that shows your qualifications and makes booking easy.',
+    ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-real-estate': {
+    title: 'Builder & Real Estate Website Design in Surat | Mago Labs',
+    description: 'Website design and SEO for builders, developers and real estate agents in Surat: project pages, RERA details, site visit booking and brochure enquiries.',
+    ogTitle: 'Builder & Real Estate Website Design in Surat | Mago Labs',
+    ogDescription: 'A website that presents every project properly and books site visits.',
+    ogImage: 'https://www.magolabs.in/og-image-services.jpg',
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },

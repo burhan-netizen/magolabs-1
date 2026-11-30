@@ -28,6 +28,8 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-textile': '/industries/textile',
   'industry-consultants': '/industries/consultants',
   'industry-digital-products': '/industries/digital-products',
+  'industry-doctors': '/industries/doctors',
+  'industry-real-estate': '/industries/real-estate',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',

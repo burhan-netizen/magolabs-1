@@ -19,6 +19,8 @@ export type PageId =
   | 'industry-textile'
   | 'industry-consultants'
   | 'industry-digital-products'
+  | 'industry-doctors'
+  | 'industry-real-estate'
   | 'insights'
   | 'insights-detail'
   | 'contact'
