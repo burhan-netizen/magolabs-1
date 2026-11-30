@@ -1,6 +1,6 @@
 # Mago Labs
 
-> Mago Labs is a founder-led website design and development studio in Surat, Gujarat, India. It builds custom, hand-coded websites for clinics, chartered accountancy firms, manufacturers and other small businesses, designed to turn visitors into enquiries. Clients work directly with the founder, Burhan Kapasi.
+> Mago Labs is a founder-led website design and development studio in Surat, Gujarat, India. It builds custom, hand-coded websites for clinics, dentists, chartered accountancy firms, textile businesses, builders, manufacturers and other small businesses, designed to turn visitors into enquiries. Clients work directly with the founder, Burhan Kapasi.
 
 Key facts:
 
@@ -8,6 +8,7 @@ Key facts:
 - Four website packages with fixed quotes. One-off price, no monthly fees, free hosting for life, an easy-edit CMS, 2 revision rounds and 1 year of free support in every package. Starting prices in India: Launch ₹24,999 (5 days), Growth ₹44,999 (14 days), Scale ₹74,999 (21 days), Commerce ₹94,999 (28 days). Outside India (USD): Launch $999, Growth $1,499, Scale $2,499, Commerce $3,999. Visitors in Australia, New Zealand, Canada, the UK and euro countries see prices in AUD, NZD, CAD, GBP and EUR (for example Launch is A$1,449, NZ$1,799, C$1,399, £749 or €899).
 - Results from client work: Dr. Mihir Shah Smile Care Clinic went from 25 to 58 patients a day within two months of launch. Darshan Galani & Co. signed 34 new clients within three months of launching its first website.
 - Free website audit: send a website address and Mago Labs replies within one business day with what is stopping visitors from enquiring. Free, with no obligation.
+- Founded: Burhan Kapasi has built websites since 2024 and made Mago Labs his full-time work in 2026. 75+ businesses helped.
 - Contact: phone and WhatsApp +91 9099245605, email burhan@magolabs.in. Based in Surat, serving clients across India and abroad.
 
 ## Services
@@ -32,9 +33,34 @@ Key facts:
 
 ## Industries
 
-- [Websites for dentists and clinics](https://www.magolabs.in/industries/dentists)
-- [Websites for CA firms](https://www.magolabs.in/industries/ca-firms)
-- [Websites for manufacturers](https://www.magolabs.in/industries/manufacturers)
+- [Websites for dentists in Surat](https://www.magolabs.in/industries/dentists): Dentist website design and SEO, appointment booking, treatment pages.
+- [Websites for doctors and clinics in Surat](https://www.magolabs.in/industries/doctors): Clinic and hospital websites, doctor profiles, specialty pages.
+- [Websites for CA firms in Surat](https://www.magolabs.in/industries/ca-firms): Trust-focused websites for chartered accountants.
+- [Websites for textile businesses in Surat](https://www.magolabs.in/industries/textile): Mills, processors and traders, with catalogues and admin panels.
+- [Websites for builders and real estate in Surat](https://www.magolabs.in/industries/real-estate): Project pages, RERA details, site visit booking.
+- [Websites for manufacturers](https://www.magolabs.in/industries/manufacturers): Catalogues, enquiry forms and admin panels for B2B suppliers.
+- [Websites for consultants](https://www.magolabs.in/industries/consultants)
+- [Sales pages for digital products](https://www.magolabs.in/industries/digital-products)
+
+## Areas served in Surat
+
+Mago Labs meets clients in person anywhere in Surat. Area pages:
+
+- [Website design in Vesu](https://www.magolabs.in/web-design/vesu)
+- [Website design in Adajan](https://www.magolabs.in/web-design/adajan)
+- [Website design in Piplod](https://www.magolabs.in/web-design/piplod)
+- [Website design in City Light](https://www.magolabs.in/web-design/city-light)
+- [Website design in Ghod Dod Road](https://www.magolabs.in/web-design/ghod-dod-road)
+- [Website design in VIP Road](https://www.magolabs.in/web-design/vip-road)
+- [Website design in Athwa](https://www.magolabs.in/web-design/athwa)
+- [Website design in Nanpura](https://www.magolabs.in/web-design/nanpura)
+- [Website design in Majura Gate](https://www.magolabs.in/web-design/majura-gate)
+- [Website design in Ring Road](https://www.magolabs.in/web-design/ring-road)
+- [Website design in Varachha](https://www.magolabs.in/web-design/varachha)
+- [Website design in Katargam](https://www.magolabs.in/web-design/katargam)
+- [Website design in Amroli](https://www.magolabs.in/web-design/amroli)
+- [Website design in Utran](https://www.magolabs.in/web-design/utran)
+- [Website design in Kamrej](https://www.magolabs.in/web-design/kamrej)
 
 ## Company
 

@@ -4,6 +4,7 @@ import { PageId } from '../types';
 import SEO from '../components/SEO';
 import FounderStory from '../components/FounderStory';
 import PageLink from '../components/PageLink';
+import { getPackage } from '../data/packages';
 import EditorialList from '../components/EditorialList';
 
 interface AboutProps {
@@ -159,6 +160,34 @@ export default function About({ onPageChange }: AboutProps) {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* At a glance: plain facts, easy for people and AI search tools to quote */}
+      <section id="at-a-glance" className="py-20 bg-neutral-50 font-sans border-y border-neutral-200/60">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-10 space-y-4">
+            <span className="eyebrow">At a glance</span>
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900 leading-tight">Mago Labs in short.</h2>
+          </div>
+          <dl className="divide-y divide-neutral-200 border-y border-neutral-200">
+            {[
+              ['What we do', 'Custom website design and development, with SEO, Google Business Profile, copywriting, social media, lead generation and paid ads alongside.'],
+              ['Based in', 'Surat, Gujarat, India. We meet clients in person anywhere in Surat and work with businesses across India and abroad.'],
+              ['Founder', 'Burhan Kapasi, who spent eight years in banking, fintech and insurance and has built websites since 2024. Mago Labs became his full-time work in 2026.'],
+              ['Businesses helped', '75+'],
+              ['Industries', 'Dentists and clinics, doctors and hospitals, CA firms, textile businesses, manufacturers, builders and real estate, consultants and contractors.'],
+              ['Prices', `Website packages from ${getPackage('launch').inrLabel} in India, with hosting, a CMS and a year of support included and no monthly fees.`],
+              ['Delivery', `${getPackage('launch').days} to ${getPackage('commerce').days} days, depending on the package.`],
+              ['Results', 'Dr. Mihir Shah Smile Care Clinic went from 25 to 58 patients a day within two months of launch. Darshan Galani & Co. signed 34 new clients within three months of launching its first website.'],
+              ['Contact', 'Call or WhatsApp +91 9099245605, or email burhan@magolabs.in.'],
+            ].map(([term, detail]) => (
+              <div key={term} className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-6 py-4">
+                <dt className="text-sm font-semibold text-neutral-900">{term}</dt>
+                <dd className="sm:col-span-2 text-sm sm:text-base text-neutral-600 leading-relaxed">{detail}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 

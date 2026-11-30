@@ -8,7 +8,7 @@ export const WHATSAPP_URL =
   encodeURIComponent('Hi Mago Labs, I would like a free website audit. My website is: ');
 
 /** Mago Labs on Google: the profile, the page where clients write a review, and the map. */
-export const GOOGLE_PROFILE_URL = 'https://maps.app.goo.gl/Y9vwQeL9Msypoez88';
+export const GOOGLE_PROFILE_URL = 'https://maps.app.goo.gl/fnTiihMdcem2z4fn7';
 export const GOOGLE_REVIEW_URL = 'https://g.page/r/CXyj1A87sv2BEBM/review';
 /** Google's own embed for the profile, centred on Surat at city level. */
 export const GOOGLE_MAP_EMBED_URL =
