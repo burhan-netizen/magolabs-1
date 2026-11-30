@@ -112,7 +112,9 @@ async function fetchPage(start: URL): Promise<{ finalUrl: URL; html: string; loa
   throw new CheckError('The website redirects too many times.');
 }
 
-const strip = (s: string) => s.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+const decode = (s: string) =>
+  s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&nbsp;/g, ' ');
+const strip = (s: string) => decode(s.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
 
 export async function checkSite(input: string): Promise<SiteReport> {
   const start = normaliseUrl(input);
@@ -129,7 +131,8 @@ export function analyse(start: URL, finalUrl: URL, html: string, loadMs: number)
   const desc = html.match(/<meta[^>]+name=["']description["'][^>]*>/i)?.[0].match(/content=["']([^"']*)["']/i)?.[1]?.trim() ?? '';
   const h1s = (html.match(/<h1[\s>][\s\S]*?<\/h1>/gi) ?? []).map(strip).filter(Boolean);
   const imgs = html.match(/<img\b[^>]*>/gi) ?? [];
-  const imgsNoAlt = imgs.filter((t) => !/\balt=["'][^"']+["']/i.test(t)).length;
+  // An empty alt="" is correct for decorative images, so only a missing alt counts.
+  const imgsNoAlt = imgs.filter((t) => !/\balt\s*=/i.test(t)).length;
   const scripts = (html.match(/<script\b[^>]*\bsrc=/gi) ?? []).length;
   const kb = Math.round(Buffer.byteLength(html) / 1024);
   const ldJson = (html.match(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi) ?? []).join(' ');
