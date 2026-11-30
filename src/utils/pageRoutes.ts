@@ -1,5 +1,6 @@
 import { PageId } from '../types';
 import { CASE_STUDY_IDS } from '../data/caseStudies';
+import { AREA_SLUGS, AreaPageId } from '../data/areaSlugs';
 
 /**
  * Single source of truth mapping every real, fixed page to a real, crawlable URL path.
@@ -35,6 +36,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   sitemap: '/sitemap',
   privacy: '/privacy',
   terms: '/terms',
+  ...(Object.fromEntries(AREA_SLUGS.map((slug) => [`area-${slug}`, `/web-design/${slug}`])) as Record<AreaPageId, string>),
 };
 
 const PATH_TO_PAGE: Record<string, PageId> = Object.entries(PAGE_TO_PATH).reduce(

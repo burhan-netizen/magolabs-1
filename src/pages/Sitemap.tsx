@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { PageId } from '../types';
 import SEO from '../components/SEO';
 import PageLink from '../components/PageLink';
+import { AREAS, areaIn } from '../data/areas';
 
 interface SitemapProps {
   onPageChange: (page: PageId) => void;
@@ -44,6 +45,12 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Lead Generation', id: 'service-lead-generation' as PageId, description: 'Researched prospects, verified contacts and personalised outreach' },
         { name: 'Paid Ads (Meta and Google)', id: 'service-paid-ads' as PageId, description: 'Facebook, Instagram and Google ads managed around enquiries' },
       ]
+    },
+    {
+      title: 'Areas we serve',
+      description: 'Website design across Surat.',
+      icon: Map,
+      links: AREAS.map((area) => ({ name: `Website design ${areaIn(area)}`, id: area.id as PageId, description: `Websites, SEO and Google Business Profiles for ${area.name} businesses` })),
     },
     {
       title: 'Work and guides',

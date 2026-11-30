@@ -4,6 +4,7 @@ import { initAmbientEffects, refreshAmbientEffects } from './utils/ambient';
 import { PageId } from './types';
 import { lazyPage, LazyPage } from './utils/lazyPage';
 import { updateDocumentSEO } from './utils/seo';
+import { isAreaPageId } from './data/areaSlugs';
 import { getPageFromPath, getPathFromPage, getInsightSlugFromPath, getInsightDetailPath, getWorkSlugFromPath, getWorkDetailPath } from './utils/pageRoutes';
 import { LanguageProvider } from './context/LanguageContext';
 import Navbar from './components/Navbar';
@@ -25,6 +26,7 @@ const WorkDetail = lazyPage(() => import('./pages/WorkDetail'));
 const Pricing = lazyPage(() => import('./pages/Pricing'));
 const Agencies = lazyPage(() => import('./pages/Agencies'));
 const IndustryDetail = lazyPage(() => import('./pages/IndustryDetail'));
+const AreaDetail = lazyPage(() => import('./pages/AreaDetail'));
 const Insights = lazyPage(() => import('./pages/Insights'));
 const InsightDetail = lazyPage(() => import('./pages/InsightDetail'));
 const Contact = lazyPage(() => import('./pages/Contact'));
@@ -36,6 +38,7 @@ const ThemeLab = lazy(() => import('./components/ThemeLab'));
 
 /** Which code-split page component renders a given page. */
 function pageComponentFor(page: PageId): LazyPage | null {
+  if (isAreaPageId(page)) return AreaDetail;
   switch (page) {
     case 'about': return About;
     case 'services': return Services;
@@ -272,6 +275,9 @@ function AppContent({ initialPath }: AppProps) {
       case 'not-found':
         return <NotFound onPageChange={handlePageChange} />;
       default:
+        if (isAreaPageId(currentPage)) {
+          return <AreaDetail areaId={currentPage} onPageChange={handlePageChange} onOpenCaseStudy={handleOpenWork} />;
+        }
         return <NotFound onPageChange={handlePageChange} />;
     }
   };

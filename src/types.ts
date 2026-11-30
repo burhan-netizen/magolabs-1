@@ -1,4 +1,7 @@
+import type { AreaPageId } from './data/areaSlugs';
+
 export type PageId =
+  | AreaPageId
   | 'home'
   | 'about'
   | 'services'
