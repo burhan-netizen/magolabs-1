@@ -24,6 +24,7 @@ export type PageId =
   | 'industry-digital-products'
   | 'industry-doctors'
   | 'industry-real-estate'
+  | 'tool-website-checker'
   | 'insights'
   | 'insights-detail'
   | 'contact'

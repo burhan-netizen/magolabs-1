@@ -62,6 +62,10 @@ Mago Labs meets clients in person anywhere in Surat. Area pages:
 - [Website design in Utran](https://www.magolabs.in/web-design/utran)
 - [Website design in Kamrej](https://www.magolabs.in/web-design/kamrej)
 
+## Free tools
+
+- [Free website checker](https://www.magolabs.in/tools/website-checker): Scores any business website out of 100 on HTTPS, speed, mobile, Google basics, schema, and call and WhatsApp buttons.
+
 ## Company
 
 - [About](https://www.magolabs.in/about): Burhan Kapasi and how Mago Labs works.

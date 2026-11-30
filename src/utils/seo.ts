@@ -242,6 +242,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'tool-website-checker': {
+    title: 'Free Website Checker: Score Your Business Website | Mago Labs',
+    description: 'Free website checker for businesses. Enter your address and get a score out of 100 on speed, mobile, Google basics, WhatsApp and call buttons in seconds.',
+    ogTitle: 'Free Website Checker | Mago Labs',
+    ogDescription: 'Score your business website out of 100 in seconds: speed, mobile, Google basics and more.',
+    ogImage: 'https://www.magolabs.in/og-image-seo.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   contact: {
     title: 'Contact Mago Labs | Free Website Audit in Surat',
     description: 'Get a free website audit from Mago Labs, Surat. Send your website address, or WhatsApp or call Burhan Kapasi directly on +91 9099245605.',
