@@ -1,5 +1,5 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
-import { checkSite, CheckError, SiteReport } from './_lib/checkSite';
+import { checkSite, CheckError, SiteReport } from './_lib/checkSite.js';
 
 const esc = (v: unknown) =>
   String(v ?? '').trim().slice(0, 500).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

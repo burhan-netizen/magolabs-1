@@ -1,5 +1,5 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
-import { checkSite, CheckError } from './_lib/checkSite';
+import { checkSite, CheckError } from './_lib/checkSite.js';
 
 /** Free instant score. The fixes are left out: they go in the emailed report. */
 export default async function handler(req: VercelRequest, res: VercelResponse) {
