@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { m, AnimatePresence } from 'motion/react';
 import {
   Smartphone,
   Zap,
@@ -186,7 +186,7 @@ export default function SiteHealthCheck() {
             </div>
 
             <AnimatePresence mode="wait">
-              <motion.div
+              <m.div
                 key={step}
                 initial={{ opacity: 0, x: 24 }}
                 animate={{ opacity: 1, x: 0 }}
@@ -218,11 +218,11 @@ export default function SiteHealthCheck() {
                     </button>
                   ))}
                 </div>
-              </motion.div>
+              </m.div>
             </AnimatePresence>
           </div>
         ) : (
-          <motion.div
+          <m.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ type: 'spring', stiffness: 220, damping: 20 }}
@@ -232,7 +232,7 @@ export default function SiteHealthCheck() {
             <div className="relative h-36 w-36">
               <svg className="h-full w-full -rotate-90" viewBox="0 0 120 120">
                 <circle cx="60" cy="60" r="54" fill="none" stroke="#F1F5F9" strokeWidth="10" />
-                <motion.circle
+                <m.circle
                   cx="60"
                   cy="60"
                   r="54"
@@ -295,7 +295,7 @@ export default function SiteHealthCheck() {
                 Retake Quiz
               </button>
             </div>
-          </motion.div>
+          </m.div>
         )}
       </div>
     </div>

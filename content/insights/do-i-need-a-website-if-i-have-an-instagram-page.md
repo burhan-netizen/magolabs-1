@@ -1,5 +1,5 @@
 ---
-title: "Do I Need a Website If I Have an Instagram Page?"
+title: "Do I Need a Website If I Have Instagram? An Honest Answer for 2026"
 slug: "do-i-need-a-website-if-i-have-an-instagram-page"
 excerpt: "Is Instagram enough for your business? What Instagram cannot do, when it is enough on its own, and how a website and Instagram work best together."
 author: "Burhan Kapasi"

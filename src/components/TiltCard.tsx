@@ -1,5 +1,5 @@
 import React, { useRef } from 'react';
-import { motion, useMotionValue, useSpring, useReducedMotion } from 'motion/react';
+import { m, useMotionValue, useSpring, useReducedMotion } from 'motion/react';
 
 interface TiltCardProps {
   children?: React.ReactNode;
@@ -34,7 +34,7 @@ export default function TiltCard({ children, className = '', maxTilt = 5 }: Tilt
 
   return (
     <div ref={ref} onPointerMove={handleMove} onPointerLeave={reset} className={className} style={{ perspective: 1200 }}>
-      <motion.div style={{ rotateX, rotateY, transformStyle: 'preserve-3d' }}>{children}</motion.div>
+      <m.div style={{ rotateX, rotateY, transformStyle: 'preserve-3d' }}>{children}</m.div>
     </div>
   );
 }

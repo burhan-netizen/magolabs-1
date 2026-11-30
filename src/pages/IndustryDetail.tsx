@@ -2,7 +2,7 @@ import { useState } from 'react';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { getPathFromPage } from '../utils/pageRoutes';
 import { ArrowRight, Check, Plus, Minus } from 'lucide-react';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { PageId } from '../types';
 import SEO from '../components/SEO';
 import PageLink from '../components/PageLink';
@@ -142,7 +142,7 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {industry.problems.map((problem, idx) => (
-              <motion.div
+              <m.div
                 key={problem.title}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -153,7 +153,7 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
                 <span className="font-mono text-sm font-bold text-neutral-500">0{idx + 1}</span>
                 <h3 className="text-lg font-semibold text-neutral-900 leading-snug">{problem.title}</h3>
                 <p className="text-sm text-neutral-600 leading-relaxed">{problem.desc}</p>
-              </motion.div>
+              </m.div>
             ))}
           </div>
         </div>

@@ -4,7 +4,7 @@ import { XLogo } from './BrandIcons';
 import { PageId } from '../types';
 import { GOOGLE_PROFILE_URL, GOOGLE_REVIEW_URL } from '../utils/contactLinks';
 import PageLink from './PageLink';
-import { AREAS } from '../data/areas';
+import { AREA_SLUGS, AREA_NAMES } from '../data/areaSlugs';
 
 interface FooterProps {
   onPageChange: (page: PageId) => void;
@@ -305,10 +305,10 @@ export default function Footer({ onPageChange }: FooterProps) {
         <div className="border-t border-neutral-200 dark:border-neutral-800/80 py-6 text-xs">
           <p className="mb-3 font-semibold uppercase tracking-wider text-neutral-900 dark:text-white">Website design across Surat</p>
           <ul className="flex flex-wrap gap-x-4 gap-y-2">
-            {AREAS.map((area) => (
-              <li key={area.id}>
-                <PageLink page={area.id} onNavigate={() => handleLinkClick(area.id)} className="hover:text-neutral-900 dark:hover:text-white transition-colors">
-                  {area.name}
+            {AREA_SLUGS.map((slug) => (
+              <li key={slug}>
+                <PageLink page={`area-${slug}`} onNavigate={() => handleLinkClick(`area-${slug}`)} className="hover:text-neutral-900 dark:hover:text-white transition-colors">
+                  {AREA_NAMES[slug]}
                 </PageLink>
               </li>
             ))}

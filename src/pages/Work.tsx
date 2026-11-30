@@ -5,7 +5,7 @@ import { INDUSTRIES } from '../data/industries';
 import SEO from '../components/SEO';
 import WorkShowcase from '../components/WorkShowcase';
 import CountUp from '../components/CountUp';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { CASE_STUDIES } from '../data/caseStudies';
 
 interface WorkProps {
@@ -86,7 +86,7 @@ export default function Work({ onPageChange, onOpenCaseStudy }: WorkProps) {
 
           <div className="mx-auto mt-12 grid max-w-3xl grid-cols-1 sm:grid-cols-3 gap-4">
             {HERO_STATS.map((stat, idx) => (
-              <motion.div
+              <m.div
                 key={stat.label}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -114,7 +114,7 @@ export default function Work({ onPageChange, onOpenCaseStudy }: WorkProps) {
                     <span className="block mt-2 text-sm text-neutral-300">{stat.label}</span>
                   </div>
                 )}
-              </motion.div>
+              </m.div>
             ))}
           </div>
         </div>

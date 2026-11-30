@@ -1,7 +1,7 @@
 ---
-title: "ICAI Website Guidelines: What a CA Firm Website Can and Can't Include"
+title: "ICAI Website Guidelines for CA Firms: What Is Allowed and What Is Not (2026)"
 slug: "icai-website-guidelines-ca-firm-website"
-excerpt: "A plain-English guide to ICAI's website guidelines for chartered accountants: what your CA firm website can show, the content ICAI prohibits, and how to still get clients from Google."
+excerpt: "ICAI website guidelines in plain English: what a CA firm website can show, what ICAI prohibits, and how to still win clients from Google. With a checklist."
 author: "Burhan Kapasi"
 publishedDate: "2026-11-02T00:00+05:30"
 coverImage: "/images/insights/icai-website-guidelines-ca-firm-website.webp"

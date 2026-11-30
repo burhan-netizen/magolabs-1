@@ -1,5 +1,5 @@
 import { Map, Link2, FileCode, CheckCircle2, ArrowRight, Home, User, Settings, FolderKanban, MessageSquare, BookOpen, Mail } from 'lucide-react';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { PageId } from '../types';
 import SEO from '../components/SEO';
 import PageLink from '../components/PageLink';

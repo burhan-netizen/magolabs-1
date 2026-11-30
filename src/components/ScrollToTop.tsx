@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { m, AnimatePresence } from 'motion/react';
 import { ArrowUp } from 'lucide-react';
 
 export default function ScrollToTop() {
@@ -29,7 +29,7 @@ export default function ScrollToTop() {
   return (
     <AnimatePresence>
       {isVisible && (
-        <motion.button
+        <m.button
           key="scroll-to-top"
           initial={{ opacity: 0, y: 20, scale: 0.8 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -43,7 +43,7 @@ export default function ScrollToTop() {
           title="Scroll to top"
         >
           <ArrowUp className="h-4.5 w-4.5 sm:h-5 sm:w-5" />
-        </motion.button>
+        </m.button>
       )}
     </AnimatePresence>
   );

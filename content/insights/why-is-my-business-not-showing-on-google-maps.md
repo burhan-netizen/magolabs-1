@@ -1,7 +1,7 @@
 ---
-title: "Why Is My Business Not Showing on Google Maps?"
+title: "Why Is My Business Not Showing on Google Maps? 8 Causes and Fixes (2026)"
 slug: "why-is-my-business-not-showing-on-google-maps"
-excerpt: "Business not showing on Google Maps? The common causes for Indian businesses (verification, category, pin, duplicates, suspension) and how to fix each."
+excerpt: "Business not showing on Google Maps? Check these 8 causes, from an unverified profile or wrong pin to a suspension, and the exact fix for each one."
 author: "Burhan Kapasi"
 publishedDate: "2026-10-10T00:00+05:30"
 coverImage: "/images/insights/why-is-my-business-not-showing-on-google-maps.webp"

@@ -1,6 +1,6 @@
 import { Phone } from 'lucide-react';
 import { WhatsAppLogo } from './BrandIcons';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { PageId } from '../types';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -30,7 +30,7 @@ export default function ContactCTA({
       {/* Decorative gradient overlay */}
 
       <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center">
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
@@ -51,7 +51,7 @@ export default function ContactCTA({
 
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
             {/* Primary Action */}
-            <motion.button
+            <m.button
               whileHover={{ y: -2, scale: 1.015, transition: { type: 'spring', stiffness: 400, damping: 20 } }}
               whileTap={{ scale: 0.985, y: 0 }}
               onClick={() => {
@@ -61,7 +61,7 @@ export default function ContactCTA({
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-brand px-8 py-4 text-base font-bold text-ink hover:bg-brand-deep transition-all cursor-pointer"
             >
               {buttonLabel || t('cta.btn')}
-            </motion.button>
+            </m.button>
 
             {/* WhatsApp */}
             <a
@@ -96,7 +96,7 @@ export default function ContactCTA({
           >
             No website yet? Get a free website plan
           </a>
-        </motion.div>
+        </m.div>
       </div>
     </section>
   );

@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import { motion, useScroll, useTransform, useReducedMotion, MotionValue } from 'motion/react';
+import { m, useScroll, useTransform, useReducedMotion, MotionValue } from 'motion/react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import PageLink from './PageLink';
 import { CASE_STUDIES } from '../data/caseStudies';
@@ -97,7 +97,7 @@ function StackCard({
 
   return (
     <div className="sticky pb-[8vh]" style={{ top: `calc(88px + ${index * 12}px)` }}>
-      <motion.article
+      <m.article
         style={{ scale, transformOrigin: 'top center', maxWidth: 'min(1100px, calc((100vh - 300px) * 2.13))' }}
         className="relative mx-auto overflow-hidden rounded-[28px] border border-white/10 bg-neutral-900 shadow-[0_-24px_60px_-24px_rgba(0,0,0,0.9)]"
       >
@@ -153,8 +153,8 @@ function StackCard({
         </div>
 
         {/* Earlier cards darken as new ones stack on top */}
-        <motion.span aria-hidden="true" style={{ opacity: dim }} className="pointer-events-none absolute inset-0 bg-black" />
-      </motion.article>
+        <m.span aria-hidden="true" style={{ opacity: dim }} className="pointer-events-none absolute inset-0 bg-black" />
+      </m.article>
     </div>
   );
 }

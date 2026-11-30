@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { PageId } from '../types';
 import SEO from '../components/SEO';
 import SiteHealthCheck from '../components/SiteHealthCheck';
@@ -88,7 +88,7 @@ export default function Services({ onPageChange }: ServicesProps) {
       {/* The main service: websites */}
       <section id="services-list-grid" className="py-20 bg-neutral-50 font-sans">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <motion.div
+          <m.div
             id={`services-page-card-${website.id}`}
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -165,7 +165,7 @@ export default function Services({ onPageChange }: ServicesProps) {
                 ))}
               </ul>
             </div>
-          </motion.div>
+          </m.div>
         </div>
       </section>
 

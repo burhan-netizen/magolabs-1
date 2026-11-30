@@ -1,13 +1,5 @@
 import { useRef, useState } from 'react';
-import {
-  AnimatePresence,
-  motion,
-  useMotionValueEvent,
-  useScroll,
-  useSpring,
-  useTransform,
-  type MotionValue,
-} from 'motion/react';
+import { AnimatePresence, m, useMotionValueEvent, useScroll, useSpring, useTransform, type MotionValue } from 'motion/react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import PageLink from './PageLink';
 import { CASE_STUDIES } from '../data/caseStudies';
@@ -81,11 +73,11 @@ export default function WorkSpiral({ onOpenWork }: WorkSpiralProps) {
 
           {/* The spiral */}
           <div className="spiral-stage" aria-hidden="true">
-            <motion.div className="spiral-scene" style={{ transform: sceneTransform }}>
+            <m.div className="spiral-scene" style={{ transform: sceneTransform }}>
               {SITES.map((s, i) => (
                 <SpiralCard key={s.id} site={s} index={i} turn={turn} />
               ))}
-            </motion.div>
+            </m.div>
           </div>
           <div className="relative mx-auto grid h-full max-w-7xl grid-cols-12 items-center gap-8 px-4 pt-16 sm:px-6 lg:px-8 pointer-events-none [&_a]:pointer-events-auto">
             {/* The site at the front, in words */}
@@ -97,7 +89,7 @@ export default function WorkSpiral({ onOpenWork }: WorkSpiralProps) {
 
               <div className="mt-12 min-h-[15rem]" aria-live="polite">
                 <AnimatePresence mode="wait">
-                  <motion.div
+                  <m.div
                     key={site.id}
                     initial={{ opacity: 0, y: 14 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -126,13 +118,13 @@ export default function WorkSpiral({ onOpenWork }: WorkSpiralProps) {
                       <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:rotate-45" />
                       {external && <span className="sr-only">(opens in a new tab)</span>}
                     </a>
-                  </motion.div>
+                  </m.div>
                 </AnimatePresence>
               </div>
 
               <div className="mt-10 flex items-center gap-6">
                 <div className="h-px w-40 bg-white/15">
-                  <motion.div style={{ scaleX: bar }} className="h-px origin-left bg-brand" />
+                  <m.div style={{ scaleX: bar }} className="h-px origin-left bg-brand" />
                 </div>
                 <PageLink
                   page="work"
@@ -167,7 +159,7 @@ function SpiralCard({
   const filter = useTransform(facing, [-1, 0.5, 1], ['brightness(0.35)', 'brightness(0.55)', 'brightness(1)']);
 
   return (
-    <motion.div
+    <m.div
       className="spiral-card"
       style={{
         transform: `translateY(${index * RISE}px) rotateY(${index * STEP}deg) translateZ(${RADIUS}px)`,
@@ -190,6 +182,6 @@ function SpiralCard({
         decoding="async"
         draggable={false}
       />
-    </motion.div>
+    </m.div>
   );
 }

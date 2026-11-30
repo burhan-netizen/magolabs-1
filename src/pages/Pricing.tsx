@@ -3,7 +3,7 @@ import {
   ArrowDown, ArrowRight, BadgeCheck, Check, ChevronDown, CreditCard, Gem, Globe, Handshake, KeyRound,
   LayoutDashboard, Minus, Palette, Plus, ShieldCheck, ShoppingBag, Sparkles, Store, TrendingUp,
 } from 'lucide-react';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { PageId } from '../types';
 import SEO from '../components/SEO';
 import PageLink from '../components/PageLink';
@@ -354,7 +354,7 @@ export default function Pricing({ onPageChange }: PricingProps) {
               const isOpen = !!expanded[tier.name];
               const listId = `package-${tier.pkg.id}-more`;
               return (
-                <motion.div
+                <m.div
                   key={tier.name}
                   initial={{ opacity: 0, y: 32 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -466,7 +466,7 @@ export default function Pricing({ onPageChange }: PricingProps) {
                       </button>
                     </div>
                   </article>
-                </motion.div>
+                </m.div>
               );
             })}
           </div>
@@ -494,7 +494,7 @@ export default function Pricing({ onPageChange }: PricingProps) {
       {/* Commerce */}
       <section id="pricing-commerce" className="py-10 bg-white font-sans">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 32 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-40px' }}
@@ -558,7 +558,7 @@ export default function Pricing({ onPageChange }: PricingProps) {
                   {COMMERCE.groups.map((group, idx) => {
                     const Icon = group.icon;
                     return (
-                      <motion.div
+                      <m.div
                         key={group.title}
                         initial={{ opacity: 0, y: 16 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -576,13 +576,13 @@ export default function Pricing({ onPageChange }: PricingProps) {
                             <FeatureItem key={item}>{item}</FeatureItem>
                           ))}
                         </ul>
-                      </motion.div>
+                      </m.div>
                     );
                   })}
                 </div>
               </div>
             </article>
-          </motion.div>
+          </m.div>
         </div>
       </section>
 
@@ -622,7 +622,7 @@ export default function Pricing({ onPageChange }: PricingProps) {
             ))}
           </ul>
 
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-60px' }}
@@ -690,7 +690,7 @@ export default function Pricing({ onPageChange }: PricingProps) {
                 </tr>
               </tbody>
             </table>
-          </motion.div>
+          </m.div>
         </div>
       </section>
 

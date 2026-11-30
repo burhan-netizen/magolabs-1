@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { motion, useMotionValue, useMotionValueEvent, useScroll, useSpring, useTransform, useVelocity, useReducedMotion, MotionValue } from 'motion/react';
+import { m, useMotionValue, useMotionValueEvent, useScroll, useSpring, useTransform, useVelocity, useReducedMotion, MotionValue } from 'motion/react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import PageLink from './PageLink';
 import { CASE_STUDIES, FEATURED_CASE_STUDY_IDS } from '../data/caseStudies';
@@ -112,17 +112,17 @@ function PinnedReel({ onOpenWork }: WorkReelProps) {
     >
       <div className="sticky top-0 flex h-screen flex-col justify-center overflow-hidden pt-16">
         {/* A giant outlined word sliding behind the cards */}
-        <motion.p
+        <m.p
           aria-hidden="true"
           style={{ x: bigX }}
           className="reel-outline pointer-events-none absolute bottom-[4vh] left-0 select-none whitespace-nowrap text-[22vw] font-extrabold leading-none tracking-tighter"
         >
           Selected work Selected work
-        </motion.p>
+        </m.p>
 
         <Heading count={count} />
 
-        <motion.div ref={trackRef} style={{ x }} className="relative mt-10 flex w-max items-start gap-[4vw] pl-[max(1rem,calc((100vw-80rem)/2+2rem))] pr-[8vw]">
+        <m.div ref={trackRef} style={{ x }} className="relative mt-10 flex w-max items-start gap-[4vw] pl-[max(1rem,calc((100vw-80rem)/2+2rem))] pr-[8vw]">
           {SITES.map((site, i) => (
             <ReelCard key={site.id} site={site} index={i} progress={progress} skew={skew} onHover={setHover} />
           ))}
@@ -138,29 +138,29 @@ function PinnedReel({ onOpenWork }: WorkReelProps) {
               See all work <ArrowRight className="h-[0.8em] w-[0.8em] transition-transform duration-300 group-hover:translate-x-2" />
             </span>
           </PageLink>
-        </motion.div>
+        </m.div>
 
         {/* Progress along the reel */}
         <div className="mx-auto mt-10 w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="h-px w-full bg-white/10">
-            <motion.div style={{ scaleX: bar }} className="h-px origin-left bg-brand" />
+            <m.div style={{ scaleX: bar }} className="h-px origin-left bg-brand" />
           </div>
         </div>
       </div>
 
-      <motion.div
+      <m.div
         aria-hidden="true"
         style={{ x: sx, y: sy }}
         className="pointer-events-none fixed left-0 top-0 z-50 -ml-12 -mt-12"
       >
-        <motion.span
+        <m.span
           animate={{ scale: hover ? 1 : 0, opacity: hover ? 1 : 0 }}
           transition={{ type: 'spring', stiffness: 400, damping: 28 }}
           className="flex h-24 w-24 items-center justify-center rounded-full bg-brand text-sm font-bold text-ink"
         >
           View <ArrowUpRight className="ml-0.5 h-4 w-4" />
-        </motion.span>
-      </motion.div>
+        </m.span>
+      </m.div>
     </div>
   );
 }
@@ -186,7 +186,7 @@ function ReelCard({
   const result = site.results?.[0];
 
   return (
-    <motion.a
+    <m.a
       href={site.url ?? `/work/${site.id}`}
       target={external ? '_blank' : undefined}
       rel={external ? 'noopener noreferrer' : undefined}
@@ -197,7 +197,7 @@ function ReelCard({
       className={`reel-card group block w-[52vw] max-w-[920px] shrink-0 cursor-none ${index % 2 === 1 ? 'mt-[6vh]' : ''}`}
     >
       <span className="relative block aspect-[1920/900] overflow-hidden rounded-[28px] bg-neutral-900 ring-1 ring-white/10">
-        <motion.img
+        <m.img
           src={`/screenshots/${site.id}-1920.webp`}
           srcSet={`/screenshots/${site.id}.webp 900w, /screenshots/${site.id}-1920.webp 1920w`}
           sizes="52vw"
@@ -227,7 +227,7 @@ function ReelCard({
           </span>
         )}
       </span>
-    </motion.a>
+    </m.a>
   );
 }
 

@@ -1,12 +1,12 @@
 ---
-title: "Local SEO for CA Firms: How Chartered Accountants Get Found on Google"
+title: "Local SEO for Accountants and CA Firms: How to Get Found on Google (2026)"
 slug: "local-seo-for-ca-firms"
-excerpt: "A practical guide to local SEO for chartered accountants, from service pages to Google Maps, shown through the website we built for K.D. Mayani & Co."
+excerpt: "Local SEO for accountants and chartered accountants: service pages, Google Business Profile, reviews and a checklist to get your CA firm found on Google."
 author: "Burhan Kapasi"
 publishedDate: "2026-11-19T00:00+05:30"
 coverImage: "/images/insights/local-seo-for-ca-firms.webp"
 ---
-Local SEO for a CA firm means **showing up when people nearby search for the services you offer**, like "CA near me", "GST registration in Surat" or "income tax filing consultant". It comes down to a well-structured website with a page for each service, consistent location details, a complete Google Business Profile, and steady reviews from real clients.
+Local SEO for accountants and CA firms means **showing up when people nearby search for the services you offer**, like "CA near me", "GST registration in Surat" or "income tax filing consultant". It comes down to a well-structured website with a page for each service, consistent location details, a complete Google Business Profile, and steady reviews from real clients.
 
 We put this into practice for **K.D. Mayani & Co.**, a growing chartered accountancy practice that had been operating without a website. We built a structured, professional site with **local SEO** and a direct enquiry form. Here is what local SEO for a CA firm involves, step by step.
 
@@ -41,6 +41,43 @@ Reviews affect where you rank on the map and whether people click. Ask happy cli
 ### 6. A simple way to get in touch
 
 Ranking only matters if visitors contact you. A **direct enquiry form**, a click-to-call number and WhatsApp turn search visibility into actual clients.
+
+## Service pages that match what clients search
+
+These are the kinds of searches people make when they look for an accountant. Each one deserves its own page, written in plain language and naming your city.
+
+| Service page | Searches it can rank for |
+| --- | --- |
+| GST registration and returns | GST registration in Surat, GST consultant near me, GST return filing |
+| Income tax returns | income tax filing consultant, ITR filing in Surat, CA for income tax |
+| Audit and assurance | statutory audit firm, tax audit CA, internal audit services |
+| Company and LLP registration | company registration in Surat, LLP registration consultant |
+| Accounting and bookkeeping | accounting services for small business, bookkeeping services Surat |
+| NRI taxation | NRI tax consultant, NRI income tax return India |
+
+Only build pages for services your firm genuinely offers, and keep each one factual. That suits both Google and the ICAI guidelines.
+
+## Google Business Profile for chartered accountants
+
+- **Primary category:** choose the category that best describes the firm, such as "Chartered accountant" or "Accountant". Add "Tax consultant" as a secondary category if you offer tax work.
+- **Services:** list each service from the table above, with a one-line description.
+- **Business name:** use your real firm name exactly as registered. Adding keywords to the name breaks Google's guidelines and can get the profile suspended.
+- **Photos:** your office front, reception and team help people recognise you when they visit.
+- **Updates:** a short post about a filing deadline or a rule change keeps the profile active and useful.
+
+## Local SEO for accountants: FAQ
+
+### What is the best local SEO strategy for accountants?
+
+Start with a complete Google Business Profile and a website with one page per service. Then keep your name, address and phone number identical everywhere, collect genuine reviews steadily, and earn mentions from local directories and associations.
+
+### Can a CA firm ask clients for Google reviews?
+
+Many firms share a review link with existing clients after the work is done. ICAI's rules restrict solicitation and advertising, so check the current guidelines and keep any request low key, factual and limited to existing clients. Our [ICAI website guidelines article](/insights/icai-website-guidelines-ca-firm-website) explains what is allowed online.
+
+### How long does local SEO take for a CA firm?
+
+A properly set up Google Business Profile can start showing within a few weeks. New service pages usually take two to four months to rank well, depending on how many other firms compete for the same searches in your area.
 
 ## The result
 

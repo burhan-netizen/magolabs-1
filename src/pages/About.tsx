@@ -1,5 +1,5 @@
 import { ArrowUpRight, ArrowRight, MessageCircle, PencilRuler, Target, Zap } from 'lucide-react';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { PageId } from '../types';
 import SEO from '../components/SEO';
 import FounderStory from '../components/FounderStory';

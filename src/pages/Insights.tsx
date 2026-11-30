@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { BookOpen, ArrowRight } from 'lucide-react';
 import { PageId, BlogPostSummary } from '../types';
 import { getAllPosts } from '../lib/insights';
@@ -61,7 +61,7 @@ export default function Insights({ onOpenPost }: InsightsProps) {
           {posts.length > 0 && (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
               {posts.map((post, idx) => (
-                <motion.div
+                <m.div
                   key={post.id}
                   initial={idx < 3 ? false : { opacity: 0, y: 24 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -110,7 +110,7 @@ export default function Insights({ onOpenPost }: InsightsProps) {
                     </span>
                   </div>
                 </PageLink>
-                </motion.div>
+                </m.div>
               ))}
             </div>
           )}

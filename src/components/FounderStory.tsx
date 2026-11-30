@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { ArrowRight } from 'lucide-react';
 import { WhatsAppLogo } from './BrandIcons';
 import { WHATSAPP_URL } from '../utils/contactLinks';
@@ -70,7 +70,7 @@ export default function FounderStory({ onReadStory, journeyOnly = false }: Found
         {/* Meet Burhan */}
         {!journeyOnly && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-          <motion.figure {...rise} transition={{ duration: 0.6 }} className="lg:col-span-5">
+          <m.figure {...rise} transition={{ duration: 0.6 }} className="lg:col-span-5">
             <img
               src="/founder/portrait.webp"
               alt="Burhan Kapasi, founder of Mago Labs"
@@ -79,7 +79,7 @@ export default function FounderStory({ onReadStory, journeyOnly = false }: Found
               loading="lazy"
               className="aspect-[4/3] sm:aspect-[4/5] w-full max-w-md mx-auto rounded-3xl object-cover object-[50%_22%] shadow-2xl shadow-neutral-900/15"
             />
-          </motion.figure>
+          </m.figure>
           <div className="lg:col-span-7 space-y-5">
             <span className="eyebrow">Meet the founder</span>
             <p className="hand text-3xl text-neutral-500">Hi, I'm Burhan.</p>
@@ -108,7 +108,7 @@ export default function FounderStory({ onReadStory, journeyOnly = false }: Found
         <h3 className={`${journeyOnly ? '' : 'mt-24 '} text-2xl sm:text-3xl font-bold tracking-tight text-neutral-900`}>How I got here</h3>
         <ol className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
           {CHAPTERS.map((c, i) => (
-            <motion.li key={c.n} {...rise} transition={{ duration: 0.6, delay: i * 0.1 }}>
+            <m.li key={c.n} {...rise} transition={{ duration: 0.6, delay: i * 0.1 }}>
               <article className="flex h-full flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-neutral-50">
                 <img src={c.photo} alt={c.alt} width={c.w} height={c.h} loading="lazy" className="aspect-[4/3] w-full object-cover" style={{ objectPosition: c.pos ?? '50% 12%' }} />
                 <div className="flex flex-1 flex-col p-7">
@@ -117,7 +117,7 @@ export default function FounderStory({ onReadStory, journeyOnly = false }: Found
                   <p className="mt-3 text-base leading-relaxed text-neutral-600">{c.text}</p>
                 </div>
               </article>
-            </motion.li>
+            </m.li>
           ))}
         </ol>
         </>
@@ -136,13 +136,13 @@ export default function FounderStory({ onReadStory, journeyOnly = false }: Found
 
         <div className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto px-2 pb-6 pt-5 md:grid md:grid-cols-5 md:overflow-visible md:px-0">
           {POLAROIDS.map((ph, i) => (
-            <motion.div key={ph.src} {...rise} transition={{ duration: 0.6, delay: i * 0.07 }} className="w-[62vw] max-w-[260px] shrink-0 snap-center md:w-auto md:max-w-none">
+            <m.div key={ph.src} {...rise} transition={{ duration: 0.6, delay: i * 0.07 }} className="w-[62vw] max-w-[260px] shrink-0 snap-center md:w-auto md:max-w-none">
               <figure className="polaroid relative bg-white p-2.5 pb-1 shadow-[0_20px_40px_-18px_rgba(0,0,0,0.35)] ring-1 ring-neutral-200" style={{ ['--r' as string]: `${ph.rot}deg` }}>
                 <span aria-hidden="true" className="absolute -top-3 left-1/2 h-6 w-16 -translate-x-1/2 rotate-[-3deg] bg-brand/80" />
                 <img src={ph.src} alt={`Burhan, ${ph.caption.toLowerCase()}`} width={ph.w} height={ph.h} loading="lazy" className="aspect-[4/5] w-full object-cover" />
                 <figcaption className="hand py-1.5 text-center text-2xl text-neutral-700">{ph.caption}</figcaption>
               </figure>
-            </motion.div>
+            </m.div>
           ))}
         </div>
 

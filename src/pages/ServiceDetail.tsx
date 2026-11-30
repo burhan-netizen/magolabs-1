@@ -1,5 +1,6 @@
+import { AREA_SLUGS, AREA_NAMES } from '../data/areaSlugs';
 import { useState, useEffect } from 'react';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import {
   LayoutTemplate,
   Search,
@@ -44,9 +45,15 @@ const RELATED_WORK: Record<string, string[]> = {
 
 // Parts of Surat and nearby towns we work with, listed on the local services.
 const SURAT_AREAS = [
-  'Adajan', 'Vesu', 'Piplod', 'Athwa', 'Ghod Dod Road', 'City Light', 'Pal', 'Varachha',
-  'Katargam', 'Ring Road', 'Udhna', 'Sachin GIDC', 'Hazira', 'Dumas Road', 'Bharuch', 'Navsari', 'Vapi'
+  'Adajan', 'Vesu', 'Piplod', 'Athwa', 'Ghod Dod Road', 'City Light', 'VIP Road', 'Nanpura', 'Majura Gate',
+  'Ring Road', 'Varachha', 'Katargam', 'Amroli', 'Utran', 'Kamrej', 'Pal', 'Udhna', 'Sachin GIDC', 'Hazira',
+  'Dumas Road', 'Bharuch', 'Navsari', 'Vapi'
 ];
+
+/** Area name to its own page, for the areas that have one. */
+const AREA_PAGE_BY_NAME = Object.fromEntries(
+  AREA_SLUGS.map((slug) => [AREA_NAMES[slug], `area-${slug}` as PageId])
+) as Record<string, PageId>;
 
 // Copy for each service. Benefits and process steps are written as
 // "Label: description" and split on the first colon when rendered.
@@ -248,6 +255,10 @@ const SERVICES_DATA: Record<string, Service> = {
       {
         question: 'What is the difference between on-page and technical SEO?',
         answer: 'On-page SEO is what your visitors see: text, headings and images. Technical SEO is what search engines see: load speed, sitemaps, redirects and structured data.'
+      },
+      {
+        question: 'Do you offer page speed optimisation in Surat?',
+        answer: 'Yes. We test your site with Google PageSpeed Insights and Core Web Vitals, then compress images, remove heavy scripts and plugins, and fix whatever slows your pages on a phone. It is part of our SEO work, and we can also do it as a one-off fix.'
       }
     ]
   },
@@ -578,7 +589,7 @@ export default function ServiceDetail({ serviceId, onPageChange, onOpenCaseStudy
               ]}
             />
           </div>
-          <motion.button
+          <m.button
             whileHover={{ scale: 1.03, x: -2 }}
             whileTap={{ scale: 0.98 }}
             onClick={() => onPageChange('services')}
@@ -586,7 +597,7 @@ export default function ServiceDetail({ serviceId, onPageChange, onOpenCaseStudy
           >
             <ArrowLeft className="h-4 w-4" />
             All services
-          </motion.button>
+          </m.button>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7 space-y-6">
@@ -598,7 +609,7 @@ export default function ServiceDetail({ serviceId, onPageChange, onOpenCaseStudy
                 {data.shortDesc}
               </p>
               <div className="pt-4 flex flex-wrap gap-4">
-                <motion.button
+                <m.button
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.98 }}
                   onClick={() => {
@@ -611,8 +622,8 @@ export default function ServiceDetail({ serviceId, onPageChange, onOpenCaseStudy
                   className="inline-flex items-center justify-center rounded-full bg-brand hover:bg-brand-deep px-6 py-3.5 text-sm font-bold text-ink transition-all cursor-pointer"
                 >
                   {data.ctaLabel ?? 'Get a free website audit'}
-                </motion.button>
-                <motion.a
+                </m.button>
+                <m.a
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.98 }}
                   href={`https://wa.me/919099245605?text=${encodeURIComponent(data.whatsappText ?? 'Hi Mago Labs, I would like to discuss my website.')}`}
@@ -622,7 +633,7 @@ export default function ServiceDetail({ serviceId, onPageChange, onOpenCaseStudy
                 >
                   <WhatsAppLogo className="h-4 w-4 text-emerald-600" />
                   Chat on WhatsApp
-                </motion.a>
+                </m.a>
               </div>
               {data.pricingNote && (
                 <p className="flex items-start gap-2 text-sm text-neutral-600 max-w-xl">
@@ -716,9 +727,22 @@ export default function ServiceDetail({ serviceId, onPageChange, onOpenCaseStudy
             <div className="space-y-3">
               <h3 className="text-lg sm:text-xl font-bold text-neutral-900">Areas we work with in and around Surat</h3>
               <ul className="flex flex-wrap gap-2">
-                {data.localGuide.areas.map((area) => (
-                  <li key={area} className="rounded-full border border-neutral-200 bg-white px-3 py-1 text-xs sm:text-sm text-neutral-700">{area}</li>
-                ))}
+                {data.localGuide.areas.map((area) => {
+                  const areaPage = AREA_PAGE_BY_NAME[area];
+                  return areaPage ? (
+                    <li key={area}>
+                      <PageLink
+                        page={areaPage}
+                        onNavigate={() => onPageChange(areaPage)}
+                        className="inline-block rounded-full border border-neutral-300 bg-white px-3 py-1 text-xs sm:text-sm font-medium text-neutral-900 hover:border-neutral-900 transition-colors cursor-pointer"
+                      >
+                        {area}
+                      </PageLink>
+                    </li>
+                  ) : (
+                    <li key={area} className="rounded-full border border-neutral-200 bg-white px-3 py-1 text-xs sm:text-sm text-neutral-700">{area}</li>
+                  );
+                })}
               </ul>
             </div>
 
@@ -743,7 +767,7 @@ export default function ServiceDetail({ serviceId, onPageChange, onOpenCaseStudy
       )}
 
       {/* Process Section */}
-      <motion.section 
+      <m.section 
         id="service-process" 
         className="py-24 bg-neutral-950 text-white font-sans overflow-hidden"
         initial={{ opacity: 0, y: 35, filter: 'blur(4px)' }}
@@ -777,7 +801,7 @@ export default function ServiceDetail({ serviceId, onPageChange, onOpenCaseStudy
             })}
           </div>
         </div>
-      </motion.section>
+      </m.section>
 
       {/* Related Work: real proof this service was actually delivered, not just pitched */}
       {relatedWork.length > 0 && (

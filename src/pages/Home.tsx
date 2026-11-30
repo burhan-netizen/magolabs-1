@@ -4,7 +4,7 @@ import WorkStack from '../components/WorkStack';
 import WorkSpiral from '../components/WorkSpiral';
 import { useMediaQuery } from '../hooks/useMediaQuery';
 import { useEffect, useRef, useState } from 'react';
-import { motion, useScroll, useTransform, useReducedMotion } from 'motion/react';
+import { m, useScroll, useTransform, useReducedMotion } from 'motion/react';
 import { PageId } from '../types';
 import SEO from '../components/SEO';
 import PageLink from '../components/PageLink';
@@ -371,9 +371,9 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
             </div>
 
             {/* The one visual: real client websites, with what changed */}
-            <motion.div style={{ y: cardsY }} className="lg:col-span-5 lg:-mr-[calc(max(0px,(100vw-80rem)/2)+2rem)]">
+            <m.div style={{ y: cardsY }} className="lg:col-span-5 lg:-mr-[calc(max(0px,(100vw-80rem)/2)+2rem)]">
               <HeroShowcase onOpenCaseStudy={onOpenCaseStudy} />
-            </motion.div>
+            </m.div>
           </div>
 
           {/* Slim proof strip: three plain facts, then the clients */}
@@ -427,7 +427,7 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
 
           <EditorialList items={PROBLEMS.map(({ title, desc }) => ({ title, desc }))} />
 
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-40px' }}
@@ -445,7 +445,7 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
                 No website yet? Get a free plan
               </a>
             </p>
-          </motion.div>
+          </m.div>
         </div>
       </section>
 
@@ -502,7 +502,7 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
                   hidden={activeFix !== idx}
                   className="h-full"
                 >
-                  <motion.div
+                  <m.div
                     initial={false}
                     animate={{ opacity: activeFix === idx ? 1 : 0, y: activeFix === idx ? 0 : 10 }}
                     transition={{ duration: 0.3, ease: 'easeOut' }}
@@ -525,7 +525,7 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
                         <ArrowRight className="h-4 w-4" />
                       </PageLink>
                     </div>
-                  </motion.div>
+                  </m.div>
                 </div>
               ))}
             </div>
@@ -554,7 +554,7 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
 
           <div className="relative grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* With Mago Labs: the lit, raised card */}
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 32 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
@@ -575,7 +575,7 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
                       className="h-[66px] w-auto -my-6 translate-y-[3px] invert select-none"
                     />
                   </h3>
-                  <motion.ul
+                  <m.ul
                     variants={versusList}
                     initial="hidden"
                     whileInView="visible"
@@ -583,20 +583,20 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
                     className="mt-7"
                   >
                     {WITH_MAGO.map((line) => (
-                      <motion.li key={line} variants={versusRow} className="versus-row flex items-start gap-3.5 py-4 border-t border-white/10 text-sm sm:text-base text-neutral-100 leading-relaxed">
-                        <motion.span variants={versusTick} className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand text-ink" aria-hidden="true">
+                      <m.li key={line} variants={versusRow} className="versus-row flex items-start gap-3.5 py-4 border-t border-white/10 text-sm sm:text-base text-neutral-100 leading-relaxed">
+                        <m.span variants={versusTick} className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand text-ink" aria-hidden="true">
                           <Check className="h-3 w-3" strokeWidth={3.5} />
-                        </motion.span>
+                        </m.span>
                         <span>{line}</span>
-                      </motion.li>
+                      </m.li>
                     ))}
-                  </motion.ul>
+                  </m.ul>
                 </div>
               </div>
-            </motion.div>
+            </m.div>
 
             {/* The usual agency: flat and quiet on purpose */}
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 32 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
@@ -604,7 +604,7 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
               className="h-full rounded-3xl bg-white border border-neutral-200 p-8 sm:p-10"
             >
               <h3 className="text-2xl font-semibold tracking-tight text-neutral-500">With the usual agency</h3>
-              <motion.ul
+              <m.ul
                 variants={versusList}
                 initial="hidden"
                 whileInView="visible"
@@ -612,17 +612,17 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
                 className="mt-7"
               >
                 {THE_USUAL.map((line) => (
-                  <motion.li key={line} variants={versusRow} className="flex items-start gap-3.5 py-4 border-t border-neutral-200 text-sm sm:text-base text-neutral-500 leading-relaxed">
+                  <m.li key={line} variants={versusRow} className="flex items-start gap-3.5 py-4 border-t border-neutral-200 text-sm sm:text-base text-neutral-500 leading-relaxed">
                     <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-neutral-100 text-neutral-400" aria-hidden="true">
                       <X className="h-3 w-3" strokeWidth={3} />
                     </span>
                     <span>{line}</span>
-                  </motion.li>
+                  </m.li>
                 ))}
-              </motion.ul>
-            </motion.div>
+              </m.ul>
+            </m.div>
 
-            <motion.span
+            <m.span
               initial={{ opacity: 0, scale: 0.4 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true, margin: '-60px' }}
@@ -631,7 +631,7 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
               aria-hidden="true"
             >
               VS
-            </motion.span>
+            </m.span>
           </div>
         </div>
       </section>

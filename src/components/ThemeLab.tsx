@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { m, AnimatePresence } from 'motion/react';
 import { Sparkles, Sliders, Check, Eye, Grid, EyeOff } from 'lucide-react';
 
 export type ThemePreset = 'classic' | 'cyber' | 'editorial' | 'emerald';
@@ -128,7 +128,7 @@ export default function ThemeLab() {
   return (
     <>
       {/* Floating Launcher Button */}
-      <motion.button
+      <m.button
         onClick={() => setIsOpen(!isOpen)}
         whileHover={{ scale: 1.08, y: -2 }}
         whileTap={{ scale: 0.95 }}
@@ -140,12 +140,12 @@ export default function ThemeLab() {
         <span className="absolute -top-1 -right-1 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-brand text-[8px] font-bold text-ink animate-pulse">
           Lab
         </span>
-      </motion.button>
+      </m.button>
 
       {/* Slide-out Customizer Interface */}
       <AnimatePresence>
         {isOpen && (
-          <motion.div
+          <m.div
             initial={{ opacity: 0, x: -80, scale: 0.95 }}
             animate={{ opacity: 1, x: 0, scale: 1 }}
             exit={{ opacity: 0, x: -80, scale: 0.95 }}
@@ -268,7 +268,7 @@ export default function ThemeLab() {
                 {showHalo ? <Eye className="h-4.5 w-4.5" /> : <EyeOff className="h-4.5 w-4.5" />}
               </button>
             </div>
-          </motion.div>
+          </m.div>
         )}
       </AnimatePresence>
     </>

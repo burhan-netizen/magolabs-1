@@ -1,5 +1,5 @@
 import { StrictMode, useState, useEffect, lazy, Suspense } from 'react';
-import { motion, AnimatePresence, MotionConfig, useScroll, useSpring } from 'motion/react';
+import { m, AnimatePresence, MotionConfig, LazyMotion, useScroll, useSpring } from 'motion/react';
 import { initAmbientEffects, refreshAmbientEffects } from './utils/ambient';
 import { PageId } from './types';
 import { lazyPage, LazyPage } from './utils/lazyPage';
@@ -35,6 +35,9 @@ const Privacy = lazyPage(() => import('./pages/Privacy'));
 const Terms = lazyPage(() => import('./pages/Terms'));
 const NotFound = lazyPage(() => import('./pages/NotFound'));
 const ThemeLab = lazy(() => import('./components/ThemeLab'));
+
+/** Animation features load in their own file after the page, so the first load stays small. */
+const loadMotionFeatures = () => import('./motionFeatures').then((mod) => mod.default);
 
 /** Which code-split page component renders a given page. */
 function pageComponentFor(page: PageId): LazyPage | null {
@@ -284,7 +287,7 @@ function AppContent({ initialPath }: AppProps) {
 
   return (
     <div className="min-h-screen flex flex-col bg-white dark:bg-[#1A1A1A] text-neutral-900 dark:text-[#F8F9FA] selection:bg-brand selection:text-ink transition-colors duration-300">
-      <motion.div className="scroll-progress" style={{ scaleX: progressScale }} aria-hidden="true" />
+      <m.div className="scroll-progress" style={{ scaleX: progressScale }} aria-hidden="true" />
 
       {/* Dynamic Header */}
       <Navbar
@@ -299,7 +302,7 @@ function AppContent({ initialPath }: AppProps) {
         {/* initial={false}: the first page is already on screen from the prerendered
             HTML, so it must not fade in again. Later page changes get a short fade. */}
         <AnimatePresence mode="wait" initial={false} onExitComplete={() => window.scrollTo({ top: 0, behavior: 'instant' })}>
-          <motion.div
+          <m.div
             key={`${currentPage}:${currentSlug ?? ''}`}
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
@@ -307,7 +310,7 @@ function AppContent({ initialPath }: AppProps) {
             transition={{ duration: 0.25, ease: [0.215, 0.61, 0.355, 1] }}
           >
             <Suspense fallback={null}>{renderActivePage()}</Suspense>
-          </motion.div>
+          </m.div>
         </AnimatePresence>
       </main>
 
@@ -350,11 +353,13 @@ export default function App({ initialPath }: AppProps = {}) {
     <StrictMode>
       {/* reducedMotion="user": visitors who ask their device for less motion get
           instant changes in place of every slide and fade on the site. */}
+      <LazyMotion features={loadMotionFeatures} strict>
       <MotionConfig reducedMotion="user">
         <LanguageProvider>
           <AppContent initialPath={initialPath} />
         </LanguageProvider>
       </MotionConfig>
+      </LazyMotion>
     </StrictMode>
   );
 }

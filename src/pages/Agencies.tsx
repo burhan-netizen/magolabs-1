@@ -1,5 +1,5 @@
 import { ArrowRight, Clock, EyeOff, FileCheck, Handshake, MessageCircle } from 'lucide-react';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { PageId } from '../types';
 import SEO from '../components/SEO';
 import PageLink from '../components/PageLink';
@@ -137,7 +137,7 @@ export default function Agencies({ onPageChange }: AgenciesProps) {
             {PROMISES.map((item, idx) => {
               const Icon = item.icon;
               return (
-                <motion.div
+                <m.div
                   key={item.title}
                   initial={{ opacity: 0, y: 32 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -155,7 +155,7 @@ export default function Agencies({ onPageChange }: AgenciesProps) {
                     <h3 className="text-lg font-semibold text-white">{item.title}</h3>
                     <p className="text-sm text-neutral-400 leading-relaxed transition-colors duration-300 group-hover:text-neutral-300">{item.desc}</p>
                   </div>
-                </motion.div>
+                </m.div>
               );
             })}
           </div>

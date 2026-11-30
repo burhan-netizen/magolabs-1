@@ -1,7 +1,7 @@
 ---
 title: "Website Design Cost in India 2026: What Should Your Business Actually Pay?"
 slug: "website-design-cost-in-india-2026-what-should-your-business-actually-pay"
-excerpt: "Wondering how much a professional website costs in India in 2026? Explore website design and development pricing, key cost factors, and how to choose the right web design partner for your business in Surat, Gujarat and beyond."
+excerpt: "A business website in India costs ₹15,000 to ₹1,50,000 in 2026, and more for ecommerce. See prices by website type, what drives the cost and what to avoid."
 author: "Burhan Kapasi"
 publishedDate: "2026-08-13T00:00+05:30"
 coverImage: "/images/insights/website-design-cost-in-india-2026-what-should-your-business-actually-pay.webp"

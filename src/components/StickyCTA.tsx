@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { AnimatePresence, LayoutGroup, motion, useReducedMotion } from 'motion/react';
+import { AnimatePresence, LayoutGroup, m, useReducedMotion } from 'motion/react';
 import { ArrowUp } from 'lucide-react';
 import { WhatsAppLogo } from './BrandIcons';
 import { WHATSAPP_URL } from '../utils/contactLinks';
@@ -54,7 +54,7 @@ export default function StickyCTA() {
       <LayoutGroup>
         <AnimatePresence initial={false}>
           {showTop && (
-            <motion.button
+            <m.button
               key="top"
               layout={!reduced}
               type="button"
@@ -68,10 +68,10 @@ export default function StickyCTA() {
               className="pointer-events-auto mr-1 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-white/90 text-neutral-900 shadow-[0_8px_24px_-12px_rgba(0,0,0,0.45)] ring-1 ring-black/10 backdrop-blur-md transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 dark:bg-neutral-800/90 dark:text-white dark:ring-white/15 dark:hover:bg-neutral-700 sm:mr-1.5 sm:h-11 sm:w-11"
             >
               <ArrowUp className="h-4 w-4 sm:h-[18px] sm:w-[18px]" strokeWidth={2.25} aria-hidden="true" />
-            </motion.button>
+            </m.button>
           )}
           {showChat && (
-            <motion.a
+            <m.a
               key="chat"
               layout={!reduced}
               id="sticky-whatsapp-btn"
@@ -89,7 +89,7 @@ export default function StickyCTA() {
               <span className="hidden max-w-0 overflow-hidden whitespace-nowrap text-sm font-semibold transition-[max-width,margin] duration-300 group-hover:ml-2 group-hover:max-w-[10rem] sm:inline-block">
                 Chat with Burhan
               </span>
-            </motion.a>
+            </m.a>
           )}
         </AnimatePresence>
       </LayoutGroup>

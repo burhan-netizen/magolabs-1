@@ -1,6 +1,6 @@
 import { Fragment, useState, useEffect } from 'react';
 import { Menu, X, ChevronDown, PhoneCall, Sun, Moon, ArrowUpRight } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
+import { m, AnimatePresence } from 'motion/react';
 import { PageId } from '../types';
 import PageLink from './PageLink';
 import { useLanguage } from '../context/LanguageContext';
@@ -192,7 +192,7 @@ export default function Navbar({
                     {/* Dropdown Menu */}
                     <AnimatePresence>
                       {isOpen && (
-                        <motion.div
+                        <m.div
                           id={`nav-dropdown-${item.id}`}
                           initial={{ opacity: 0, y: 10 }}
                           animate={{ opacity: 1, y: 0 }}
@@ -226,7 +226,7 @@ export default function Navbar({
                             </PageLink>
                             </Fragment>
                           ))}
-                        </motion.div>
+                        </m.div>
                       )}
                     </AnimatePresence>
                   </div>
@@ -268,7 +268,7 @@ export default function Navbar({
                 {isDarkMode ? <Sun className="h-4 w-4 text-amber-500 fill-amber-500/20" /> : <Moon className="h-4 w-4 text-neutral-600 dark:text-neutral-300" />}
               </button>
             )}
-            <motion.button
+            <m.button
               id="navbar-cta-btn"
               whileHover={{ y: -1, scale: 1.02, transition: { type: 'spring', stiffness: 400, damping: 20 } }}
               whileTap={{ scale: 0.98, y: 0 }}
@@ -277,7 +277,7 @@ export default function Navbar({
             >
               <PhoneCall className="h-4 w-4" />
               {t('nav.cta')}
-            </motion.button>
+            </m.button>
           </div>
 
           {/* Mobile Menu Button */}
@@ -306,7 +306,7 @@ export default function Navbar({
       {/* Mobile Drawer */}
       <AnimatePresence>
         {isOpen && (
-          <motion.div
+          <m.div
             id="mobile-drawer-overlay"
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
@@ -394,7 +394,7 @@ export default function Navbar({
                     )}
                   </button>
                 )}
-                <motion.button
+                <m.button
                   id="mobile-drawer-cta-btn"
                   whileHover={{ scale: 1.015 }}
                   whileTap={{ scale: 0.985 }}
@@ -403,10 +403,10 @@ export default function Navbar({
                 >
                   <PhoneCall className="h-5 w-5" />
                   {t('nav.cta')}
-                </motion.button>
+                </m.button>
               </div>
             </div>
-          </motion.div>
+          </m.div>
         )}
       </AnimatePresence>
     </header>

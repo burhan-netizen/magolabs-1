@@ -1,5 +1,5 @@
 import { Home, ArrowRight, Search, Briefcase, MessageSquare } from 'lucide-react';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import { PageId } from '../types';
 import PageLink from '../components/PageLink';
 import { updateDocumentSEO } from '../utils/seo';
@@ -29,7 +29,7 @@ export default function NotFound({ onPageChange }: NotFoundProps) {
       <div className="absolute inset-0 bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] dark:bg-[radial-gradient(#2d2d2d_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none opacity-60" />
 
       <div className="relative z-10 mx-auto max-w-2xl text-center space-y-8">
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
@@ -44,9 +44,9 @@ export default function NotFound({ onPageChange }: NotFoundProps) {
           <p className="text-sm text-neutral-500 dark:text-neutral-400 max-w-md mx-auto leading-relaxed">
             The link you followed may be broken, or the page may have moved. Let&apos;s get you back on track.
           </p>
-        </motion.div>
+        </m.div>
 
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4, delay: 0.1 }}
@@ -71,7 +71,7 @@ export default function NotFound({ onPageChange }: NotFoundProps) {
               </PageLink>
             );
           })}
-        </motion.div>
+        </m.div>
       </div>
     </section>
   );

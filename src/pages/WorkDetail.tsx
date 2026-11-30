@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { motion } from 'motion/react';
+import { m } from 'motion/react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -132,7 +132,7 @@ export default function WorkDetail({ id, onPageChange, onOpenCaseStudy }: WorkDe
       {/* The website, big, rising out of the dark opening */}
       <section className="relative bg-neutral-50 pb-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <motion.figure
+          <m.figure
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -154,7 +154,7 @@ export default function WorkDetail({ id, onPageChange, onOpenCaseStudy }: WorkDe
               height={900}
               className="block aspect-[1920/900] w-full object-cover object-top"
             />
-          </motion.figure>
+          </m.figure>
 
           {/* Measured results: the numbers before the story */}
           {project.results && project.results.length > 0 && (
@@ -179,7 +179,7 @@ export default function WorkDetail({ id, onPageChange, onOpenCaseStudy }: WorkDe
           <span className="eyebrow">The story</span>
           <div className="mt-8">
             {storyRows.map((row, i) => (
-              <motion.div
+              <m.div
                 key={row.label}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -192,7 +192,7 @@ export default function WorkDetail({ id, onPageChange, onOpenCaseStudy }: WorkDe
                   {row.label}
                 </h2>
                 <p className="md:col-span-8 text-lg leading-relaxed text-neutral-700">{row.text}</p>
-              </motion.div>
+              </m.div>
             ))}
           </div>
 

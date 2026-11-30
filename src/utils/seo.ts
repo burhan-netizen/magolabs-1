@@ -1,6 +1,5 @@
 import { PageId } from '../types';
-import type { AreaPageId } from '../data/areaSlugs';
-import { AREAS, areaIn } from '../data/areas';
+import { AREA_SLUGS, AREA_NAMES, areaInBySlug, type AreaPageId } from '../data/areaSlugs';
 import { getPathFromPage } from './pageRoutes';
 
 export interface SEOConfig {
@@ -288,11 +287,11 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
-  ...(Object.fromEntries(AREAS.map((area) => [area.id, {
-    title: `Best Website Design ${areaIn(area)}, Surat | Mago Labs`,
-    description: `Looking for the best web designer ${areaIn(area)}, Surat? Mago Labs designs and builds custom websites, SEO and Google Business Profiles for ${area.name} businesses.`,
-    ogTitle: `Website Design ${areaIn(area)}, Surat | Mago Labs`,
-    ogDescription: `Custom websites, SEO and Google Business Profiles for businesses ${areaIn(area)}. We come to you.`,
+  ...(Object.fromEntries(AREA_SLUGS.map((slug) => [`area-${slug}`, {
+    title: `Best Website Design ${areaInBySlug(slug)}, Surat | Mago Labs`,
+    description: `Looking for the best web designer ${areaInBySlug(slug)}, Surat? Mago Labs designs and builds custom websites, SEO and Google Business Profiles for ${AREA_NAMES[slug]} businesses.`,
+    ogTitle: `Website Design ${areaInBySlug(slug)}, Surat | Mago Labs`,
+    ogDescription: `Custom websites, SEO and Google Business Profiles for businesses ${areaInBySlug(slug)}. We come to you.`,
     ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
     ogType: 'website',
     twitterCard: 'summary_large_image',

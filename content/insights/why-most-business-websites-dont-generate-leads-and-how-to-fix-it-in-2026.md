@@ -1,7 +1,7 @@
 ---
 title: "Why Most Business Websites Don't Generate Leads (And How to Fix It in 2026)"
 slug: "why-most-business-websites-dont-generate-leads-and-how-to-fix-it-in-2026"
-excerpt: "Is your website getting visitors but not generating enquiries? Learn the biggest reasons business websites fail to convert and discover practical strategies to improve website design, SEO, user experience, and lead generation. Whether you're looking for the best web design company in Surat or planning a website redesign, this guide will help you build a website that actually grows your business."
+excerpt: "Getting visitors but no enquiries? The real reasons business websites fail to generate leads, and practical fixes for design, SEO, trust and calls to action."
 author: "Burhan Kapasi"
 publishedDate: "2026-08-06T00:00+05:30"
 coverImage: "/images/insights/why-most-business-websites-dont-generate-leads-and-how-to-fix-it-in-2026.webp"

@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { useStickyStack } from '../hooks/useStickyStack';
 import { screenshotSrcSet } from '../utils/images';
-import { motion, AnimatePresence } from 'motion/react';
+import { m, AnimatePresence } from 'motion/react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { CaseStudy } from '../types';
 import PageLink from './PageLink';
@@ -181,7 +181,7 @@ export default function WorkShowcase({ onOpenCaseStudy }: WorkShowcaseProps) {
                     }`}
                   >
                     {isActive && (
-                      <motion.span
+                      <m.span
                         layoutId="work-filter-pill"
                         className="absolute inset-0 rounded-full bg-brand"
                         transition={{ type: 'spring', stiffness: 420, damping: 34 }}
@@ -197,7 +197,7 @@ export default function WorkShowcase({ onOpenCaseStudy }: WorkShowcaseProps) {
           <div ref={gridRef} className="work-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <AnimatePresence mode="popLayout" initial={false}>
               {shown.map((project, idx) => (
-                <motion.div
+                <m.div
                   key={project.id}
                   layout
                   initial={{ opacity: 0, y: 24, scale: 0.97 }}
@@ -263,7 +263,7 @@ export default function WorkShowcase({ onOpenCaseStudy }: WorkShowcaseProps) {
                       </div>
                     </div>
                   </article>
-                </motion.div>
+                </m.div>
               ))}
             </AnimatePresence>
           </div>

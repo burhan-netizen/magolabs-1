@@ -1,5 +1,5 @@
 import { Fragment, useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type PointerEvent as ReactPointerEvent } from 'react';
-import { animate, motion, useMotionValue, useReducedMotion, useSpring, useTransform, type PanInfo } from 'motion/react';
+import { animate, m, useMotionValue, useReducedMotion, useSpring, useTransform, type PanInfo } from 'motion/react';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { TESTIMONIALS, TESTIMONIAL_INDUSTRIES, type Testimonial } from '../data/testimonials';
 import { getCaseStudyById } from '../data/caseStudies';
@@ -134,7 +134,7 @@ function DeckCard({ item, index, depth, total, reduced, returning, onThrown, reg
   const logo = study?.logoUrl;
 
   return (
-    <motion.div
+    <m.div
       className="deck-slot"
       style={{ zIndex: leaving ? total + 1 : total - depth }}
       initial={false}
@@ -147,7 +147,7 @@ function DeckCard({ item, index, depth, total, reduced, returning, onThrown, reg
       transition={reduced ? { duration: 0.3 } : SPRING}
       aria-hidden={!isTop}
     >
-      <motion.article
+      <m.article
         className={`deck-card ${FACES[index % FACES.length]} ${isTop ? 'is-top' : ''}`}
         style={{ x, y, rotate: tilt, opacity: fade }}
         drag={isTop && !reduced}
@@ -214,8 +214,8 @@ function DeckCard({ item, index, depth, total, reduced, returning, onThrown, reg
             View case study <ArrowUpRight className="h-4 w-4" />
           </PageLink>
         )}
-      </motion.article>
-    </motion.div>
+      </m.article>
+    </m.div>
   );
 }
 
@@ -387,7 +387,7 @@ export default function TestimonialDeck({ eyebrow = 'In their words', heading = 
               ))}
 
               {!reduced && (
-                <motion.span
+                <m.span
                   className="deck-badge"
                   style={{ x: badgeX, y: badgeY }}
                   initial={false}
@@ -396,7 +396,7 @@ export default function TestimonialDeck({ eyebrow = 'In their words', heading = 
                   aria-hidden="true"
                 >
                   Drag
-                </motion.span>
+                </m.span>
               )}
             </div>
 
