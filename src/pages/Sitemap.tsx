@@ -32,6 +32,7 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Website design and development', id: 'service-web-design' as PageId, description: 'Custom websites, designed and coded from a blank page' },
         { name: 'SEO', id: 'service-seo' as PageId, description: 'Get found on Google by people searching for what you sell' },
         { name: 'Google Business Profile', id: 'service-gbp' as PageId, description: 'Show up on Google Maps when someone nearby needs you' },
+        { name: 'Industries we build for', id: 'industries' as PageId, description: 'Every industry page in one place' },
         { name: 'Websites for Dentists', id: 'industry-dentists' as PageId, description: 'Dentist website design and SEO in Surat' },
         { name: 'Websites for Doctors and Clinics', id: 'industry-doctors' as PageId, description: 'Doctor and clinic websites in Surat' },
         { name: 'Websites for CA Firms', id: 'industry-ca-firms' as PageId, description: 'Trust-focused websites for chartered accountants' },

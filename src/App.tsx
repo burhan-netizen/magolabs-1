@@ -25,6 +25,7 @@ const Work = lazyPage(() => import('./pages/Work'));
 const WorkDetail = lazyPage(() => import('./pages/WorkDetail'));
 const Pricing = lazyPage(() => import('./pages/Pricing'));
 const Agencies = lazyPage(() => import('./pages/Agencies'));
+const Industries = lazyPage(() => import('./pages/Industries'));
 const IndustryDetail = lazyPage(() => import('./pages/IndustryDetail'));
 const AreaDetail = lazyPage(() => import('./pages/AreaDetail'));
 const Insights = lazyPage(() => import('./pages/Insights'));
@@ -56,6 +57,7 @@ function pageComponentFor(page: PageId): LazyPage | null {
     case 'work-detail': return WorkDetail;
     case 'pricing': return Pricing;
     case 'agencies': return Agencies;
+    case 'industries': return Industries;
     case 'industry-dentists':
     case 'industry-ca-firms':
     case 'industry-manufacturers':
@@ -263,6 +265,8 @@ function AppContent({ initialPath }: AppProps) {
         return <Pricing onPageChange={handlePageChange} />;
       case 'agencies':
         return <Agencies onPageChange={handlePageChange} />;
+      case 'industries':
+        return <Industries onPageChange={handlePageChange} />;
       case 'industry-dentists':
       case 'industry-ca-firms':
       case 'industry-manufacturers':

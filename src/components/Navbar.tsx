@@ -87,6 +87,7 @@ export default function Navbar({
         { label: t('nav.services.social'), id: 'service-social-media' as PageId },
         { label: t('nav.services.leads'), id: 'service-lead-generation' as PageId },
         { label: t('nav.services.ads'), id: 'service-paid-ads' as PageId },
+        { label: 'Industries we build for', id: 'industries' as PageId },
         { label: 'For Agencies (White Label)', id: 'agencies' as PageId },
       ],
     },
@@ -120,7 +121,7 @@ export default function Navbar({
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const isServiceActive = currentPage.startsWith('service-');
+  const isServiceActive = currentPage.startsWith('service-') || currentPage.startsWith('industr');
 
   return (
     <header

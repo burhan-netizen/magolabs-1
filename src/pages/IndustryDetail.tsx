@@ -75,7 +75,7 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
               onPageChange={onPageChange}
               items={[
                 { label: 'Home', page: 'home' },
-                { label: 'Work', page: 'work' },
+                { label: 'Industries', page: 'industries' },
                 { label: industry.label, path: getPathFromPage(industry.id) },
               ]}
             />

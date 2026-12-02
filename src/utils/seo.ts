@@ -161,6 +161,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  industries: {
+    title: 'Website Design by Industry in Surat | Mago Labs',
+    description: 'Websites for dentists, doctors, hospitals, CA firms, textile, builders, jewellers, solar, coaching and more, planned around how your customers decide.',
+    ogTitle: 'Website Design by Industry in Surat | Mago Labs',
+    ogDescription: 'Every website planned around the questions your customers ask before they call.',
+    ogImage: 'https://www.magolabs.in/og-image-services.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   agencies: {
     title: 'White Label Web Development for Agencies | Mago Labs',
     description: 'White label website design and development for agencies. Custom, hand-coded sites built under your brand, on time, with a direct line to the founder.',

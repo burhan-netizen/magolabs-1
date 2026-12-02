@@ -23,6 +23,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   work: '/work',
   pricing: '/pricing',
   agencies: '/agencies',
+  industries: '/industries',
   'industry-dentists': '/industries/dentists',
   'industry-ca-firms': '/industries/ca-firms',
   'industry-manufacturers': '/industries/manufacturers',

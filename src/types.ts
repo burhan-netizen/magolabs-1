@@ -16,6 +16,7 @@ export type PageId =
   | 'work-detail'
   | 'pricing'
   | 'agencies'
+  | 'industries'
   | 'industry-dentists'
   | 'industry-ca-firms'
   | 'industry-manufacturers'
