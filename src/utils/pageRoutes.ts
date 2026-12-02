@@ -31,6 +31,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-digital-products': '/industries/digital-products',
   'industry-doctors': '/industries/doctors',
   'industry-real-estate': '/industries/real-estate',
+  'industry-hospitals': '/industries/hospitals',
   'industry-diamond-jewellery': '/industries/diamond-jewellery',
   'industry-interior-designers': '/industries/interior-designers',
   'industry-solar': '/industries/solar',

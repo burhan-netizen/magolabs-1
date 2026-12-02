@@ -226,7 +226,7 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
   },
   'industry-doctors': {
     title: 'Doctor & Clinic Website Design in Surat | Mago Labs',
-    description: 'Website design and SEO for doctors, clinics and hospitals in Surat: doctor profiles, specialty pages, appointment booking and Google Maps setup.',
+    description: 'Website design and SEO for doctors and clinics in Surat: doctor profiles, specialty pages, appointment booking and Google Maps setup.',
     ogTitle: 'Doctor & Clinic Website Design in Surat | Mago Labs',
     ogDescription: 'A clinic website that shows your qualifications and makes booking easy.',
     ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
@@ -239,6 +239,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogTitle: 'Builder & Real Estate Website Design in Surat | Mago Labs',
     ogDescription: 'A website that presents every project properly and books site visits.',
     ogImage: 'https://www.magolabs.in/og-image-services.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-hospitals': {
+    title: 'Hospital Website Design & SEO in Surat | Mago Labs',
+    description: 'Hospital website design and SEO in Surat: a page per department, doctor profiles and OPD timings, emergency details on every page and appointment requests.',
+    ogTitle: 'Hospital Website Design & SEO in Surat | Mago Labs',
+    ogDescription: 'A hospital website that helps patients find the right department and reach you fast.',
+    ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },

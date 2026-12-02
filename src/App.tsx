@@ -63,6 +63,7 @@ function pageComponentFor(page: PageId): LazyPage | null {
     case 'industry-consultants':
     case 'industry-digital-products':
     case 'industry-doctors':
+    case 'industry-hospitals':
     case 'industry-diamond-jewellery':
     case 'industry-interior-designers':
     case 'industry-solar':
@@ -266,6 +267,7 @@ function AppContent({ initialPath }: AppProps) {
       case 'industry-consultants':
       case 'industry-digital-products':
       case 'industry-doctors':
+      case 'industry-hospitals':
       case 'industry-diamond-jewellery':
       case 'industry-interior-designers':
       case 'industry-solar':

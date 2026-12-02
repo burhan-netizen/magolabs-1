@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders';
 
 export interface Industry {
   id: IndustryId;
@@ -240,7 +240,7 @@ export const INDUSTRIES: Industry[] = [
     headline: 'Patients search for a doctor',
     headlineMark: 'before they visit.',
     intro:
-      'Most patients now look up a doctor online before the first visit. We design and build websites for doctors, clinics and hospitals in Surat that show your qualifications clearly and make an appointment one tap away.',
+      'Most patients now look up a doctor online before the first visit. We design and build websites for doctors and clinics in Surat that show your qualifications clearly and make an appointment one tap away.',
     problems: [
       { title: 'Patients cannot check your credentials.', desc: 'Your qualifications and years of practice reassure a new patient, but only if they can find them.' },
       { title: 'Your timings and location are hard to find.', desc: 'A patient who cannot quickly see when you are available and how to reach you calls another clinic.' },
@@ -264,9 +264,9 @@ export const INDUSTRIES: Industry[] = [
     local: {
       heading: 'Website design and SEO for doctors in Surat',
       paragraphs: [
-        'Whether you run a single clinic or a multispeciality hospital, patients in Surat compare doctors on Google before they book. A clear doctor website, with your qualifications, specialties, timings and location, is often what decides which clinic they call.',
-        'We build clinic and hospital websites with a page for each specialty and treatment, doctor profiles, booking in one tap and Google Maps. Then we set up local SEO and your Google Business Profile so nearby patients find you first.',
-        'We work with general physicians, specialists, skin and hair clinics, physiotherapists, eye and IVF centres, and multispeciality hospitals.',
+        'Whether you run a single clinic or a group practice, patients in Surat compare doctors on Google before they book. A clear doctor website, with your qualifications, specialties, timings and location, is often what decides which clinic they call.',
+        'We build clinic websites with a page for each specialty and treatment, doctor profiles, booking in one tap and Google Maps. Then we set up local SEO and your Google Business Profile so nearby patients find you first.',
+        'We work with general physicians, specialists, skin and hair clinics, physiotherapists, and eye and IVF centres. For multispeciality hospitals, see our hospital website design page.',
       ],
     },
   },
@@ -305,6 +305,46 @@ export const INDUSTRIES: Industry[] = [
         'From Vesu and Pal to Adajan and Dumas Road, Surat buyers research projects on Google and property portals before they visit. A builder website that shows each project clearly, with plans, amenities, location and RERA details, earns their trust before your sales team meets them.',
         'We build real estate websites for builders, developers and agents: project pages, site visit booking, brochure downloads that capture the enquiry, and an admin panel to keep availability current. SEO and your Google Business Profile help buyers find your projects by area.',
         'Every enquiry from your own website is yours alone, not shared with other builders on a portal.',
+      ],
+    },
+  },
+  {
+    id: 'industry-hospitals',
+    label: 'Hospitals',
+    eyebrow: 'Hospital website design and SEO in Surat',
+    headline: 'Patients compare hospitals',
+    headlineMark: 'before they walk in.',
+    intro:
+      'Before a planned surgery, a delivery or a specialist consultation, patients and their families look a hospital up online. We build hospital websites that show your departments, doctors and facilities clearly and make an appointment or an emergency call one tap away.',
+    problems: [
+      { title: 'Families cannot find the right department.', desc: 'A long, cluttered site makes a worried family hunt for the specialty they need, and many call another hospital instead.' },
+      { title: 'Your doctors and facilities do not show.', desc: 'Consultants, equipment, accreditations and insurance tie-ups are why patients choose a hospital, and most hospital websites bury them.' },
+      { title: 'Emergency and contact details are hard to reach.', desc: 'In an urgent moment, the emergency number and directions have to be visible on every page, especially on a phone.' },
+    ],
+    builds: [
+      'A page for each department and specialty',
+      'Doctor profiles with qualifications, registration and OPD timings',
+      'Emergency number, directions and Google Maps on every page',
+      'Appointment requests, click-to-call and WhatsApp',
+      'Facilities, accreditations, and insurance and TPA tie-ups up front',
+      'Admin panel so your team can update doctors and timings',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Can each department have its own page?', answer: 'Yes. We give every department and specialty its own page, with the doctors who practise there, the treatments offered and a way to book. It helps patients find what they need, and it helps those pages show up on Google.' },
+      { question: 'Can our team update doctor timings without a developer?', answer: 'Yes. We build an admin panel so your team can add a doctor, change OPD timings or update a department page themselves.' },
+      { question: 'Does the website follow NMC rules on advertising?', answer: 'We keep hospital websites factual, as the NMC conduct rules expect for doctors: qualifications, registration, specialties, timings and how to reach you, with no exaggerated claims or guaranteed results. You confirm the final content before launch.' },
+      { question: 'Can we show our accreditations and insurance tie-ups?', answer: 'Yes. Accreditations such as NABH, and the insurance companies and TPAs you work with, get a clear place on the site, so patients can check them before they come in. You confirm every detail before launch.' },
+      { question: 'How much does a hospital website cost in Surat?', answer: COST_ANSWER('hospital website') },
+      { question: 'Do you do SEO for hospitals in Surat?', answer: 'Yes. Patients search for the treatment and the area, like maternity hospital in Adajan or orthopaedic hospital in Surat. We build department pages around those searches and set up your Google Business Profile so your hospital shows up.' },
+      { question: 'How long does a hospital website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for hospitals in Surat',
+      paragraphs: [
+        'From Athwa and Majura Gate to Adajan, Vesu and Varachha, Surat has hospitals for every specialty, and patients compare them on Google before they choose. The hospital whose website answers their questions clearly is often the one they call.',
+        'We build hospital websites with a page for each department, doctor profiles and OPD timings, facilities and accreditations up front, and the emergency number and directions on every page.',
+        'Local SEO and your Google Business Profile help patients across Surat find the right department when they search.',
       ],
     },
   },
