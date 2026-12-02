@@ -159,6 +159,21 @@ export default function Footer({ onPageChange }: FooterProps) {
                 </PageLink>
               </li>
               <li>
+                <PageLink page="industry-ecommerce" onNavigate={() => handleLinkClick('industry-ecommerce')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
+                  E-commerce stores
+                </PageLink>
+              </li>
+              <li>
+                <PageLink page="industry-skin-clinics" onNavigate={() => handleLinkClick('industry-skin-clinics')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
+                  For skin and hair clinics
+                </PageLink>
+              </li>
+              <li>
+                <PageLink page="industry-coaching" onNavigate={() => handleLinkClick('industry-coaching')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
+                  For coaching institutes
+                </PageLink>
+              </li>
+              <li>
                 <PageLink page="industry-consultants" onNavigate={() => handleLinkClick('industry-consultants')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
                   For consultants
                 </PageLink>

@@ -19,6 +19,7 @@ const INDUSTRY_REVIEWS: Partial<Record<string, string[]>> = {
   'industry-consultants': ['denish-dalal', 'juhi-bais'],
   'industry-doctors': ['mihir-shah'],
   'industry-solar': ['manav-shah'],
+  'industry-skin-clinics': ['mihir-shah'],
   'industry-loan-advisors': ['juhi-bais'],
 };
 

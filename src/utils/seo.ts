@@ -296,6 +296,33 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-ecommerce': {
+    title: 'E-commerce Website Development in Surat | Mago Labs',
+    description: 'Custom e-commerce websites in Surat: product and category pages, cart, checkout with UPI and cards, and an admin panel for products, stock and orders.',
+    ogTitle: 'E-commerce Website Development in Surat | Mago Labs',
+    ogDescription: 'A store of your own that is fast, trustworthy and easy to buy from.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-skin-clinics': {
+    title: 'Skin & Hair Clinic Website Design in Surat | Mago Labs',
+    description: 'Website design and SEO for skin, hair and cosmetology clinics in Surat: treatment pages, doctor credentials, consultation booking and Google Maps.',
+    ogTitle: 'Skin & Hair Clinic Website Design in Surat | Mago Labs',
+    ogDescription: 'A clinic website that explains each treatment and makes booking easy.',
+    ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-coaching': {
+    title: 'Coaching Institute Website Design in Surat | Mago Labs',
+    description: 'Websites for coaching institutes and tuition classes in Surat: course pages with fees, faculty, honest results, a refund policy and demo class booking.',
+    ogTitle: 'Coaching Institute Website Design in Surat | Mago Labs',
+    ogDescription: 'A coaching website that answers parents\' questions and books demo classes.',
+    ogImage: 'https://www.magolabs.in/og-image-services.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   contact: {
     title: 'Contact Mago Labs | Free Website Audit in Surat',
     description: 'Get a free website audit from Mago Labs, Surat. Send your website address, or WhatsApp or call Burhan Kapasi directly on +91 9099245605.',

@@ -1,5 +1,5 @@
 ---
-title: "Website for a Coaching Institute: What Parents Check and What the 2024 Rules Ask For"
+title: "What Parents Check on a Coaching Institute's Website, and What the 2024 Rules Ask For"
 slug: "website-for-coaching-institute"
 excerpt: "A coaching class or tuition institute website has to win the trust of parents and students and stay inside India's 2024 coaching guidelines. Here is what to put on it, how to show results honestly, and how to turn visits into demo class bookings."
 author: "Burhan Kapasi"
@@ -114,4 +114,4 @@ Most searches are local: "maths tuition near me", "IIT JEE coaching in Vesu", "s
 
 ## Want a coaching website that parents trust and that fills batches?
 
-We design websites for coaching institutes and tuition classes with a page for every course and branch, a faculty section, an honest results page, and demo class booking by call, form or WhatsApp. See our [website design service](/services/web-design), our [Google Business Profile service](/services/google-business-profile) for branch listings, and our [paid ads service](/services/paid-ads) for admission season, or message us on WhatsApp at +91 9099245605.
+We design websites for coaching institutes and tuition classes with a page for every course and branch, a faculty section, an honest results page, and demo class booking by call, form or WhatsApp. See our [coaching institute website design in Surat](/industries/coaching-classes) page, our [Google Business Profile service](/services/google-business-profile) for branch listings, and our [paid ads service](/services/paid-ads) for admission season, or message us on WhatsApp at +91 9099245605.

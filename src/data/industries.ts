@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching';
 
 export interface Industry {
   id: IndustryId;
@@ -23,6 +23,7 @@ export interface Industry {
 
 const LAUNCH = getPackage('launch');
 const GROWTH = getPackage('growth');
+const COMMERCE = getPackage('commerce');
 
 const COST_ANSWER = (what: string) =>
   `Our website packages start from ${LAUNCH.inrLabel} for a ${what} with up to 5 pages, live in ${LAUNCH.days} days. Most businesses that want enquiries from Google choose Growth, from ${GROWTH.inrLabel}. Every package includes hosting, a CMS and a year of support, with no monthly fees.`;
@@ -540,6 +541,123 @@ export const INDUSTRIES: Industry[] = [
         'Gujarat is one of India\'s main timber gateways, and builders, contractors and furniture makers in Surat buy in bulk. Before they place a large order with a new supplier, they look the business up.',
         'We build timber websites with a catalogue by species, size and grade, your import origins and stock up front, and an enquiry form that captures the product and quantity so your team can quote quickly.',
         'An admin panel keeps the catalogue current, and SEO helps buyers searching for your products find you first.',
+      ],
+    },
+  },
+  {
+    id: 'industry-ecommerce',
+    label: 'E-commerce stores',
+    eyebrow: 'E-commerce website development in Surat',
+    headline: 'Shoppers decide in seconds',
+    headlineMark: 'whether your store feels safe to buy from.',
+    intro:
+      'A shopper who lands on your store from Google or Instagram judges it fast: does it load, does it look trustworthy, can they find the product and pay without fuss. We build custom online stores for brands, manufacturers and retailers that make buying easy and give you full ownership of the store.',
+    problems: [
+      { title: 'Marketplaces take the margin and the customer.', desc: 'Selling only on marketplaces means fees on every order and no way to reach the buyer again. Your own store keeps both.' },
+      { title: 'Slow, cluttered stores lose the sale.', desc: 'Every extra second and every confusing step between the product and payment costs you orders, especially on a phone.' },
+      { title: 'The store is hard to keep up to date.', desc: 'When adding a product, changing a price or running a sale needs a developer, the store falls behind the business.' },
+    ],
+    builds: [
+      'Product and category pages with search and filters',
+      'Cart, checkout and an Indian payment gateway',
+      'Fast, mobile-first pages built for shoppers on their phones',
+      'Admin panel for products, prices, stock and orders',
+      'WhatsApp and order updates for customers',
+      'SEO foundation so shoppers searching for your products find you',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'How much does an e-commerce website cost in Surat?', answer: `Our Commerce package starts from ${COMMERCE.inrLabel}, live in ${COMMERCE.days} days, with product and category pages, search and filters, cart, checkout and payment gateway integration. Every package includes hosting, a CMS and a year of support, with no monthly fees.` },
+      { question: 'Should we use Shopify, WooCommerce or a custom store?', answer: 'It depends on how many products you sell, how you want to manage them and what you want to own. We tell you honestly which suits you, and our guide comparing Shopify, WooCommerce and a custom store explains the trade-offs.' },
+      { question: 'Can we manage products and orders ourselves?', answer: 'Yes. We build an admin panel so your team can add products, change prices and stock, run offers and see orders without a developer.' },
+      { question: 'Which payment methods can customers use?', answer: 'We connect an Indian payment gateway, so customers can pay by UPI, cards, net banking and wallets, and cash on delivery if you offer it.' },
+      { question: 'Do you build stores for textile and saree businesses?', answer: 'Yes. Surat textile, saree and fashion brands are a natural fit: we plan categories, sizes, colours and fabric details so shoppers find the right piece fast.' },
+      { question: 'Do you do SEO for e-commerce stores?', answer: 'Yes. Shoppers search for the product, like cotton kurti online or Surat saree wholesale. We set up category and product pages around those searches so your store can show up for them.' },
+    ],
+    local: {
+      heading: 'E-commerce website development in Surat',
+      paragraphs: [
+        'Surat makes much of what India wears, and more of its textile, saree and fashion businesses now sell straight to buyers online. A store of your own lets you set your prices, keep your customers and stop paying a marketplace on every order.',
+        'We build custom online stores with clear categories, fast product pages, a simple checkout with UPI, cards and cash on delivery, and an admin panel your team can run every day.',
+        'SEO and fast, mobile-first pages help shoppers searching for your products find the store and buy without fuss.',
+      ],
+    },
+  },
+  {
+    id: 'industry-skin-clinics',
+    label: 'Skin and hair clinics',
+    eyebrow: 'Skin and hair clinic website design in Surat',
+    headline: 'Patients research a skin clinic',
+    headlineMark: 'long before they book.',
+    intro:
+      'Acne, hair fall, pigmentation or a cosmetic treatment: patients read up for weeks before they choose a dermatologist or a hair clinic. We build skin and hair clinic websites that explain each treatment clearly, show the doctor\'s credentials and make booking a consultation one tap away.',
+    problems: [
+      { title: 'Treatments are explained badly or not at all.', desc: 'A patient comparing laser, peels or hair treatments wants plain answers. A clinic that gives them earns the booking.' },
+      { title: 'Credentials get lost among offers.', desc: 'Discount banners and stock photos make a qualified dermatologist look like any salon. Patients look for the doctor behind the clinic.' },
+      { title: 'Nearby patients find other clinics first.', desc: 'People search for a skin or hair clinic in their area. If yours does not show up, you are not considered.' },
+    ],
+    builds: [
+      'A clear page for each treatment and concern',
+      'Doctor profiles with qualifications and registration',
+      'Consultation booking, call and WhatsApp on every page',
+      'Clinic timings, location and Google Maps',
+      'Admin panel to add treatments and update content',
+      'Local SEO and Google Business Profile setup',
+    ],
+    caseIds: ['drmihirshah'],
+    faqs: [
+      { question: 'Does the website follow NMC rules on advertising?', answer: 'We keep skin and hair clinic websites factual, as the NMC conduct rules expect: qualifications, registration, treatments, timings and how to reach you, with no exaggerated claims or guaranteed results. You stay responsible for the final content, so we take you through it before launch.' },
+      { question: 'Can we show before and after photos?', answer: 'Only with the patient\'s written consent, and in a way that stays factual and makes no promises about results. We will talk it through with you and you decide what goes on the site.' },
+      { question: 'Can each treatment have its own page?', answer: 'Yes. A page for each treatment or concern answers patients\' questions and gives Google a page to show for each search, like laser hair removal or hair fall treatment.' },
+      { question: 'How much does a skin clinic website cost in Surat?', answer: COST_ANSWER('clinic website') },
+      { question: 'Do you do SEO for skin and hair clinics?', answer: 'Yes. Patients search for the treatment and the area, like skin specialist in Vesu or hair transplant in Surat. We build treatment pages around those searches and set up your Google Business Profile.' },
+      { question: 'How long does a skin clinic website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for skin and hair clinics in Surat',
+      paragraphs: [
+        'From Adajan and Vesu to Varachha and City Light, Surat has dermatologists, hair clinics and cosmetology centres on almost every main road, and patients compare them online before they book a consultation.',
+        'We build skin and hair clinic websites with a page for each treatment, the doctor\'s qualifications up front, consultation booking in one tap, and clinic timings and directions.',
+        'Local SEO and your Google Business Profile help patients in your part of Surat find your clinic when they search for a treatment.',
+      ],
+    },
+  },
+  {
+    id: 'industry-coaching',
+    label: 'Coaching institutes',
+    eyebrow: 'Coaching institute website design in Surat',
+    headline: 'Parents check a coaching class',
+    headlineMark: 'before they pay the fees.',
+    intro:
+      'Parents and students compare coaching institutes carefully: courses, faculty, fees, results and what happens if a student leaves midway. We build coaching and tuition class websites that answer those questions honestly and turn visits into demo class bookings.',
+    problems: [
+      { title: 'Course details are hard to find.', desc: 'Duration, batch timings and fees buried in PDFs or WhatsApp messages make parents call around, and many call another institute.' },
+      { title: 'Results are shown in ways that raise doubts.', desc: 'Topper banners with no context can mislead, and the 2024 coaching advertising guidelines set rules on how results are shown.' },
+      { title: 'Booking a demo class takes too much effort.', desc: 'If a parent cannot book a demo or reach you in one tap, the interest fades before admission season ends.' },
+    ],
+    builds: [
+      'A page for each course with duration, batches and fees',
+      'Faculty pages with real qualifications',
+      'A clear fee refund and exit policy',
+      'Results shown honestly, with written consent',
+      'Demo class booking, call and WhatsApp on every page',
+      'Branch pages and Google Business Profile setup',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'What do the 2024 coaching guidelines mean for our website?', answer: 'The Ministry of Education\'s 2024 model guidelines expect coaching centres to publish details such as tutor qualifications, courses, fees and the refund policy, and the 2024 consumer authority guidelines limit how results and toppers are advertised. Whether the Ministry guidelines bind you depends on your state\'s rules. We build the site so these details are easy to keep accurate, and you confirm them before launch.' },
+      { question: 'Can we show our toppers and results?', answer: 'Yes, honestly and with each student\'s written consent, stating the course they took. We avoid guarantees of ranks or marks, which the guidelines do not allow.' },
+      { question: 'Can parents book a demo class on the website?', answer: 'Yes. We add demo class booking by form, call and WhatsApp on every page, so an interested parent can reach you in one step.' },
+      { question: 'How much does a coaching institute website cost in Surat?', answer: COST_ANSWER('coaching institute website') },
+      { question: 'Do you do SEO for coaching classes?', answer: 'Yes. Parents search for the course and the area, like NEET coaching in Adajan or class 10 tuition in Vesu. We build course and branch pages around those searches and set up your Google Business Profile.' },
+      { question: 'How long does a coaching institute website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for coaching classes in Surat',
+      paragraphs: [
+        'From Adajan and Vesu to Varachha and Katargam, Surat parents choose coaching for board exams, NEET, JEE and more, and most of them shortlist institutes online before they visit.',
+        'We build coaching institute websites with a page for each course and branch, faculty profiles, fees and a clear refund policy, results shown honestly, and demo class booking in one tap.',
+        'Local SEO and a Google Business Profile for each branch help parents in your area find you when admissions open.',
       ],
     },
   },
