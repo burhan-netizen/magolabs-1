@@ -1,5 +1,5 @@
 ---
-title: "Website for CA Firms: How One Practice Signed 34 New Clients in 3 Months"
+title: "How One CA Firm Signed 34 New Clients in 3 Months From Google"
 slug: "ca-firm-website-34-new-clients-case-study"
 excerpt: "What a chartered accountant's website needs to win clients from Google, shown through a real project: a CA firm with no website that signed 34 new clients within three months of launch."
 author: "Burhan Kapasi"
@@ -61,4 +61,4 @@ Read the full [Darshan Galani & Co. case study](/work/darshangalani).
 
 ## Want a website like this for your practice?
 
-We build websites for [CA firms](/industries/ca-firms) from a blank canvas, focused on trust and enquiries. [Get a free website audit](/contact) and we will show you what is holding your current site back, or see our [website packages and pricing](/pricing).
+We offer [CA firm website design in Surat](/industries/ca-firms), built from a blank canvas, focused on trust and enquiries. [Get a free website audit](/contact) and we will show you what is holding your current site back, or see our [website packages and pricing](/pricing).

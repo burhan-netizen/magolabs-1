@@ -1,5 +1,5 @@
 ---
-title: "Dental Clinic Website Design: How a New Clinic Went From 25 to 58 Patients a Day"
+title: "How a New Surat Dental Clinic Went From 25 to 58 Patients a Day"
 slug: "dental-clinic-website-design-case-study"
 excerpt: "What a dental clinic website needs to bring in new patients, shown through a real project: a new Surat clinic that went from 25 to 58 patients a day within two months of launch."
 author: "Burhan Kapasi"
@@ -67,4 +67,4 @@ If you answered no to two or more, your website is probably sending patients to 
 
 ## Want a website like this for your clinic?
 
-We build websites for [dentists and clinics](/industries/dentists), designed from a blank canvas and focused on booked appointments. [Get a free website audit](/contact) and we will tell you exactly what is stopping patients from booking, or see our [website packages and pricing](/pricing).
+We offer [dentist website design in Surat](/industries/dentists), designed from a blank canvas and focused on booked appointments. [Get a free website audit](/contact) and we will tell you exactly what is stopping patients from booking, or see our [website packages and pricing](/pricing).

@@ -1,5 +1,5 @@
 ---
-title: "Website for a Timber Business: What Bulk Buyers Look For Before They Call"
+title: "What Bulk Timber Buyers Look For Before They Call a Supplier"
 slug: "website-for-timber-business-case-study"
 excerpt: "What a timber importer or wood trading company needs on its website to win bulk buyers, shown through a real project for Santosh Timbers, built from scratch with a full product catalogue."
 author: "Burhan Kapasi"
@@ -54,4 +54,4 @@ Read the full [Santosh Timbers case study](/work/santoshtimbers).
 
 ## Want a website like this for your business?
 
-We build websites for [manufacturers, traders and B2B suppliers](/industries/manufacturers), designed from a blank canvas to win serious enquiries. If you are weighing marketplaces against your own site, read [IndiaMART vs your own website](/insights/indiamart-vs-own-website-for-manufacturers). Or [get a free website audit](/contact) and we will show you what buyers see when they look you up.
+We build [websites for timber traders and importers](/industries/timber-traders) and for [manufacturers, traders and B2B suppliers](/industries/manufacturers), designed from a blank canvas to win serious enquiries. If you are weighing marketplaces against your own site, read [IndiaMART vs your own website](/insights/indiamart-vs-own-website-for-manufacturers). Or [get a free website audit](/contact) and we will show you what buyers see when they look you up.

@@ -189,9 +189,9 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     twitterCard: 'summary_large_image'
   },
   'industry-manufacturers': {
-    title: 'Website Design for Manufacturers & B2B Suppliers | Mago Labs',
-    description: 'Websites for manufacturers and B2B suppliers: product catalogues, enquiry forms and admin panels that show buyers the real scale of your business.',
-    ogTitle: 'Websites for Manufacturers & B2B Suppliers | Mago Labs',
+    title: 'Manufacturer Website Design in Surat | Mago Labs',
+    description: 'Website design for manufacturers and B2B suppliers in Surat: product catalogues, enquiry forms and admin panels that show buyers your real scale.',
+    ogTitle: 'Manufacturer Website Design in Surat | Mago Labs',
     ogDescription: 'A website that shows buyers the real scale of your business.',
     ogImage: 'https://www.magolabs.in/og-image-manufacturers.jpg',
     ogType: 'website',
@@ -239,6 +239,51 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogTitle: 'Builder & Real Estate Website Design in Surat | Mago Labs',
     ogDescription: 'A website that presents every project properly and books site visits.',
     ogImage: 'https://www.magolabs.in/og-image-services.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-diamond-jewellery': {
+    title: 'Diamond & Jewellery Website Design in Surat | Mago Labs',
+    description: 'Website design and SEO for diamond manufacturers, traders and jewellery brands in Surat: collection pages, certifications up front and discreet enquiries.',
+    ogTitle: 'Diamond & Jewellery Website Design in Surat | Mago Labs',
+    ogDescription: 'A website that shows your goods and your standing before the first enquiry.',
+    ogImage: 'https://www.magolabs.in/og-image-services.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-interior-designers': {
+    title: 'Interior Designer Website Design in Surat | Mago Labs',
+    description: 'Portfolio websites for interior designers and architects in Surat: a page per project, your process, consultation booking and Google Maps setup.',
+    ogTitle: 'Interior Designer Website Design in Surat | Mago Labs',
+    ogDescription: 'A portfolio website that turns people who like your style into consultations.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-solar': {
+    title: 'Solar Company Website Design in Surat & Gujarat | Mago Labs',
+    description: 'Website design and SEO for solar companies: project pages, clear subsidy and installation steps, and quote requests for homes, businesses and industry.',
+    ogTitle: 'Solar Company Website Design in Surat & Gujarat | Mago Labs',
+    ogDescription: 'A solar website that shows your projects and turns research into quote requests.',
+    ogImage: 'https://www.magolabs.in/og-image-manufacturers.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-loan-advisors': {
+    title: 'Website Design for Loan Advisors & DSA Firms | Mago Labs',
+    description: 'Websites for loan advisors and DSA firms: separate paths for borrowers and partners, EMI and eligibility calculators, and your banking experience up front.',
+    ogTitle: 'Website Design for Loan Advisors & DSA Firms | Mago Labs',
+    ogDescription: 'A loan advisory website that looks established from day one.',
+    ogImage: 'https://www.magolabs.in/og-image-services.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-timber-traders': {
+    title: 'Website Design for Timber Traders & Importers | Mago Labs',
+    description: 'Websites for timber importers and traders: a catalogue by species, size and grade, your scale up front, and enquiry forms that capture product and quantity.',
+    ogTitle: 'Website Design for Timber Traders & Importers | Mago Labs',
+    ogDescription: 'A timber website that shows bulk buyers your range and your scale.',
+    ogImage: 'https://www.magolabs.in/og-image-manufacturers.jpg',
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },

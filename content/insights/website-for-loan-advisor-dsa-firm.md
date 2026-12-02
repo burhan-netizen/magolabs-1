@@ -1,5 +1,5 @@
 ---
-title: "Website for a Loan Advisor or DSA Firm: Built for Borrowers and Partners"
+title: "What a Loan Advisor's Website Must Do for Borrowers and DSA Partners"
 slug: "website-for-loan-advisor-dsa-firm"
 excerpt: "What a loan advisory, debt syndication or DSA firm needs on its website, shown through Centurion Strategic Ventures: separate paths for borrowers and partners, plus EMI and eligibility calculators."
 author: "Burhan Kapasi"
@@ -58,4 +58,4 @@ Read the full [Centurion Strategic Ventures case study](/work/centurion).
 
 ## Want a website like this for your firm?
 
-We build websites for [consultants and advisory firms](/industries/consultants), designed from a blank canvas around how your clients decide. [Get a free website audit](/contact), or see our [website packages and pricing](/pricing).
+We build [websites for loan advisors and DSA firms](/industries/loan-advisors) and for [consultants and advisory firms](/industries/consultants), designed from a blank canvas around how your clients decide. [Get a free website audit](/contact), or see our [website packages and pricing](/pricing).

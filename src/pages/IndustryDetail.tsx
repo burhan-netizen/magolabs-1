@@ -18,6 +18,8 @@ const INDUSTRY_REVIEWS: Partial<Record<string, string[]>> = {
   'industry-manufacturers': ['smit-antala', 'manav-shah'],
   'industry-consultants': ['denish-dalal', 'juhi-bais'],
   'industry-doctors': ['mihir-shah'],
+  'industry-solar': ['manav-shah'],
+  'industry-loan-advisors': ['juhi-bais'],
 };
 
 interface IndustryDetailProps {

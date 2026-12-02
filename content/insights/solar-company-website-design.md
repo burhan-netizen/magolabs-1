@@ -1,5 +1,5 @@
 ---
-title: "Solar Company Website Design: What B2B Buyers Check Before They Trust You"
+title: "What B2B Buyers Check Before They Trust a Solar Company Online"
 slug: "solar-company-website-design"
 excerpt: "What a solar EPC or energy distribution company needs on its website to win corporate buyers, shown through SolWay Energies, which went from no website to a site that backs up every sales call."
 author: "Burhan Kapasi"
@@ -54,4 +54,4 @@ Read the full [SolWay Energies case study](/work/solway).
 
 ## Want a website like this for your business?
 
-We build websites for [manufacturers and B2B suppliers](/industries/manufacturers), designed from a blank canvas to support your sales team. [Get a free website audit](/contact), or see our [website packages and pricing](/pricing).
+We build [solar company websites](/industries/solar) and websites for [manufacturers and B2B suppliers](/industries/manufacturers), designed from a blank canvas to support your sales team. [Get a free website audit](/contact), or see our [website packages and pricing](/pricing).

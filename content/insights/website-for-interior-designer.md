@@ -1,5 +1,5 @@
 ---
-title: "Website for an Interior Designer: What Clients Want to See Before They Call"
+title: "What Clients Want to See on an Interior Designer's Website Before They Call"
 slug: "website-for-interior-designer"
 excerpt: "An interior design website has to sell your taste, your process and your reliability before a client ever meets you. Here is what to put on it, how to show your portfolio, and how to turn visitors into consultation calls."
 author: "Burhan Kapasi"
@@ -109,4 +109,4 @@ Most local clients search with phrases like "interior designer in Surat" or "mod
 
 ## Want a website that wins interior design clients?
 
-We design fast, portfolio led websites for interior designers and studios, with a page for every project, a clear process section, and call and WhatsApp options that turn visitors into consultations. See our [website design service](/services/web-design) and our [Google Business Profile service](/services/google-business-profile), check package prices on the [pricing page](/pricing), or message us on WhatsApp at +91 9099245605.
+We design fast, portfolio led websites for interior designers and studios, with a page for every project, a clear process section, and call and WhatsApp options that turn visitors into consultations. See our [interior designer website design in Surat](/industries/interior-designers) page, our [website design service](/services/web-design) and our [Google Business Profile service](/services/google-business-profile), check package prices on the [pricing page](/pricing), or message us on WhatsApp at +91 9099245605.

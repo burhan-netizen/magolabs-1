@@ -1,5 +1,5 @@
 ---
-title: "Website for Diamond and Jewellery Businesses in Surat: What Buyers Expect"
+title: "What Diamond and Jewellery Buyers Expect to See Online Before They Enquire"
 slug: "website-for-diamond-jewellery-business-surat"
 excerpt: "What a Surat diamond manufacturer, trader or jewellery brand needs on its website: product presentation, certification details, trust signals, enquiry flow and global buyers."
 author: "Burhan Kapasi"
@@ -84,4 +84,4 @@ For retail jewellers, an online catalogue with "enquire" or "book a showroom vis
 
 ## Building a website for your diamond or jewellery business?
 
-We build premium, fast websites for Surat businesses that need to earn trust before the first call. See our [website design service](/services/web-design), or message us on WhatsApp at +91 9099245605 for a free audit.
+We build premium, fast websites for Surat businesses that need to earn trust before the first call. See our [diamond and jewellery website design in Surat](/industries/diamond-jewellery) page, or message us on WhatsApp at +91 9099245605 for a free audit.

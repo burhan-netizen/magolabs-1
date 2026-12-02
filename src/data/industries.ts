@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders';
 
 export interface Industry {
   id: IndustryId;
@@ -111,7 +111,7 @@ export const INDUSTRIES: Industry[] = [
   {
     id: 'industry-manufacturers',
     label: 'Manufacturers and B2B suppliers',
-    eyebrow: 'Websites for manufacturers and B2B suppliers',
+    eyebrow: 'Manufacturer website design in Surat and across India',
     headline: 'Buyers research suppliers',
     headlineMark: 'before they commit.',
     intro:
@@ -305,6 +305,201 @@ export const INDUSTRIES: Industry[] = [
         'From Vesu and Pal to Adajan and Dumas Road, Surat buyers research projects on Google and property portals before they visit. A builder website that shows each project clearly, with plans, amenities, location and RERA details, earns their trust before your sales team meets them.',
         'We build real estate websites for builders, developers and agents: project pages, site visit booking, brochure downloads that capture the enquiry, and an admin panel to keep availability current. SEO and your Google Business Profile help buyers find your projects by area.',
         'Every enquiry from your own website is yours alone, not shared with other builders on a portal.',
+      ],
+    },
+  },
+  {
+    id: 'industry-diamond-jewellery',
+    label: 'Diamond and jewellery businesses',
+    eyebrow: 'Diamond and jewellery website design in Surat',
+    headline: 'Buyers check your name online',
+    headlineMark: 'before they trust you with an order.',
+    intro:
+      'Surat cuts and polishes most of the world\'s diamonds, and trade buyers, retailers and jewellery customers now look a business up before they send an enquiry. We build websites that present your goods properly, show your certifications and make a discreet enquiry easy.',
+    problems: [
+      { title: 'Your standing does not show online.', desc: 'A business with decades in the trade can look like a newcomer if the website is old, thin or missing.' },
+      { title: 'Photos do not do the goods justice.', desc: 'Dull or slow images make fine work look ordinary, and a buyer moves on to a supplier whose site looks the part.' },
+      { title: 'Buyers cannot see what proves quality.', desc: 'Certification labs, hallmarking and your process reassure a buyer, but only if the website puts them where they look.' },
+    ],
+    builds: [
+      'Collection and product pages with sharp, fast-loading photos',
+      'Certification, hallmarking and process details up front',
+      'Discreet enquiry options: call, WhatsApp and a short form',
+      'Separate paths for trade buyers and retail customers',
+      'Admin panel so your team can add pieces and photos',
+      'SEO foundation so buyers searching for what you make find you',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Do you build websites for diamond manufacturers and traders, or only jewellery shops?', answer: 'Both. A manufacturer or trader needs a site that earns the trust of trade buyers and makes it easy to request stock or a meeting. A jewellery brand or showroom needs collection pages and an easy way to enquire or visit. We plan the site around who buys from you.' },
+      { question: 'Can we show our certifications and hallmarking on the website?', answer: 'Yes. We give certifications, the labs you work with and hallmarking details a clear place on the site, so a buyer can check them before they enquire. You confirm every detail before launch.' },
+      { question: 'Can the website sell jewellery online?', answer: 'Yes. Our Commerce package is built for online sales. Many jewellery businesses start with collection pages and enquiries, and add online sales once they know which pieces sell.' },
+      { question: 'How much does a diamond or jewellery website cost in Surat?', answer: COST_ANSWER('diamond or jewellery website') },
+      { question: 'Do you do SEO for diamond and jewellery businesses?', answer: 'Yes. Buyers search for the product and the place, like lab grown diamond manufacturer Surat or diamond jewellery showroom in Surat. We build pages around those searches and set up your Google Business Profile so nearby customers find your showroom.' },
+      { question: 'How long does a diamond or jewellery website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for diamond and jewellery businesses in Surat',
+      paragraphs: [
+        'From Varachha and Mahidharpura to Katargam and the Surat Diamond Bourse, the city\'s diamond trade runs on reputation. A buyer who has not met you yet looks you up first, and the website is often the first thing they judge.',
+        'We build diamond and jewellery websites with collection and product pages, certification and hallmarking details where buyers look for them, and discreet ways to enquire by call, WhatsApp or a short form. Trade buyers and retail customers each get a clear path.',
+        'An admin panel keeps the site current as stock changes, and SEO and your Google Business Profile help buyers find you when they search.',
+      ],
+    },
+  },
+  {
+    id: 'industry-interior-designers',
+    label: 'Interior designers and architects',
+    eyebrow: 'Interior designer website design in Surat',
+    headline: 'Clients choose a designer',
+    headlineMark: 'from the portfolio they can see.',
+    intro:
+      'Before a homeowner or business calls an interior designer or architect, they look through the work. We build portfolio websites that show your projects well, explain how you work and turn a visitor who likes your style into a consultation.',
+    problems: [
+      { title: 'Your best work is buried in Instagram.', desc: 'A feed mixes everything together. A client looking for a kitchen or an office has to scroll to find the project that would convince them.' },
+      { title: 'Clients cannot tell how you work.', desc: 'Without your process, timelines and what you handle, a client is unsure what hiring you involves and puts off the call.' },
+      { title: 'Nearby clients find other studios first.', desc: 'People search for an interior designer in their area. If your studio does not show up on Google, you are not considered.' },
+    ],
+    builds: [
+      'A page for each project, with photos and the brief behind it',
+      'Portfolio filtered by type: homes, offices, shops, restaurants',
+      'Your process, services and what a project involves',
+      'Consultation booking, call and WhatsApp on every page',
+      'Admin panel so you can add new projects yourself',
+      'SEO and Google Business Profile so nearby clients find you',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Can we add new projects to the website ourselves?', answer: 'Yes. We build an admin panel so you can add a project, its photos and a short description without a developer.' },
+      { question: 'We already post on Instagram. Do we need a website?', answer: 'Instagram shows your latest posts. A website lets a client find the exact kind of project they want, understand your process and contact you, and it can show up on Google when someone searches for an interior designer in their area.' },
+      { question: 'Do you build websites for architects too?', answer: 'Yes. Architects and interior designers both need a strong portfolio, a clear account of how they work and an easy way to start a conversation. We plan the site around the kind of projects you want more of.' },
+      { question: 'How much does an interior designer website cost in Surat?', answer: COST_ANSWER('portfolio website') },
+      { question: 'Do you do SEO for interior designers?', answer: 'Yes. Clients search for the service and the area, like interior designer in Vesu or office interior designer Surat. We build pages around those searches and set up your Google Business Profile.' },
+      { question: 'How long does an interior designer website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for interior designers in Surat',
+      paragraphs: [
+        'New homes in Vesu, Pal and Adajan, offices along Ring Road and showrooms across the city all start with someone looking for a designer they can trust. Most of them look through portfolios online before they call anyone.',
+        'We build interior design and architecture websites with a page for each project, a portfolio sorted by the kind of work, your process laid out simply, and call, WhatsApp and consultation booking on every page.',
+        'SEO and your Google Business Profile help clients in your part of Surat find your studio when they search.',
+      ],
+    },
+  },
+  {
+    id: 'industry-solar',
+    label: 'Solar companies',
+    eyebrow: 'Solar company website design in Surat and Gujarat',
+    headline: 'Solar buyers compare installers',
+    headlineMark: 'before they ask for a quote.',
+    intro:
+      'Homeowners, factories and corporate buyers research a solar company online before they invite a site survey. We build websites that show your projects, explain the process and subsidies clearly and turn that research into quote requests.',
+    problems: [
+      { title: 'Buyers cannot see your track record.', desc: 'Installed capacity, past projects and the brands you use are what convince a buyer, and most solar websites hide them or leave them out.' },
+      { title: 'Subsidies and process confuse people.', desc: 'A homeowner unsure how the subsidy or the approval works puts off the decision, or calls the installer who explained it clearly.' },
+      { title: 'Quote requests are hard to make.', desc: 'If asking for a quote means hunting for a phone number, many visitors leave before they ask.' },
+    ],
+    builds: [
+      'Project pages with capacity, location and photos',
+      'Separate pages for homes, businesses and industry',
+      'Clear steps for the survey, installation and subsidy process',
+      'Quote request form, call and WhatsApp on every page',
+      'Brands, warranties and certifications up front',
+      'SEO and Google Business Profile so local buyers find you',
+    ],
+    caseIds: ['solway'],
+    faqs: [
+      { question: 'Have you built websites for solar companies before?', answer: 'Yes. We built the website for SolWay Energies, a solar and B2B energy distributor, around the proof corporate buyers look for before they trust a new supplier.' },
+      { question: 'Can the website explain the rooftop solar subsidy?', answer: 'Yes. We can add a clear page on how the subsidy and the approval process work, linking to the official government portal for the current rules. You confirm the details before launch, and we keep the wording in line with the official source.' },
+      { question: 'Can homeowners and businesses get separate information?', answer: 'Yes. A homeowner and a factory owner ask different questions, so we give each their own page and their own quote request.' },
+      { question: 'How much does a solar company website cost?', answer: COST_ANSWER('solar company website') },
+      { question: 'Do you do SEO for solar companies?', answer: 'Yes. Buyers search for the service and the place, like rooftop solar installer Surat or solar EPC company Gujarat. We build pages around those searches and set up your Google Business Profile.' },
+      { question: 'How long does a solar company website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for solar companies in Surat and Gujarat',
+      paragraphs: [
+        'Gujarat is one of India\'s busiest solar markets, and Surat homeowners, textile units and factories all compare installers before they sign. A website that shows real projects and explains the process plainly wins that comparison.',
+        'We build solar websites with project pages, separate sections for homes and businesses, the survey, installation and subsidy steps laid out simply, and a quote request on every page.',
+        'SEO and your Google Business Profile help buyers in Surat and across Gujarat find you when they search for an installer.',
+      ],
+    },
+  },
+  {
+    id: 'industry-loan-advisors',
+    label: 'Loan advisors and DSA firms',
+    eyebrow: 'Website design for loan advisors and DSA firms',
+    headline: 'Borrowers check an advisor',
+    headlineMark: 'before they share their numbers.',
+    intro:
+      'A borrower is careful about who sees their finances, and a lender or partner checks you out before working with you. We build websites for loan advisors, DSA firms and debt syndicators that look established and give every visitor a clear next step.',
+    problems: [
+      { title: 'Every advisor looks the same.', desc: 'Generic loan sites with stock photos and long lists of products give a borrower no reason to choose you.' },
+      { title: 'Borrowers and partners get one muddled path.', desc: 'A borrower needs funding and a DSA partner wants to send you business. When the site speaks to both at once, it convinces neither.' },
+      { title: 'Your experience does not show.', desc: 'Years inside banks and NBFCs is your strongest selling point, and most advisory websites barely mention it.' },
+    ],
+    builds: [
+      'Separate enquiry paths for borrowers and partners',
+      'EMI and eligibility calculators',
+      'Directors and team section that shows your banking experience',
+      'A clear page for each loan type you arrange',
+      'WhatsApp shortcut and click-to-call',
+      'Fast, premium pages that look established from day one',
+    ],
+    caseIds: ['centurion'],
+    faqs: [
+      { question: 'Have you built websites for loan advisory firms before?', answer: 'Yes. We built the website for Centurion Strategic Ventures, a loan advisory and debt syndication firm, with separate enquiry flows for borrowers and partners, EMI and eligibility calculators and a directors section.' },
+      { question: 'Can the website have EMI and eligibility calculators?', answer: 'Yes. Calculators let a borrower check their numbers before they call, which brings you better prepared enquiries.' },
+      { question: 'Can we list the banks and NBFCs we work with?', answer: 'Yes, where you have their permission to use their names and logos. You confirm the list before launch.' },
+      { question: 'How much does a loan advisor website cost?', answer: COST_ANSWER('loan advisory website') },
+      { question: 'Do you do SEO for loan advisors?', answer: 'Yes. Borrowers search for the loan and the place, like business loan consultant Surat or home loan advisor near me. We build a page for each loan type around those searches and set up your Google Business Profile.' },
+      { question: 'How long does a loan advisor website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for loan advisors in Surat and Gujarat',
+      paragraphs: [
+        'Surat\'s traders, manufacturers and home buyers borrow constantly, and many of them look for an advisor online before they speak to their bank. The advisor who looks established and explains things plainly gets the call.',
+        'We build loan advisory websites with a page for each loan type, calculators that let a borrower check their numbers, separate paths for borrowers and DSA partners, and your team\'s experience up front.',
+        'SEO and your Google Business Profile help borrowers in Surat and across Gujarat find you when they search.',
+      ],
+    },
+  },
+  {
+    id: 'industry-timber-traders',
+    label: 'Timber traders and importers',
+    eyebrow: 'Website design for timber traders and importers',
+    headline: 'Bulk buyers check a supplier',
+    headlineMark: 'before they pick up the phone.',
+    intro:
+      'Contractors, furniture makers and builders buying timber in bulk want to know they are dealing with a real, established company. We build websites for timber importers and traders that show your range and your scale and make a bulk enquiry easy.',
+    problems: [
+      { title: 'Buyers find nothing to confirm your scale.', desc: 'A business built on years of relationships can look like a small yard if there is no website to show what it really handles.' },
+      { title: 'Your range is hard to see.', desc: 'Without a page for each species, size and grade, a buyer has to call just to find out whether you stock what they need.' },
+      { title: 'Enquiries come in without the details.', desc: 'A vague enquiry means a slow quote. A good form asks for the product and quantity up front.' },
+    ],
+    builds: [
+      'A product catalogue by species, size and grade',
+      'Your import origins, stock and yard details up front',
+      'An enquiry form that asks for product and quantity',
+      'Call and WhatsApp that reach your sales team',
+      'Admin panel to keep the catalogue current',
+      'SEO foundation so buyers searching for your products find you',
+    ],
+    caseIds: ['santoshtimbers'],
+    faqs: [
+      { question: 'Have you built a website for a timber business before?', answer: 'Yes. We built the website for Santosh Timbers, one of India\'s largest timber importers, from scratch, with a full product catalogue and a direct enquiry form.' },
+      { question: 'Can the website show our full range of timber?', answer: 'Yes. We plan a page for each species or product line with sizes, grades and photos, so a buyer knows what you stock before they call.' },
+      { question: 'Do you also build websites for plywood, laminate and building material traders?', answer: 'Yes. Any business selling materials in bulk needs the same things from a website: a clear catalogue, proof that it is established, and an enquiry that captures what the buyer needs.' },
+      { question: 'How much does a timber business website cost?', answer: COST_ANSWER('timber business website') },
+      { question: 'Do you do SEO for timber traders?', answer: 'Yes. Buyers search for the product and the place, like teak wood supplier Surat or timber importer Gujarat. We build product pages around those searches so the right buyers find you.' },
+      { question: 'How long does a timber business website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for timber traders in Surat and Gujarat',
+      paragraphs: [
+        'Gujarat is one of India\'s main timber gateways, and builders, contractors and furniture makers in Surat buy in bulk. Before they place a large order with a new supplier, they look the business up.',
+        'We build timber websites with a catalogue by species, size and grade, your import origins and stock up front, and an enquiry form that captures the product and quantity so your team can quote quickly.',
+        'An admin panel keeps the catalogue current, and SEO helps buyers searching for your products find you first.',
       ],
     },
   },
