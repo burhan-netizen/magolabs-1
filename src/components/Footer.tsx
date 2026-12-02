@@ -129,58 +129,8 @@ export default function Footer({ onPageChange }: FooterProps) {
                 </PageLink>
               </li>
               <li>
-                <PageLink page="industry-hospitals" onNavigate={() => handleLinkClick('industry-hospitals')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  For hospitals
-                </PageLink>
-              </li>
-              <li>
-                <PageLink page="industry-diamond-jewellery" onNavigate={() => handleLinkClick('industry-diamond-jewellery')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  For diamond and jewellery
-                </PageLink>
-              </li>
-              <li>
-                <PageLink page="industry-interior-designers" onNavigate={() => handleLinkClick('industry-interior-designers')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  For interior designers
-                </PageLink>
-              </li>
-              <li>
-                <PageLink page="industry-solar" onNavigate={() => handleLinkClick('industry-solar')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  For solar companies
-                </PageLink>
-              </li>
-              <li>
-                <PageLink page="industry-loan-advisors" onNavigate={() => handleLinkClick('industry-loan-advisors')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  For loan advisors
-                </PageLink>
-              </li>
-              <li>
-                <PageLink page="industry-timber-traders" onNavigate={() => handleLinkClick('industry-timber-traders')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  For timber traders
-                </PageLink>
-              </li>
-              <li>
-                <PageLink page="industry-ecommerce" onNavigate={() => handleLinkClick('industry-ecommerce')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  E-commerce stores
-                </PageLink>
-              </li>
-              <li>
-                <PageLink page="industry-skin-clinics" onNavigate={() => handleLinkClick('industry-skin-clinics')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  For skin and hair clinics
-                </PageLink>
-              </li>
-              <li>
-                <PageLink page="industry-coaching" onNavigate={() => handleLinkClick('industry-coaching')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  For coaching institutes
-                </PageLink>
-              </li>
-              <li>
-                <PageLink page="industry-consultants" onNavigate={() => handleLinkClick('industry-consultants')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  For consultants
-                </PageLink>
-              </li>
-              <li>
-                <PageLink page="industry-digital-products" onNavigate={() => handleLinkClick('industry-digital-products')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
-                  Sales pages
+                <PageLink page="industries" onNavigate={() => handleLinkClick('industries')} className="font-semibold hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
+                  All industries
                 </PageLink>
               </li>
             </ul>

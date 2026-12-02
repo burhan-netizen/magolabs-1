@@ -332,6 +332,33 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-restaurants': {
+    title: 'Restaurant & Cafe Website Design in Surat | Mago Labs',
+    description: 'Website design and SEO for restaurants and cafes in Surat: a menu you can update, table booking, party enquiries and direct ordering without app commission.',
+    ogTitle: 'Restaurant & Cafe Website Design in Surat | Mago Labs',
+    ogDescription: 'A restaurant website that shows your food and fills your tables.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-salons': {
+    title: 'Salon & Spa Website Design in Surat | Mago Labs',
+    description: 'Website design and SEO for salons and spas in Surat: service and price lists, galleries of your work, bridal enquiries and appointment booking.',
+    ogTitle: 'Salon & Spa Website Design in Surat | Mago Labs',
+    ogDescription: 'A salon website that shows your work and fills your appointment book.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
+  'industry-physiotherapists': {
+    title: 'Physiotherapy Clinic Website Design in Surat | Mago Labs',
+    description: 'Website design and SEO for physiotherapists in Surat: a page per condition, qualifications, home visit details and session booking by call or WhatsApp.',
+    ogTitle: 'Physiotherapy Clinic Website Design in Surat | Mago Labs',
+    ogDescription: 'A physio website that helps patients in pain find and book you.',
+    ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   contact: {
     title: 'Contact Mago Labs | Free Website Audit in Surat',
     description: 'Get a free website audit from Mago Labs, Surat. Send your website address, or WhatsApp or call Burhan Kapasi directly on +91 9099245605.',

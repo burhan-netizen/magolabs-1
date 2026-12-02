@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists';
 
 export interface Industry {
   id: IndustryId;
@@ -658,6 +658,123 @@ export const INDUSTRIES: Industry[] = [
         'From Adajan and Vesu to Varachha and Katargam, Surat parents choose coaching for board exams, NEET, JEE and more, and most of them shortlist institutes online before they visit.',
         'We build coaching institute websites with a page for each course and branch, faculty profiles, fees and a clear refund policy, results shown honestly, and demo class booking in one tap.',
         'Local SEO and a Google Business Profile for each branch help parents in your area find you when admissions open.',
+      ],
+    },
+  },
+  {
+    id: 'industry-restaurants',
+    label: 'Restaurants and cafes',
+    eyebrow: 'Restaurant and cafe website design in Surat',
+    headline: 'Diners check the menu online',
+    headlineMark: 'before they choose where to eat.',
+    intro:
+      'Before a family dinner, a date or a party booking, people look up the menu, the photos and the location. We build restaurant and cafe websites that show your food properly, keep the menu current and make a table booking, a party enquiry or a direct order easy.',
+    problems: [
+      { title: 'Your menu lives only on delivery apps.', desc: 'When the only menu online is on an aggregator, every order through it costs you commission, and the customer belongs to the app.' },
+      { title: 'Photos and timings are out of date.', desc: 'Old prices, missing dishes or wrong timings send a diner somewhere else, and they rarely tell you why.' },
+      { title: 'Party and catering enquiries get lost.', desc: 'Birthday, kitty party and corporate bookings are your best orders, and most restaurant websites give them no clear way in.' },
+    ],
+    builds: [
+      'A menu page your team can update in minutes',
+      'Food and ambience photos that load fast on phones',
+      'Table booking, call and WhatsApp on every page',
+      'Party, catering and banquet enquiry forms',
+      'Direct ordering, so repeat customers can skip the apps',
+      'Google Business Profile and local SEO setup',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Can we update the menu and prices ourselves?', answer: 'Yes. We build an admin panel so your team can change dishes, prices and photos without a developer, so the website always matches what you serve.' },
+      { question: 'Can customers order directly from our website?', answer: 'Yes. We can add direct ordering with online payment or cash on delivery, so regular customers can order from you without going through a delivery app.' },
+      { question: 'Can we take party and catering enquiries?', answer: 'Yes. A separate enquiry form for parties, catering and banquets asks for the date, number of guests and budget, so your team can reply with a quote quickly.' },
+      { question: 'How much does a restaurant website cost in Surat?', answer: COST_ANSWER('restaurant website') },
+      { question: 'Do you do SEO for restaurants and cafes?', answer: 'Yes. Diners search for food and an area, like best cafe in Vesu or Gujarati thali in Adajan. We set up your Google Business Profile and build pages around those searches so nearby diners find you.' },
+      { question: 'How long does a restaurant website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for restaurants and cafes in Surat',
+      paragraphs: [
+        'Surat is a city that eats out, from VR Mall and Dumas Road to the cafes of Vesu, Pal and Adajan. With new places opening every month, diners look up the menu, photos and reviews before they choose.',
+        'We build restaurant and cafe websites with a menu your team keeps current, fast photo galleries, table booking and WhatsApp, party and catering enquiries, and direct ordering for regulars.',
+        'Your Google Business Profile and local SEO help hungry people nearby find you when they search.',
+      ],
+    },
+  },
+  {
+    id: 'industry-salons',
+    label: 'Salons and spas',
+    eyebrow: 'Salon and spa website design in Surat',
+    headline: 'Clients pick a salon',
+    headlineMark: 'from what they see online.',
+    intro:
+      'Whether it is a haircut, a bridal package or a spa day, clients compare salons by their work, their services and how easy it is to book. We build salon and spa websites that show your work, list your services and prices clearly and fill your appointment book.',
+    problems: [
+      { title: 'Your work is only on Instagram.', desc: 'A feed mixes everything together. A bride looking for makeup or a client looking for a colour specialist has to scroll to find proof.' },
+      { title: 'Services and prices are unclear.', desc: 'If a client cannot see what you offer and roughly what it costs, they message three salons and book with the one that replies first.' },
+      { title: 'Booking needs a phone call.', desc: 'Many clients want to book late at night. If they cannot, they book wherever they can.' },
+    ],
+    builds: [
+      'Service and price list your team can update',
+      'Galleries for hair, makeup, bridal, nails and spa work',
+      'Appointment booking, call and WhatsApp on every page',
+      'Bridal and package enquiry forms',
+      'Stylist and therapist profiles',
+      'Google Business Profile and local SEO setup',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Can clients book appointments on the website?', answer: 'Yes. We add appointment requests by form, call and WhatsApp, and can connect a booking tool you already use, so clients can book any time of day.' },
+      { question: 'Can we show bridal packages separately?', answer: 'Yes. Bridal and party packages get their own page with your work and an enquiry form that asks for the date and the services needed.' },
+      { question: 'Can we update services, prices and photos ourselves?', answer: 'Yes. We build an admin panel so you can change prices, add services and upload new work without a developer.' },
+      { question: 'How much does a salon website cost in Surat?', answer: COST_ANSWER('salon website') },
+      { question: 'Do you do SEO for salons and spas?', answer: 'Yes. Clients search for the service and the area, like bridal makeup in Adajan or unisex salon in Vesu. We set up your Google Business Profile and build pages around those searches.' },
+      { question: 'How long does a salon website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for salons and spas in Surat',
+      paragraphs: [
+        'From bridal studios in Adajan and Pal to unisex salons and spas across Vesu, City Light and Ghod Dod Road, Surat clients look at work and prices online before they book, especially for weddings.',
+        'We build salon and spa websites with clear service and price lists, galleries of your real work, stylist profiles, bridal enquiry forms and booking by form, call or WhatsApp.',
+        'Your Google Business Profile and local SEO help clients nearby find you when they search for a salon.',
+      ],
+    },
+  },
+  {
+    id: 'industry-physiotherapists',
+    label: 'Physiotherapists',
+    eyebrow: 'Physiotherapy clinic website design in Surat',
+    headline: 'Patients in pain search',
+    headlineMark: 'for a physio nearby.',
+    intro:
+      'Back pain, a sports injury or recovery after surgery: patients search for a physiotherapist they can reach easily and trust. We build physiotherapy clinic websites that explain the conditions you treat, show your qualifications and make booking a session simple.',
+    problems: [
+      { title: 'Patients cannot tell what you treat.', desc: 'A list of machines means little to a patient. They search for their problem, like knee pain or a frozen shoulder, and want to know you treat it.' },
+      { title: 'Home visits and timings are hidden.', desc: 'Many patients cannot travel. If home visits, timings and fees are not clear, they call someone else.' },
+      { title: 'Nearby patients find other clinics first.', desc: 'People search for a physiotherapist near them. If your clinic does not show up, you are not considered.' },
+    ],
+    builds: [
+      'A page for each condition and treatment',
+      'Physiotherapist profiles with qualifications',
+      'Home visit and clinic session details',
+      'Session booking, call and WhatsApp on every page',
+      'Clinic timings, location and Google Maps',
+      'Local SEO and Google Business Profile setup',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Can each condition we treat have its own page?', answer: 'Yes. A page for back pain, knee pain, sports injuries, post-surgery rehab and the other conditions you treat answers patients\' questions and gives Google a page to show for each search.' },
+      { question: 'Can we offer home visit bookings?', answer: 'Yes. We add a home visit section with the areas you cover and a booking request that asks for the patient\'s location and condition.' },
+      { question: 'Will the website make claims about results?', answer: 'No. We keep the content factual: your qualifications, the conditions you treat, how a session works and how to reach you, with no promised outcomes. You confirm the final content before launch.' },
+      { question: 'How much does a physiotherapy clinic website cost in Surat?', answer: COST_ANSWER('clinic website') },
+      { question: 'Do you do SEO for physiotherapists?', answer: 'Yes. Patients search for the problem and the area, like physiotherapist in Adajan or back pain treatment in Vesu. We build condition pages around those searches and set up your Google Business Profile.' },
+      { question: 'How long does a physiotherapy website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for physiotherapists in Surat',
+      paragraphs: [
+        'Across Surat, from Adajan and Pal to Vesu and Varachha, patients with pain or an injury search for a physiotherapist close to home, and often for one who can visit them.',
+        'We build physiotherapy clinic websites with a page for each condition you treat, your qualifications, home visit details and booking by form, call or WhatsApp.',
+        'Local SEO and your Google Business Profile help patients in your part of Surat find your clinic when they need it.',
       ],
     },
   },
