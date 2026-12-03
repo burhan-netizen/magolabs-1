@@ -84,7 +84,7 @@ What this means for your SEO:
 - **Let Google reviews do the trust work.** Reviews live on Google, written by patients, not published by you. Do not copy them onto the website as testimonials.
 - **Keep every claim checkable.** "BDS, MDS (Endodontics), 15 years in practice" is fine. "Painless root canal guaranteed" is not.
 
-Doctors in other specialities follow the NMC's rules instead, which we cover in our [NMC advertising guidelines article](/insights/nmc-advertising-guidelines-2026-doctor-clinic-website). If you are unsure about a specific line, check with the Gujarat State Dental Council before you publish.
+Doctors in other specialities follow the NMC's rules instead, which we cover in our [NMC advertising guidelines article](/insights/nmc-advertising-guidelines-2026-doctor-clinic-website). Our [doctor SEO guide for Surat](/insights/doctor-seo-surat) shows how those rules shape SEO for medical clinics. If you are unsure about a specific line, check with the Gujarat State Dental Council before you publish.
 
 ## Reviews: how to get them without breaking rules
 

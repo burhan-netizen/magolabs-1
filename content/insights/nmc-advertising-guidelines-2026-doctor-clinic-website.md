@@ -60,7 +60,7 @@ The notice sets out graded penalties for doctors, from a warning and ethics trai
 
 ## How to stay visible on Google without breaking the rules
 
-The good news: the things that actually bring patients through Google are mostly **factual information**, which the guidelines allow.
+The good news: the things that actually bring patients through Google are mostly **factual information**, which the guidelines allow. For a full plan, with what we found checking 20 Surat clinic websites, see our guide to [doctor SEO in Surat](/insights/doctor-seo-surat).
 
 ### 1. Make your Google Business Profile complete and accurate
 
