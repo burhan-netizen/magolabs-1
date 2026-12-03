@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms';
 
 export interface Industry {
   id: IndustryId;
@@ -775,6 +775,47 @@ export const INDUSTRIES: Industry[] = [
         'Across Surat, from Adajan and Pal to Vesu and Varachha, patients with pain or an injury search for a physiotherapist close to home, and often for one who can visit them.',
         'We build physiotherapy clinic websites with a page for each condition you treat, your qualifications, home visit details and booking by form, call or WhatsApp.',
         'Local SEO and your Google Business Profile help patients in your part of Surat find your clinic when they need it.',
+      ],
+    },
+  },
+  {
+    id: 'industry-gyms',
+    label: 'Gyms and fitness studios',
+    eyebrow: 'Gym and fitness studio website design in Surat',
+    headline: 'People compare gyms online',
+    headlineMark: 'before they walk in for a trial.',
+    intro:
+      'Before joining a gym, people want to know the fees, the timings, whether there is a ladies-only batch and whether they can try it first. We build gym and fitness studio websites in Surat that answer those questions plainly, show your real floor and trainers, and turn a visit into a booked trial.',
+    problems: [
+      { title: 'Your fees are a secret.', desc: 'When plans are only shared on WhatsApp after someone asks, many people never ask. They join the gym that showed its monthly, quarterly and yearly plans up front.' },
+      { title: 'Timings and batches are out of date.', desc: 'Morning and evening slots, ladies-only batches, class schedules and Sunday hours change often. If the website is wrong, the first visit starts with a closed door or the wrong batch.' },
+      { title: 'Instagram cannot rank for you.', desc: 'Reels show energy, but they do not answer what people search for, like a gym near them in Vesu or a ladies gym in Adajan, and Google does not rank a feed for those searches.' },
+    ],
+    builds: [
+      'Membership plans and fees your team can update',
+      'Batch timings, ladies-only batches and class schedules',
+      'Trial booking, call and WhatsApp on every page',
+      'Trainer profiles with their real certifications',
+      'Real photos of your floor, equipment and studios',
+      'Branch pages, Google Maps and local SEO setup',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Should we show membership fees on the website?', answer: 'In most cases, yes. People compare gyms on price, timings and distance, and a plan table answers the first question before they call. Your team can update plans and offers from the admin panel, and your pause, freeze and refund rules sit next to the plans so members know the terms before they pay. You decide what goes live.' },
+      { question: 'Can people book a trial on the website?', answer: 'Yes. A trial request by form, call or WhatsApp, with the branch and batch already filled in, so your front desk knows who is coming and when. Under the CCPA\'s 2022 guidelines on misleading advertisements, a trial you call free has to be free, so if your trial has a charge, we show it as a paid trial.' },
+      { question: 'Can we show member transformations?', answer: 'Only real ones, with each member\'s written consent, saying what they did and over how long. The Consumer Protection Act, 2019 and the CCPA\'s 2022 guidelines treat false guarantees and claims you cannot back up as misleading, so we avoid promises like a fixed weight loss in a fixed number of days. You confirm the final content before launch.' },
+      { question: 'Can ladies-only batches have their own section?', answer: 'Yes. Ladies-only batches get their own timings, plans and details of what is included, like Zumba, yoga or group classes, so a woman deciding whether to join can see everything without having to ask.' },
+      { question: 'Can members renew or pay online?', answer: 'Yes. We can add online payment by UPI and cards for new memberships and renewals, linked to the plans on the site.' },
+      { question: 'How much does a gym website cost in Surat?', answer: COST_ANSWER('gym website') },
+      { question: 'Do you do SEO for gyms in Surat?', answer: 'Yes. People search for the workout and the area, like gym in Vesu, ladies gym in Adajan or yoga classes in Pal. We build branch and programme pages around those searches and set up a Google Business Profile for each branch.' },
+      { question: 'How long does a gym website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for gyms in Surat',
+      paragraphs: [
+        'Surat has gyms on almost every main road, from large unisex gyms in Vesu, Adajan and Pal to ladies-only studios, yoga centres and functional training boxes across Varachha, Katargam and Piplod. Most people shortlist two or three online, check the fees and timings, and walk into the one that made it easy.',
+        'Many Surat gyms run separate ladies-only batches, and some close on Sundays or run more than one branch. We build gym websites where each branch has its own page with its address, timings, batches and plans, so the right details show up for the right part of the city.',
+        'Local SEO and a Google Business Profile for each branch help people nearby find you when they search, and the website gives them a reason to book a trial instead of scrolling on.',
       ],
     },
   },

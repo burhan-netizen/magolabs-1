@@ -37,6 +37,7 @@ export type PageId =
   | 'industry-restaurants'
   | 'industry-salons'
   | 'industry-physiotherapists'
+  | 'industry-gyms'
   | 'insights'
   | 'insights-detail'
   | 'contact'

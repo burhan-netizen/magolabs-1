@@ -359,6 +359,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-gyms': {
+    title: 'Gym & Fitness Studio Website Design in Surat | Mago Labs',
+    description: 'Website design and SEO for gyms in Surat: membership plans, batch and ladies-only timings, trainer profiles, trial booking and a page for each branch.',
+    ogTitle: 'Gym & Fitness Studio Website Design in Surat | Mago Labs',
+    ogDescription: 'A gym website that shows your plans and timings and books trials.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   contact: {
     title: 'Contact Mago Labs | Free Website Audit in Surat',
     description: 'Get a free website audit from Mago Labs, Surat. Send your website address, or WhatsApp or call Burhan Kapasi directly on +91 9099245605.',

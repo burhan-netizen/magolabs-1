@@ -44,6 +44,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-restaurants': '/industries/restaurants',
   'industry-salons': '/industries/salons',
   'industry-physiotherapists': '/industries/physiotherapists',
+  'industry-gyms': '/industries/gyms',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',
