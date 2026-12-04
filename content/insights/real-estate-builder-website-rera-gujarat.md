@@ -71,7 +71,7 @@ A builder website is a lead machine, so plan the path from page to phone call:
 - **A short site visit form** with name, phone, preferred unit type and preferred day. Ask for more later, on the call.
 - **Brochure download after a phone number**, if you want to capture leads, but keep the floor plans visible without a form. Buyers who cannot see plans leave.
 - **One landing page per project for ads.** When you run Google or Meta ads, send traffic to the project's own page, not your home page. Read [Google Ads vs SEO](/insights/google-ads-vs-seo-for-small-business) to decide where to start.
-- **A Google Business Profile for each site office**, with correct hours, photos and the project name, so people searching the area find you on Maps. Our guide on [ranking on Google Maps in Surat](/insights/how-to-rank-on-google-maps-in-surat) covers the steps.
+- **A Google Business Profile for each site office**, with correct hours, photos and the project name, so people searching the area find you on Maps. Our guide on [ranking on Google Maps in Surat](/insights/how-to-rank-on-google-maps-in-surat) covers the steps. Our guide to [builder SEO in Surat](/insights/builder-seo-surat) covers which searches project pages can win and which offices qualify for a profile.
 
 ## Common mistakes on builder websites
 
