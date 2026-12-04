@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres';
 
 export interface Industry {
   id: IndustryId;
@@ -816,6 +816,47 @@ export const INDUSTRIES: Industry[] = [
         'Surat has gyms on almost every main road, from large unisex gyms in Vesu, Adajan and Pal to ladies-only studios, yoga centres and functional training boxes across Varachha, Katargam and Piplod. Most people shortlist two or three online, check the fees and timings, and walk into the one that made it easy.',
         'Many Surat gyms run separate ladies-only batches, and some close on Sundays or run more than one branch. We build gym websites where each branch has its own page with its address, timings, batches and plans, so the right details show up for the right part of the city.',
         'Local SEO and a Google Business Profile for each branch help people nearby find you when they search, and the website gives them a reason to book a trial instead of scrolling on.',
+      ],
+    },
+  },
+  {
+    id: 'industry-ivf-centres',
+    label: 'IVF and fertility centres',
+    eyebrow: 'IVF centre website design in Surat',
+    headline: 'Couples read for months',
+    headlineMark: 'before they call a fertility clinic.',
+    intro:
+      'Choosing an IVF centre is a private and often painful decision, and most couples research quietly online long before they book a first consultation. We build websites for IVF and fertility centres in Surat that explain treatments in plain words, show who your specialists are, keep enquiries discreet and stay within the ART Act and PCPNDT rules.',
+    problems: [
+      { title: 'Big promises make couples wary.', desc: 'Pages full of the best IVF centre, huge success numbers and guaranteed results look like every other clinic. Couples who have read for months trust a site that explains the process honestly and tells them what to expect.' },
+      { title: 'Treatments are explained in jargon.', desc: 'IUI, ICSI, frozen embryo transfer and egg freezing mean little to a couple at the start. If no page explains each one simply, who it suits and how many visits it takes, they keep searching.' },
+      { title: 'Enquiring feels too exposed.', desc: 'Many couples do not want to call a front desk or explain their situation in a crowded waiting area. A long form or a public-feeling contact page puts off the very people who are ready to reach out.' },
+    ],
+    builds: [
+      'A plain-language page for each treatment, from IUI to egg freezing',
+      'Specialist profiles with qualifications and registration',
+      'A short, private consultation request by form or WhatsApp',
+      'What happens at the first visit, the tests and a typical cycle',
+      'ART registration details and a page on how you protect privacy',
+      'Local SEO and Google Business Profile setup for your centre',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'What can an IVF centre say on its website under the ART Act?', answer: 'Section 32 of the Assisted Reproductive Technology (Regulation) Act, 2021 bars any clinic from advertising sex selective ART in any manner, including on the internet, and section 22 of the PCPNDT Act, 1994 bars advertising sex determination or sex selection. So the site never mentions choosing the sex of a baby, and any genetic testing you offer is described only for the medical purposes the law allows. Section 21 also asks clinics to counsel couples on their chances of success, costs and risks, so we keep the site factual and leave those conversations to your consultation. You confirm the final content before launch.' },
+      { question: 'Can we show our success rates?', answer: 'We advise against headline success numbers. Results depend on age, diagnosis and treatment, so a single percentage misleads, and the NMC conduct rules for doctors discourage exaggerated claims and promised results. Under section 21 of the ART Act your doctors already discuss the chances of success with each couple during counselling, which is the right place for it. The site explains the process, who you treat and what to expect instead.' },
+      { question: 'How do you keep patient enquiries private?', answer: 'The consultation form asks only for a name, a phone number and a preferred time, never for medical details, and it goes straight to the person you choose. The site runs on HTTPS, we add a clear privacy notice and consent line in line with the DPDP Act, 2023, and WhatsApp messages open in a private chat. The ART Act also asks clinics to keep the information of couples and donors confidential, so we never use patient names or stories without written consent.' },
+      { question: 'Can we show our ART registration on the website?', answer: 'Yes. Section 16 of the ART Act asks clinics to display their registration certificate at the clinic, and we can also show your registration number and its validity on the website, so couples can see you are registered before they visit. You confirm the details before launch.' },
+      { question: 'Can couples from outside Surat plan their visits from the site?', answer: 'Yes. We add a page for couples travelling in from nearby towns, explaining how many visits a typical cycle needs, which steps can be done closer to home if your doctors allow it, and how to reach the centre, so they can plan time off work and travel before they book.' },
+      { question: 'How much does an IVF centre website cost in Surat?', answer: COST_ANSWER('fertility clinic website') },
+      { question: 'Do you do SEO for IVF centres in Surat?', answer: 'Yes. Couples search for a treatment and the city or area, like IVF centre in Surat, IUI treatment in Adajan or egg freezing in Surat. We build a page for each treatment around those searches and set up your Google Business Profile so your centre shows up.' },
+      { question: 'How long does an IVF centre website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for IVF centres in Surat',
+      paragraphs: [
+        'Surat has fertility centres spread across the city, from Ghod Dod Road and Athwa to Adajan, Vesu and Varachha, and couples usually compare several before booking a first consultation. Most do that research on a phone, late at night and in private, so the centre whose site answers their questions calmly and clearly is often the one they contact.',
+        'We build IVF centre websites with a plain-language page for each treatment, your specialists and their qualifications, what the first visit involves, your ART registration details and a short, private way to ask for a consultation. Nothing on the site promises a result or mentions choosing the sex of a baby, so it stays within the ART Act and the PCPNDT Act.',
+        'If couples travel to you from the towns around Surat, they search before they make the trip. Local SEO, your Google Business Profile and treatment pages written around what couples actually search help them find your centre, and a clear page on visits and travel helps them plan.',
       ],
     },
   },

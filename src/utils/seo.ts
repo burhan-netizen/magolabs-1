@@ -368,6 +368,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-ivf-centres': {
+    title: 'IVF Centre Website Design in Surat | Mago Labs',
+    description: 'Website design and SEO for IVF and fertility centres in Surat: clear treatment pages, specialist profiles, private enquiries and content within the ART Act.',
+    ogTitle: 'IVF Centre Website Design in Surat | Mago Labs',
+    ogDescription: 'An IVF centre website couples can trust, with private enquiries.',
+    ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   contact: {
     title: 'Contact Mago Labs | Free Website Audit in Surat',
     description: 'Get a free website audit from Mago Labs, Surat. Send your website address, or WhatsApp or call Burhan Kapasi directly on +91 9099245605.',
