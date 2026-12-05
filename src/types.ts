@@ -39,6 +39,7 @@ export type PageId =
   | 'industry-physiotherapists'
   | 'industry-gyms'
   | 'industry-ivf-centres'
+  | 'industry-lawyers'
   | 'insights'
   | 'insights-detail'
   | 'contact'

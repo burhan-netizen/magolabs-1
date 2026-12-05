@@ -46,6 +46,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-physiotherapists': '/industries/physiotherapists',
   'industry-gyms': '/industries/gyms',
   'industry-ivf-centres': '/industries/ivf-centres',
+  'industry-lawyers': '/industries/lawyers',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',

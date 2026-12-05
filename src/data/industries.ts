@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers';
 
 export interface Industry {
   id: IndustryId;
@@ -857,6 +857,47 @@ export const INDUSTRIES: Industry[] = [
         'Surat has fertility centres spread across the city, from Ghod Dod Road and Athwa to Adajan, Vesu and Varachha, and couples usually compare several before booking a first consultation. Most do that research on a phone, late at night and in private, so the centre whose site answers their questions calmly and clearly is often the one they contact.',
         'We build IVF centre websites with a plain-language page for each treatment, your specialists and their qualifications, what the first visit involves, your ART registration details and a short, private way to ask for a consultation. Nothing on the site promises a result or mentions choosing the sex of a baby, so it stays within the ART Act and the PCPNDT Act.',
         'If couples travel to you from the towns around Surat, they search before they make the trip. Local SEO, your Google Business Profile and treatment pages written around what couples actually search help them find your centre, and a clear page on visits and travel helps them plan.',
+      ],
+    },
+  },
+  {
+    id: 'industry-lawyers',
+    label: 'Lawyers and law firms',
+    eyebrow: 'Lawyer and law firm website design in Surat',
+    headline: 'A law firm website should inform,',
+    headlineMark: 'never advertise.',
+    intro:
+      'Clients, and the CAs, banks and businesses who refer them, look up an advocate before they call. We build informational websites for lawyers and law firms in Surat that set out who you are, your enrolment and qualifications and your areas of practice, kept within Rule 36 of the Bar Council of India Rules. There are no testimonials, no claims to be the best and no promised outcomes on the site.',
+    problems: [
+      { title: 'Most templates break Rule 36.', desc: 'Agency templates built for other businesses come with client reviews, case wins, "top lawyer" banners and book-now pop-ups. For an advocate in India, that is advertising and solicitation, and it can lead to misconduct proceedings.' },
+      { title: 'Nobody can check who you are.', desc: 'A name and a mobile number on a directory listing tells a careful client very little. People want to see your enrolment, the Bar Council you are on, your qualifications and where your office is before they trust you with a matter.' },
+      { title: 'Portal listings are not your own.', desc: 'Paid lawyer listings rank advocates, collect ratings and pass enquiries around. The Madras High Court has held that such listings breach Rule 36, and you control none of what they show about you.' },
+    ],
+    builds: [
+      'Advocate and partner profiles with enrolment details and qualifications',
+      'Areas of practice described in plain, factual language',
+      'A disclaimer page visitors accept before entering the site',
+      'Office address, hours, map, phone and email',
+      'An articles section with author name and enrolment details',
+      'Secure hosting, your own domain email and clean search basics',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Are lawyers in India allowed to have a website?', answer: 'Yes, within limits. Rule 36 of the Bar Council of India Rules bars advocates from soliciting work or advertising, directly or indirectly. A proviso added in 2008 allows website information as set out in the Schedule to the rule: name, address, telephone numbers, email, enrolment details, the Bar Council and Bar Association you belong to, professional and academic qualifications and areas of practice. The BCI restated this in its circular of 17 July 2026 and warned that anything beyond those particulars may amount to misconduct under Section 35 of the Advocates Act, 1961. So we build an informational website around that list, not an advertisement.' },
+      { question: 'What will the website leave out?', answer: 'Client testimonials and reviews, case wins and success rates, words like best, top or leading, comparisons with other advocates, fee offers, free consultation pop-ups and photos connected with your cases or court premises. Rule 36 bars publicity in connection with cases you are engaged in, and the BCI\'s July 2026 circular names testimonials, claims of superiority and guaranteed outcomes as things advocates must avoid online. You confirm every line before launch.' },
+      { question: 'Why do law firm websites show a disclaimer first?', answer: 'Many Indian law firm websites open with a short disclaimer the visitor accepts before going further. It says the Bar Council of India Rules do not permit advocates to advertise or solicit work, that the visitor is looking for information on their own, and that nothing on the site is legal advice or creates a lawyer and client relationship. It is a common and sensible practice, but it does not make up for content that breaks the rule, so the rest of the site still stays within the Schedule. We word it with you.' },
+      { question: 'Can we publish articles and legal updates?', answer: 'Yes. Explaining the law is different from asking for work, and the BCI\'s July 2026 circular expects legal awareness content to say who wrote it, with their status, State Bar Council and enrolment number. We set up an articles section with those details on every piece. Articles should explain the law in general terms, never discuss your own matters or clients and never suggest a guaranteed result.' },
+      { question: 'Can people contact us through the website?', answer: 'Yes. Your address, phone numbers and email are part of the information the rule allows, and we add a plain contact page with a short form for clients and others who have already chosen to reach you. The form asks only for a name, a phone number, an email and a one-line subject, never for the details of a matter, and the site runs on HTTPS with a privacy notice in line with the DPDP Act, 2023. There are no pop-ups, chatbots or adverts pushing people to book.' },
+      { question: 'Will the website show up on Google?', answer: 'It is built to. We handle the technical side: fast pages, clear titles, structured data and Google Search Console, so the site appears when people search your name or your firm, and a factual page for each area of practice gives Google something to show for related searches. We do not run paid ads, write "best lawyer in Surat" claims or chase reviews, because that would be advertising under Rule 36.' },
+      { question: 'How much does a law firm website cost in Surat?', answer: COST_ANSWER('law firm website') },
+      { question: 'How long does a lawyer website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design for lawyers and law firms in Surat',
+      paragraphs: [
+        'Advocates in Surat handle work that comes from the city\'s textile and diamond trade, such as recovery and commercial disputes, alongside family, criminal, property and civil matters. Many clients reach a lawyer through a CA, a relative or a business contact, and then look the advocate up online before they call. A website that confirms your enrolment, qualifications and areas of practice answers that check.',
+        'Whether your office is in Nanpura, Athwa, Adajan, Vesu or Varachha, the site shows the address, office hours and how to reach you, with a profile for each advocate in the firm and a disclaimer page in front. Every line stays within the particulars Rule 36 of the Bar Council of India Rules allows.',
+        'We do not sell lawyers on lead generation, paid listings or review campaigns, because the rules do not allow it. What we build is a fast, secure, factual website that people can find when they search your name or your firm, and that reads as carefully as you would want your own work to.',
       ],
     },
   },

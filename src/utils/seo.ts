@@ -377,6 +377,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-lawyers': {
+    title: 'Lawyer & Law Firm Website Design in Surat | Mago Labs',
+    description: 'Website design for lawyers and law firms in Surat: advocate profiles, practice areas, a disclaimer page and content within Bar Council of India Rule 36.',
+    ogTitle: 'Lawyer & Law Firm Website Design in Surat | Mago Labs',
+    ogDescription: 'An informational law firm website that stays within the BCI rules.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   contact: {
     title: 'Contact Mago Labs | Free Website Audit in Surat',
     description: 'Get a free website audit from Mago Labs, Surat. Send your website address, or WhatsApp or call Burhan Kapasi directly on +91 9099245605.',

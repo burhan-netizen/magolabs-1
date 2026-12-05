@@ -53,6 +53,7 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Websites for Physiotherapists', id: 'industry-physiotherapists' as PageId, description: 'Condition pages, home visits and session booking' },
         { name: 'Websites for Gyms and Fitness Studios', id: 'industry-gyms' as PageId, description: 'Membership plans, batch timings and trial booking' },
         { name: 'Websites for IVF and Fertility Centres', id: 'industry-ivf-centres' as PageId, description: 'Treatment pages, private enquiries and ART Act compliant content' },
+        { name: 'Websites for Lawyers and Law Firms', id: 'industry-lawyers' as PageId, description: 'Informational sites within Bar Council of India Rule 36' },
         { name: 'Websites for Consultants', id: 'industry-consultants' as PageId, description: 'Service pages, credentials and consultation booking' },
         { name: 'Sales Pages for Digital Products', id: 'industry-digital-products' as PageId, description: 'Sales pages for coaches, courses and digital products' },
         { name: 'Copywriting', id: 'service-copywriting' as PageId, description: 'Words that make visitors trust you and get in touch' },
