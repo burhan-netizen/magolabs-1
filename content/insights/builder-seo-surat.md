@@ -173,7 +173,7 @@ The project name usually ranks within a few weeks of a proper page going live. C
 
 ### Does SEO matter if we sell mostly through channel partners and brokers?
 
-Yes. Brokers and buyers both search the project name to check it. If your official page is missing or thin, they land on a portal or another broker's page with old prices and plans.
+Yes. Brokers and buyers both search the project name to check it. If your official page is missing or thin, they land on a portal or another broker's page with old prices and plans. If you are a broker yourself, our guide to [real estate agent SEO in Surat](/insights/real-estate-agent-seo-surat) covers locality pages, listings and Google profiles for agents.
 
 ## Get your projects found by Surat buyers
 
