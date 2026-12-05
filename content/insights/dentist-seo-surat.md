@@ -96,7 +96,7 @@ Reviews affect both your map ranking and whether a patient calls. Google's [revi
 - Reply to every review politely, without confirming any treatment details. A reply like "Thank you, glad you are feeling better" protects patient privacy.
 - Never write reviews for yourself or ask staff and family to.
 
-Our guide on [how to get more Google reviews](/insights/how-to-get-more-google-reviews) has scripts you can adapt.
+Our guide on [how to get more Google reviews](/insights/how-to-get-more-google-reviews) has scripts you can adapt. For the rest of the patient side, from WhatsApp replies to recalls and doctor referrals, see our guide on [how to get more patients for a dental clinic](/insights/how-to-get-more-patients-for-dental-clinic).
 
 ## The technical basics a dental website needs
 

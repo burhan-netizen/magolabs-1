@@ -53,7 +53,7 @@ The website gave a new location the credibility of a 25-year practice from the f
 | Time from launch | 2 months |
 | Staff | More hired to keep up with demand |
 
-The full story is in the [Dr. Mihir Shah Smile Care Clinic case study](/work/drmihirshah).
+The full story is in the [Dr. Mihir Shah Smile Care Clinic case study](/work/drmihirshah). For the habits beyond the website that bring patients back and in, read our guide on [how to get more patients for a dental clinic](/insights/how-to-get-more-patients-for-dental-clinic).
 
 ## A quick checklist for your clinic website
 
