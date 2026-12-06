@@ -85,6 +85,8 @@ The hidden costs are the yearly ones: domain, hosting, maintenance and renewals.
 
 A good rule: ask every provider for the "total cost of year one" and the "total cost of year two". The second number tells you a lot.
 
+If you run a CA practice, our guide to [CA firm website cost in Surat](/insights/ca-firm-website-cost-surat) works through these numbers for a chartered accountant's website.
+
 ## What are the red flags when getting a website quote in Surat?
 
 The biggest red flag is any arrangement where you do not own your domain, hosting account or website files. Others to watch for:

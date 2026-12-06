@@ -87,6 +87,8 @@ A clean, well-organised website signals professionalism without saying "we're th
 - [ ] Updates are professional only
 - [ ] Links only to permitted organisations
 
+If you are budgeting for a new or rebuilt site, our guide to [what a CA firm website costs in Surat and India](/insights/ca-firm-website-cost-surat) covers build prices, yearly costs and how to compare quotes.
+
 ## FAQ
 
 **Can a CA firm have a logo on its website?** ICAI's list includes the firm name styled as a logo or monogram among prohibited items. Check the current guidelines before using any logo.
