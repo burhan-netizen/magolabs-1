@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants';
 
 export interface Industry {
   id: IndustryId;
@@ -898,6 +898,48 @@ export const INDUSTRIES: Industry[] = [
         'Advocates in Surat handle work that comes from the city\'s textile and diamond trade, such as recovery and commercial disputes, alongside family, criminal, property and civil matters. Many clients reach a lawyer through a CA, a relative or a business contact, and then look the advocate up online before they call. A website that confirms your enrolment, qualifications and areas of practice answers that check.',
         'Whether your office is in Nanpura, Athwa, Adajan, Vesu or Varachha, the site shows the address, office hours and how to reach you, with a profile for each advocate in the firm and a disclaimer page in front. Every line stays within the particulars Rule 36 of the Bar Council of India Rules allows.',
         'We do not sell lawyers on lead generation, paid listings or review campaigns, because the rules do not allow it. What we build is a fast, secure, factual website that people can find when they search your name or your firm, and that reads as carefully as you would want your own work to.',
+      ],
+    },
+  },
+  {
+    id: 'industry-tax-consultants',
+    label: 'Tax and GST consultants',
+    eyebrow: 'Tax and GST consultant website design in Surat',
+    headline: 'Traders search for GST help',
+    headlineMark: 'the week a return is due.',
+    intro:
+      'A new GST registration, a notice from the department, a return that has to be filed this week: most people find a tax consultant when something is urgent. We build websites for tax and GST consultants in Surat that list each service in plain words, show your qualifications and enrolment honestly, and let a client send documents and reach you without a dozen WhatsApp messages.',
+    problems: [
+      { title: 'One line of services says nothing.', desc: '"All tax work done" does not tell a trader whether you handle GST registration, monthly returns, e-way bills, refunds, TDS or income tax returns. People search for the exact service, and a site without a page for each one never shows up.' },
+      { title: 'Documents arrive in pieces.', desc: 'PAN, Aadhaar, bank statements and sales registers come in as forwarded photos across several chats. Clients do not know what to send, and your team spends the busiest week of the month chasing missing papers.' },
+      { title: 'Big promises cost trust.', desc: 'Lines like guaranteed refund or maximum refund, a government logo in the header or a CA title the consultant does not hold make careful clients wary, and some of them break the law. A factual site is the one people trust with their returns.' },
+    ],
+    builds: [
+      'A page for each service, from GST registration to income tax returns',
+      'Document checklists for each service, ready to download or share',
+      'Secure document upload alongside call and WhatsApp',
+      'Consultant profiles with real qualifications and GST practitioner enrolment',
+      'Simple tax and GST calculators with clear limits on what they show',
+      'Local SEO and Google Business Profile setup for your office',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Can a tax consultant who is not a CA have a website like a CA firm?', answer: 'Yes, as long as it is honest about who you are. Section 24 of the Chartered Accountants Act, 1949 makes it an offence for anyone who is not a member of ICAI to use the designation Chartered Accountant, so the site describes you as a tax consultant, GST practitioner, accountant or advocate, whatever is true, and lists your real qualifications. If your firm is run by chartered accountants, the ICAI guidelines apply instead, and our page on websites for CA firms covers that.' },
+      { question: 'Can we show our GST practitioner enrolment on the site?', answer: 'Yes. If you are enrolled under Rule 83 of the CGST Rules, 2017, your enrolment certificate is issued in Form GST PCT-02, and showing your enrolment number tells a client they can authorise you on the GST portal in Form GST PCT-05. You confirm the details before launch, and the site never claims an enrolment or a qualification you do not hold.' },
+      { question: 'Can we use the GST or Income Tax Department logo?', answer: 'No. The State Emblem of India (Prohibition of Improper Use) Act, 2005 bars using the emblem in a way that suggests a link with the government, and department logos on a private firm\'s site make clients think you are an official office. We use your own logo, name the GST portal and the income tax e-filing portal in plain text where needed, and link to them.' },
+      { question: 'Can the website promise refunds or savings?', answer: 'We advise against it. A refund depends on the client\'s own facts and on the department, so guaranteed refund or maximum refund claims cannot be backed up, and the CCPA\'s 2022 guidelines on misleading advertisements treat claims you cannot back up as misleading. The site explains what you do, what you need from the client and how long each service usually takes, and leaves numbers to your consultation.' },
+      { question: 'How do clients send documents safely?', answer: 'Each service page has a checklist of what to send, and an upload form that goes straight to your office email or storage instead of a chat. The site runs on HTTPS, asks only for the documents that service needs and carries a privacy notice and consent line in line with the DPDP Act, 2023, which covers identity details such as PAN and Aadhaar. WhatsApp and call stay on every page for clients who prefer them.' },
+      { question: 'Can the site help during the return filing rush?', answer: 'Yes. Your team can update notices on the site from the admin panel, for example a due date reminder, a list of documents to send early or changed office hours, so clients see the same message on the website, Google and WhatsApp without your team answering the same question all week.' },
+      { question: 'How much does a tax consultant website cost in Surat?', answer: COST_ANSWER('tax consultant website') },
+      { question: 'Do you do SEO for tax and GST consultants in Surat?', answer: 'Yes. People search for the service and the area, like GST registration in Surat, GST return filing in Varachha or income tax return filing in Adajan. We build a page for each service around those searches and set up your Google Business Profile so your office shows up on Maps.' },
+      { question: 'How long does a tax consultant website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for tax and GST consultants in Surat',
+      paragraphs: [
+        'Much of Surat\'s tax work comes from its trade: textile traders in the Ring Road and Sahara Darwaja markets, weaving units in Udhna, Pandesara and Sachin, diamond units in Varachha and Katargam, and the shops, workshops and salaried families around them. Most of them search for help with one service at a time, such as a GST registration, a pending return or a notice, and call the consultant whose site shows they handle it.',
+        'We build tax and GST consultant websites with a page for each service, a document checklist for each one, consultant profiles with real qualifications, and a secure way to send papers. Nothing on the site claims a CA title you do not hold, uses a government logo or promises a refund.',
+        'Local SEO and your Google Business Profile help traders near your office in Varachha, Katargam, Adajan, Athwa or Udhna find you, and clear service pages give them a reason to call you instead of the next listing.',
       ],
     },
   },

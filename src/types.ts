@@ -40,6 +40,7 @@ export type PageId =
   | 'industry-gyms'
   | 'industry-ivf-centres'
   | 'industry-lawyers'
+  | 'industry-tax-consultants'
   | 'insights'
   | 'insights-detail'
   | 'contact'

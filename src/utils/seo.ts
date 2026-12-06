@@ -386,6 +386,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-tax-consultants': {
+    title: 'Tax & GST Consultant Website Design in Surat | Mago Labs',
+    description: 'Website design for tax and GST consultants in Surat: a page for each service, document checklists, secure uploads, honest credentials and local SEO.',
+    ogTitle: 'Tax & GST Consultant Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat tax and GST consultants that list each service and make sending documents easy.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   contact: {
     title: 'Contact Mago Labs | Free Website Audit in Surat',
     description: 'Get a free website audit from Mago Labs, Surat. Send your website address, or WhatsApp or call Burhan Kapasi directly on +91 9099245605.',
