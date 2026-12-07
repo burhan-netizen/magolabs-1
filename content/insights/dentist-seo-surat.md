@@ -130,6 +130,8 @@ If you hire help, ask three questions before you pay anyone:
 2. **Do you know the dental ethics rules?** An agency that suggests before and after reels or "best dentist" banners is putting your registration at risk.
 3. **Who owns the website, the domain and the Google profile?** It should be you. Our guide on [how to choose an SEO company in Surat](/insights/how-to-choose-seo-company-in-surat) lists more checks.
 
+If you are also pricing a new website, our guide to [dental clinic website cost in Surat](/insights/dental-clinic-website-cost-surat) shows what clinics pay and what the yearly costs are.
+
 ## Dentist SEO: FAQ
 
 ### How long does SEO take for a dental clinic in Surat?

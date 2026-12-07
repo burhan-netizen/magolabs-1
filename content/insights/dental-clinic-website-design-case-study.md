@@ -65,6 +65,8 @@ The full story is in the [Dr. Mihir Shah Smile Care Clinic case study](/work/drm
 
 If you answered no to two or more, your website is probably sending patients to another clinic.
 
+If you are budgeting for a new site, see what a [dental clinic website costs in Surat](/insights/dental-clinic-website-cost-surat), including the yearly costs.
+
 ## Want a website like this for your clinic?
 
 We offer [dentist website design in Surat](/industries/dentists), designed from a blank canvas and focused on booked appointments. [Get a free website audit](/contact) and we will tell you exactly what is stopping patients from booking, or see our [website packages and pricing](/pricing).
