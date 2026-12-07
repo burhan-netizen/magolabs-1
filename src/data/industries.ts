@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants' | 'industry-financial-advisors';
 
 export interface Industry {
   id: IndustryId;
@@ -940,6 +940,48 @@ export const INDUSTRIES: Industry[] = [
         'Much of Surat\'s tax work comes from its trade: textile traders in the Ring Road and Sahara Darwaja markets, weaving units in Udhna, Pandesara and Sachin, diamond units in Varachha and Katargam, and the shops, workshops and salaried families around them. Most of them search for help with one service at a time, such as a GST registration, a pending return or a notice, and call the consultant whose site shows they handle it.',
         'We build tax and GST consultant websites with a page for each service, a document checklist for each one, consultant profiles with real qualifications, and a secure way to send papers. Nothing on the site claims a CA title you do not hold, uses a government logo or promises a refund.',
         'Local SEO and your Google Business Profile help traders near your office in Varachha, Katargam, Adajan, Athwa or Udhna find you, and clear service pages give them a reason to call you instead of the next listing.',
+      ],
+    },
+  },
+  {
+    id: 'industry-financial-advisors',
+    label: 'Insurance and financial advisors',
+    eyebrow: 'Insurance and financial advisor website design in Surat',
+    headline: 'Families check you out',
+    headlineMark: 'before they trust you with their savings.',
+    intro:
+      'Nobody buys a health policy or starts a SIP with a stranger. Before they call, people in Surat look up the advisor a relative suggested, and what they find decides whether they ring you or keep asking around. We build websites for insurance agents, mutual fund distributors and investment advisers in Surat that explain what you do in plain words, show your licence and registration numbers openly, and stay inside the IRDAI, SEBI and AMFI rules for what a financial website may say.',
+    problems: [
+      { title: 'Your registration is missing.', desc: 'An agent code, an ARN or a SEBI registration number is the first thing a careful client looks for, and most advisor websites hide it or leave it out. Without it, a site looks like every unregistered tip seller on WhatsApp.' },
+      { title: 'The site says too much.', desc: 'Guaranteed returns, best plan in the market, a free portfolio review, an insurer or fund house logo used without permission: these lines are common on advisor websites, and several of them break the rules your licence depends on.' },
+      { title: 'Products, not problems.', desc: 'A list of policy names and fund categories does not help a family that wants to know how much life cover they need or what happens to a health claim. People search for their question, and a site that only lists products does not answer it.' },
+    ],
+    builds: [
+      'A page for each service: life, health, motor and business insurance, mutual funds or advice',
+      'Licence, ARN and registration numbers shown clearly on every page',
+      'Plain language guides to cover, claims and SIPs, with the required risk wording',
+      'Enquiry and review request forms with consent, plus call and WhatsApp',
+      'A claims help page that tells clients what to do and who to call',
+      'Local SEO and Google Business Profile setup for your office',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'What registration details should an advisor website show?', answer: 'Whatever you actually hold, shown clearly. A mutual fund distributor shows the registered name and ARN, and a firm that also offers insurance or other products shows each registration number, as AMFI\'s guidance for common websites asks. An insurance agent or POSP shows their licence details and the insurers they represent. A SEBI registered investment adviser shows the name and registration number in the form SEBI requires. You confirm every number before launch, and the site never claims a registration you do not have.' },
+      { question: 'Can a mutual fund distributor call the service financial planning?', answer: 'No, unless you are also registered with SEBI as an investment adviser. AMFI\'s guidance for distributors says they must not offer financial planning or use the words financial planning, financial planner or financial advice in advertisements, websites or social media, and must not attract investors with free advice, free portfolio reviews or gifts. The site describes your work as mutual fund distribution, with incidental guidance on choosing schemes, and we word every page that way.' },
+      { question: 'Can we show insurer or fund house logos and plans on the site?', answer: 'Only with written approval. AMFI\'s code of conduct bars distributors from showing the name, logo or mark of a fund house without the AMC\'s prior written approval, and under IRDAI\'s Protection of Policyholders\' Interests Regulations, 2024 an advertisement by an agent or intermediary needs the insurer\'s written approval. We build product pages so you can add approved material when you have it, and keep the rest of the site to your own services.' },
+      { question: 'Can the site show returns or promise savings?', answer: 'No. SEBI\'s advertisement code for investment advisers, in force since May 2023, rules out guaranteed returns and misleading claims and asks for a standard risk warning, and IRDAI requires insurance advertisements to be fair, true and not misleading, with their limits and exclusions made clear. The site explains how cover and investing work, uses the risk wording that applies to you, and leaves numbers for a meeting where you know the client\'s situation.' },
+      { question: 'How do clients share their details safely?', answer: 'Forms ask only for what you need to call someone back, such as name, number and what they want help with. The site runs on HTTPS, explains how the details are used and asks for consent in line with the DPDP Act, 2023. Policy documents, bank papers and KYC are better collected in your meeting or through the insurer or fund platform, so the site does not ask for them up front.' },
+      { question: 'Can the site help existing clients with claims and renewals?', answer: 'Yes. A claims help page lists the steps, the documents usually needed and the insurer helplines, and a renewal reminder form lets clients ask you to check a due date. Your team updates these from the admin panel, so clients find the same answer on the website, Google and WhatsApp.' },
+      { question: 'How much does a financial advisor website cost in Surat?', answer: COST_ANSWER('financial advisor website') },
+      { question: 'Do you do SEO for insurance and financial advisors in Surat?', answer: 'Yes. People search for the service and the area, like health insurance agent in Adajan, LIC agent in Varachha or mutual fund distributor in Surat. We build a page for each service around those searches, add guides that answer the questions clients ask before they call, and set up your Google Business Profile so your office shows up on Maps.' },
+      { question: 'How long does a financial advisor website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for insurance and financial advisors in Surat',
+      paragraphs: [
+        'Surat\'s advisors serve a city of traders and families: textile and diamond business owners who need cover for their units, stock and staff, salaried families in Adajan, Pal and Vesu choosing health policies and SIPs, and older clients in Varachha, Katargam and the walled city who have trusted one agent for years. Most of them come by referral, and most of them look the advisor up before they call.',
+        'We build insurance and financial advisor websites with a page for each service, your licence and registration numbers in plain view, guides that answer real questions about cover, claims and investing, and wording checked against the IRDAI, SEBI and AMFI rules that apply to you. Nothing on the site promises returns, uses a logo you have no approval for or calls you something you are not registered as.',
+        'Local SEO and your Google Business Profile help people near your office in Adajan, Athwa, Ghod Dod Road, Vesu or Varachha find you when they search, and clear service pages give a referred client the confidence to call you instead of asking around.',
       ],
     },
   },

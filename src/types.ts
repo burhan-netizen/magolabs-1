@@ -41,6 +41,7 @@ export type PageId =
   | 'industry-ivf-centres'
   | 'industry-lawyers'
   | 'industry-tax-consultants'
+  | 'industry-financial-advisors'
   | 'insights'
   | 'insights-detail'
   | 'contact'

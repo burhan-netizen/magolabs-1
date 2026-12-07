@@ -386,6 +386,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-financial-advisors': {
+    title: 'Financial Advisor Website Design in Surat | Mago Labs',
+    description: 'Websites for insurance agents, mutual fund distributors and investment advisers in Surat: clear service pages, registration details shown and local SEO.',
+    ogTitle: 'Financial Advisor Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat insurance and financial advisors that show your registration and stay within IRDAI, SEBI and AMFI rules.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-tax-consultants': {
     title: 'Tax & GST Consultant Website Design in Surat | Mago Labs',
     description: 'Website design for tax and GST consultants in Surat: a page for each service, document checklists, secure uploads, honest credentials and local SEO.',

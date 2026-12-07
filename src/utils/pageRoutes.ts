@@ -48,6 +48,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-ivf-centres': '/industries/ivf-centres',
   'industry-lawyers': '/industries/lawyers',
   'industry-tax-consultants': '/industries/tax-consultants',
+  'industry-financial-advisors': '/industries/financial-advisors',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',
