@@ -64,6 +64,8 @@ It depends on who you sell to:
 
 Many textile businesses do best with a **catalogue website plus WhatsApp**, then add ecommerce later for retail. Building a full online store before you're ready to handle retail orders and returns creates work without sales.
 
+For what each of these costs to build and run in Surat, see our guide to [textile website cost in Surat](/insights/textile-website-cost-surat).
+
 ## How textile buyers find suppliers on Google
 
 Buyers search for specific things: "georgette fabric manufacturer Surat", "saree wholesaler Surat", "embroidery job work Surat", "rayon fabric supplier Gujarat". To show up:

@@ -23,6 +23,8 @@ The mistake we see most often is treating a marketplace listing as a replacement
 | If you stop paying | Visibility drops | Website stays, rankings take time to fade |
 | Ownership | The platform owns the page and the buyer journey | You own the domain, content and data |
 
+We compare IndiaMART's published catalogue plan prices with the cost of your own site, with a worked example, in our guide to [textile website cost in Surat](/insights/textile-website-cost-surat).
+
 ## Why manufacturers like marketplaces
 
 - **Buyers already search there.** Many procurement teams and traders start on B2B portals.
