@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants' | 'industry-financial-advisors';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants' | 'industry-financial-advisors' | 'industry-immigration-consultants';
 
 export interface Industry {
   id: IndustryId;
@@ -982,6 +982,48 @@ export const INDUSTRIES: Industry[] = [
         'Surat\'s advisors serve a city of traders and families: textile and diamond business owners who need cover for their units, stock and staff, salaried families in Adajan, Pal and Vesu choosing health policies and SIPs, and older clients in Varachha, Katargam and the walled city who have trusted one agent for years. Most of them come by referral, and most of them look the advisor up before they call.',
         'We build insurance and financial advisor websites with a page for each service, your licence and registration numbers in plain view, guides that answer real questions about cover, claims and investing, and wording checked against the IRDAI, SEBI and AMFI rules that apply to you. Nothing on the site promises returns, uses a logo you have no approval for or calls you something you are not registered as.',
         'Local SEO and your Google Business Profile help people near your office in Adajan, Athwa, Ghod Dod Road, Vesu or Varachha find you when they search, and clear service pages give a referred client the confidence to call you instead of asking around.',
+      ],
+    },
+  },
+  {
+    id: 'industry-immigration-consultants',
+    label: 'Immigration and study abroad consultants',
+    eyebrow: 'Immigration and study abroad consultant website design in Surat',
+    headline: 'Families check every visa agent twice,',
+    headlineMark: 'so your website has to pass that check.',
+    intro:
+      'A student planning a master\'s in Canada or a family looking at a work visa for Australia will be spending lakhs, and they have heard the stories about agents who took fees and disappeared. Before they walk into your office, they look you up. We build websites for immigration and study abroad consultants in Surat that show who you are, what you do for each country and each visa type, what you charge for and what you cannot promise, so a careful family trusts you enough to book a counselling session.',
+    problems: [
+      { title: 'Guarantees drive careful families away.', desc: '"100% visa success", "guaranteed admission" and "PR in 6 months" banners are everywhere on consultant websites. No consultant can promise a visa, the embassies say so on their own sites, and the families you most want read those lines as a warning sign.' },
+      { title: 'One page for every country says nothing.', desc: 'A list of flags and the words study, work and PR does not tell a B.Tech student what a UK master\'s application needs or tell a parent how a Canadian study permit works. People search for a country and a course, and a site without a page for each never shows up.' },
+      { title: 'Nobody can tell who you are.', desc: 'No names, no office photo, no licence or registration numbers, only a mobile number and a stock photo of a passport. When visa fraud is in the news, a consultant who will not say who they are loses the enquiry to one who does.' },
+    ],
+    builds: [
+      'A page for each country and service: study, work, visitor, dependant and PR',
+      'Counsellor profiles with real qualifications and any licence or registration held',
+      'Document checklists and intake timelines for each country, kept up to date',
+      'A plain fees and process page that says what you charge for and what you do not',
+      'Counselling and IELTS or PTE batch enquiry forms with consent, plus call and WhatsApp',
+      'Local SEO and Google Business Profile setup for your office',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Can the website say we guarantee a visa?', answer: 'No, and we will not write it. Visa decisions are made by the embassy or immigration department, not by the consultant. Immigration, Refugees and Citizenship Canada tells applicants from India in plain words that no one can guarantee a visa or PR and that hiring an agent will not speed up an application. A guarantee you cannot keep is also a misleading claim under the CCPA\'s 2022 guidelines on misleading advertisements. The site explains your process, what you help with and what depends on the student or applicant, and leaves the decision where it belongs.' },
+      { question: 'What licence or registration should the site show?', answer: 'Whatever you actually hold, shown clearly. If you recruit people for jobs abroad, Section 10 of the Emigration Act, 1983 requires a registration certificate from the Protector General of Emigrants, and the name and registration number already have to appear on your office signboard, so they belong on the website too. If a partner of yours is a licensed Canadian consultant with the College of Immigration and Citizenship Consultants, a Canadian lawyer or a registered migration agent in Australia, the site names them and their number. Study abroad counselling does not need a licence in India, so the site says plainly what you are and never claims a registration you do not hold.' },
+      { question: 'Can we charge for Canadian visa work and say so on the site?', answer: 'Only if the person doing it is authorised. IRCC says paid representatives must be lawyers, paralegals, Quebec notaries or consultants registered with the College of Immigration and Citizenship Consultants, and it will not deal with a visa agent who charges a fee without that authorisation. It may return or refuse the application. If your office helps students choose courses and apply to colleges, and a licensed partner handles the visa file, the fees page says that clearly. We word it with you so it matches how you really work.' },
+      { question: 'Can we offer job placements abroad on the website?', answer: 'Only if you hold a recruiting agent registration under the Emigration Act, 1983. Recruiting Indian citizens for employment abroad without one is an offence, and the Ministry of External Affairs asks registered agents to issue only advertisements that are genuine and factually correct, with copies filed with the Protector of Emigrants. If you are not registered, the site sticks to study and visitor visa guidance and does not offer jobs, work permits for a fee or job offers.' },
+      { question: 'Should we list partner universities and their logos?', answer: 'Only those you have a real, current agreement with, and only with their permission to use the name or logo. Many universities publish a list of their authorised agents in India, and students check it. We build a partner page you can update from the admin panel, so a university is added when the agreement is signed and removed when it ends. We also add a line telling students to pay tuition fees directly to the university, which is what IRCC and most universities advise.' },
+      { question: 'How do students and families share their documents?', answer: 'Forms ask only for what you need to call someone back: name, number, the country and course they are looking at and the intake they want. Passports, mark sheets and bank statements are collected later, in your office or through a secure upload once the student has signed up. The site runs on HTTPS and carries a privacy notice and consent line in line with the DPDP Act, 2023.' },
+      { question: 'Do you do SEO for immigration and study abroad consultants in Surat?', answer: 'Yes. People search for the country, the course and the city, like study in Canada consultants in Surat, UK student visa consultant in Adajan or IELTS coaching in Vesu. We build a page for each country and service around those searches, add guides that answer the questions families ask before they visit, and set up your Google Business Profile so your office shows up on Maps.' },
+      { question: 'How much does an immigration consultant website cost in Surat?', answer: COST_ANSWER('immigration consultant website') },
+      { question: 'How long does an immigration consultant website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for immigration and study abroad consultants in Surat',
+      paragraphs: [
+        'Surat sends a steady stream of students abroad every intake: engineering and commerce graduates heading to Canada, the UK, Australia, Germany, Ireland and the US, and families from the city\'s textile and diamond trade looking at visitor, dependant and business visas. Most consultancies sit along Ghod Dod Road, Athwa, Adajan, Vesu, Citylight and Varachha, close to the colleges and the IELTS and PTE coaching centres students already visit.',
+        'Many families in Gujarat have heard of someone who lost money to a fake agent, so they check a consultant carefully before they pay. We build immigration and study abroad consultant websites with a page for each country and service, counsellor profiles, your registrations shown honestly and a fees page that says what you do and do not charge for. Nothing on the site guarantees a visa, a job or an admission.',
+        'Local SEO and your Google Business Profile help students near your office find you when they search a country and the city, and clear country pages give a parent the confidence to book a counselling session with you instead of the next listing.',
       ],
     },
   },

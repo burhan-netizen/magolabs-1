@@ -49,6 +49,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-lawyers': '/industries/lawyers',
   'industry-tax-consultants': '/industries/tax-consultants',
   'industry-financial-advisors': '/industries/financial-advisors',
+  'industry-immigration-consultants': '/industries/immigration-consultants',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',

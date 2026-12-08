@@ -42,6 +42,7 @@ export type PageId =
   | 'industry-lawyers'
   | 'industry-tax-consultants'
   | 'industry-financial-advisors'
+  | 'industry-immigration-consultants'
   | 'insights'
   | 'insights-detail'
   | 'contact'

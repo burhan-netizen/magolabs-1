@@ -386,6 +386,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-immigration-consultants': {
+    title: 'Immigration Consultant Website Design in Surat | Mago Labs',
+    description: 'Websites for immigration and study abroad consultants in Surat: a page for each country and visa, honest registrations, no visa guarantees and local SEO.',
+    ogTitle: 'Immigration Consultant Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat immigration and study abroad consultants that families trust: country pages, real credentials and no visa guarantees.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-financial-advisors': {
     title: 'Financial Advisor Website Design in Surat | Mago Labs',
     description: 'Websites for insurance agents, mutual fund distributors and investment advisers in Surat: clear service pages, registration details shown and local SEO.',
