@@ -99,6 +99,11 @@ export default function Footer({ onPageChange }: FooterProps) {
                 </PageLink>
               </li>
               <li>
+                <PageLink page="tool-website-checker" onNavigate={() => handleLinkClick('tool-website-checker')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
+                  Free website checker
+                </PageLink>
+              </li>
+              <li>
                 <PageLink page="industry-dentists" onNavigate={() => handleLinkClick('industry-dentists')} className="hover:text-neutral-900 dark:hover:text-white transition-colors text-left">
                   For dentists
                 </PageLink>

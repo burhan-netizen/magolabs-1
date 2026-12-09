@@ -25,6 +25,7 @@ export type PageId =
   | 'industry-digital-products'
   | 'industry-doctors'
   | 'industry-real-estate'
+<<<<<<< HEAD
   | 'industry-hospitals'
   | 'industry-diamond-jewellery'
   | 'industry-interior-designers'
@@ -43,6 +44,9 @@ export type PageId =
   | 'industry-tax-consultants'
   | 'industry-financial-advisors'
   | 'industry-immigration-consultants'
+=======
+  | 'tool-website-checker'
+>>>>>>> origin/website-checker
   | 'insights'
   | 'insights-detail'
   | 'contact'

@@ -28,6 +28,7 @@ const Agencies = lazyPage(() => import('./pages/Agencies'));
 const Industries = lazyPage(() => import('./pages/Industries'));
 const IndustryDetail = lazyPage(() => import('./pages/IndustryDetail'));
 const AreaDetail = lazyPage(() => import('./pages/AreaDetail'));
+const WebsiteChecker = lazyPage(() => import('./pages/WebsiteChecker'));
 const Insights = lazyPage(() => import('./pages/Insights'));
 const InsightDetail = lazyPage(() => import('./pages/InsightDetail'));
 const Contact = lazyPage(() => import('./pages/Contact'));
@@ -84,6 +85,7 @@ function pageComponentFor(page: PageId): LazyPage | null {
     case 'industry-financial-advisors':
     case 'industry-immigration-consultants':
     case 'industry-real-estate': return IndustryDetail;
+    case 'tool-website-checker': return WebsiteChecker;
     case 'insights': return Insights;
     case 'insights-detail': return InsightDetail;
     case 'contact': return Contact;
@@ -303,6 +305,8 @@ function AppContent({ initialPath }: AppProps) {
       case 'industry-immigration-consultants':
       case 'industry-real-estate':
         return <IndustryDetail industryId={currentPage} onPageChange={handlePageChange} onOpenCaseStudy={handleOpenWork} />;
+      case 'tool-website-checker':
+        return <WebsiteChecker onPageChange={handlePageChange} />;
       case 'insights':
         return <Insights onPageChange={handlePageChange} onOpenPost={handleOpenPost} />;
       case 'insights-detail':

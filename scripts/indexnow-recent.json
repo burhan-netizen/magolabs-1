@@ -126,5 +126,13 @@
   {
     "path": "/services/seo",
     "until": "2026-12-03"
+  },
+  {
+    "path": "/tools/website-checker",
+    "until": "2026-12-06"
+  },
+  {
+    "path": "/services",
+    "until": "2026-12-06"
   }
 ]

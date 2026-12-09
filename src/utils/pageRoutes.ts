@@ -50,6 +50,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-tax-consultants': '/industries/tax-consultants',
   'industry-financial-advisors': '/industries/financial-advisors',
   'industry-immigration-consultants': '/industries/immigration-consultants',
+  'tool-website-checker': '/tools/website-checker',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',
