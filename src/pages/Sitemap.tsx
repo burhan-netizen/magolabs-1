@@ -58,6 +58,7 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Websites for Tax and GST Consultants', id: 'industry-tax-consultants' as PageId, description: 'Service pages, document checklists and secure uploads' },
         { name: 'Websites for Insurance and Financial Advisors', id: 'industry-financial-advisors' as PageId, description: 'Service pages, registration details and IRDAI, SEBI and AMFI compliant wording' },
         { name: 'Websites for Immigration and Study Abroad Consultants', id: 'industry-immigration-consultants' as PageId, description: 'Country pages, honest registrations and no visa guarantees' },
+        { name: 'Websites for Hotels and Banquet Halls', id: 'industry-hotels' as PageId, description: 'Room and venue pages, direct booking and full prices with taxes' },
         { name: 'Websites for Consultants', id: 'industry-consultants' as PageId, description: 'Service pages, credentials and consultation booking' },
         { name: 'Sales Pages for Digital Products', id: 'industry-digital-products' as PageId, description: 'Sales pages for coaches, courses and digital products' },
         { name: 'Copywriting', id: 'service-copywriting' as PageId, description: 'Words that make visitors trust you and get in touch' },

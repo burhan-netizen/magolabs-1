@@ -395,6 +395,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-hotels': {
+    title: 'Hotel and Banquet Hall Website Design in Surat | Mago Labs',
+    description: 'Websites for hotels and banquet halls in Surat: room and venue pages, direct booking, full prices with taxes, wedding enquiry forms and local SEO.',
+    ogTitle: 'Hotel and Banquet Hall Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat hotels and banquet halls that win direct bookings: real rooms and venues, honest prices and event enquiries.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-financial-advisors': {
     title: 'Financial Advisor Website Design in Surat | Mago Labs',
     description: 'Websites for insurance agents, mutual fund distributors and investment advisers in Surat: clear service pages, registration details shown and local SEO.',

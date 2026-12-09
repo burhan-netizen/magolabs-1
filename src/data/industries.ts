@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants' | 'industry-financial-advisors' | 'industry-immigration-consultants';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants' | 'industry-financial-advisors' | 'industry-immigration-consultants' | 'industry-hotels';
 
 export interface Industry {
   id: IndustryId;
@@ -1024,6 +1024,48 @@ export const INDUSTRIES: Industry[] = [
         'Surat sends a steady stream of students abroad every intake: engineering and commerce graduates heading to Canada, the UK, Australia, Germany, Ireland and the US, and families from the city\'s textile and diamond trade looking at visitor, dependant and business visas. Most consultancies sit along Ghod Dod Road, Athwa, Adajan, Vesu, Citylight and Varachha, close to the colleges and the IELTS and PTE coaching centres students already visit.',
         'Many families in Gujarat have heard of someone who lost money to a fake agent, so they check a consultant carefully before they pay. We build immigration and study abroad consultant websites with a page for each country and service, counsellor profiles, your registrations shown honestly and a fees page that says what you do and do not charge for. Nothing on the site guarantees a visa, a job or an admission.',
         'Local SEO and your Google Business Profile help students near your office find you when they search a country and the city, and clear country pages give a parent the confidence to book a counselling session with you instead of the next listing.',
+      ],
+    },
+  },
+  {
+    id: 'industry-hotels',
+    label: 'Hotels and banquet halls',
+    eyebrow: 'Hotel and banquet hall website design in Surat',
+    headline: 'Guests find you on the booking apps.',
+    headlineMark: 'Your website is where they book direct.',
+    intro:
+      'A diamond buyer in town for two days of meetings, a family booking twenty rooms for wedding guests, a company planning a dealer meet: each one looks at your rooms, rates and halls online before they call. We build websites for hotels, banquet halls and party plots in Surat that show your rooms and venues as they really are, give the full price up front and turn a room booking or a wedding date enquiry into a direct conversation with your front desk or sales team, with no app commission on the guest.',
+    problems: [
+      { title: 'Every booking pays a commission.', desc: 'When the only place to see your rooms and book them is an online travel agency, every guest arrives through it and a share of each night goes to the app. Guests who would happily book with you directly find no way to do it, so they book through the app too.' },
+      { title: 'Banquet enquiries arrive with no details.', desc: 'A missed call or a "rate?" on WhatsApp tells your sales team nothing. Without the date, the event, the guest count and the menu, every enquiry starts with ten questions, and the family books the hall that answered first.' },
+      { title: 'Photos and prices that do not match the stay.', desc: 'Old room photos, a tariff that leaves out tax or a hall capacity that only works for a seated lunch lead to awkward moments at check-in and bad reviews afterwards. Guests trust a property whose website matches what they find when they arrive.' },
+    ],
+    builds: [
+      'Room pages with real photos, amenities, occupancy and check-in rules',
+      'Direct booking linked to your channel manager, or a booking request form for smaller properties',
+      'Banquet hall and lawn pages with seated, floating and theatre capacities',
+      'Wedding, corporate and party enquiry forms that ask for the date, guest count and menu',
+      'Full prices shown with taxes, plus clear cancellation and refund policies',
+      'Google Business Profile, hotel schema and local SEO setup',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Can guests book rooms directly on the website?', answer: 'Yes. If you already use a channel manager and booking engine, we connect it to the website so rooms, rates and availability stay the same on your site, the booking apps and the front desk, and a room is never sold twice. If you do not use one yet, we help you choose one that fits the size of your property. A smaller hotel or guest house can start with a booking request form, call and WhatsApp, and confirm each booking by phone.' },
+      { question: 'Should the website show room prices with GST included?', answer: 'Yes. Show the full price before the guest pays. The Central Consumer Protection Authority\'s Guidelines for Prevention and Regulation of Dark Patterns, 2023 name drip pricing, where parts of the price are revealed only later or the guest is charged more than the amount shown at checkout, as a dark pattern. GST on a room depends on its tariff: since 22 September 2025 it is 5 percent on rooms up to Rs 7,500 a night and 18 percent above that. The booking flow works this out for each room and shows the total with tax, any extra bed and any other charge before payment.' },
+      { question: 'Can the website offer a better deal than the booking apps?', answer: 'Read your agreement with each booking app first, because some contracts limit the rates you can show publicly. Many hotels offer a direct booking benefit instead of a lower rate, such as breakfast included, early check-in, late checkout or a free airport pickup, and the website makes that benefit easy to see on every room page. We write it exactly as you offer it, with any conditions stated next to it.' },
+      { question: 'How do banquet hall enquiries reach us?', answer: 'Through a form built for events. It asks for the date, the time slot, the type of event, the number of guests, the menu (veg, Jain or non-veg) and whether decor or rooms are needed, then sends the enquiry to your sales team by email and WhatsApp. Your team can reply with a quote the same day instead of starting with questions. Call and WhatsApp buttons stay on every page for families who would rather talk.' },
+      { question: 'Should we put banquet package prices on the website?', answer: 'It helps families shortlist. Starting per plate rates for veg and Jain menus, the hall rent and what is included (decor, stage, sound, parking, rooms for the families) answer the first questions before anyone calls. If you prefer to quote each event, the page explains what affects the price instead. Any price you do show has to be the real one, with tax and every compulsory charge included, for the same drip pricing reason as room rates.' },
+      { question: 'What guest details should the booking form collect?', answer: 'Only what you need to confirm the stay or call back about an event: name, phone number, email, dates and the number of guests. ID proofs are checked at the front desk at check-in, not uploaded through a website form. The site runs on HTTPS and carries a privacy notice and a consent line in line with the Digital Personal Data Protection Act, 2023.' },
+      { question: 'Do you do SEO for hotels and banquet halls in Surat?', answer: 'Yes. People search by need and place: hotel near Surat railway station, hotel near Surat Diamond Bourse, banquet hall in Vesu, party plot on Dumas Road. We build a page for each room type, each hall and lawn and each kind of event around those searches, add hotel schema so Google understands your rooms and location, and set up your Google Business Profile with real photos so you show up on Maps.' },
+      { question: 'How much does a hotel or banquet hall website cost in Surat?', answer: COST_ANSWER('hotel or banquet hall website') },
+      { question: 'How long does a hotel website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for hotels and banquet halls in Surat',
+      paragraphs: [
+        'Most of Surat\'s hotel guests come for business: diamond buyers visiting the Surat Diamond Bourse at Khajod and the offices of Varachha and Mahidharpura, textile traders working the markets along Ring Road, and engineers and auditors visiting the plants at Hazira, Sachin and Pandesara. Hotels cluster near the railway station, along Ring Road and Athwa Lines, on Dumas Road towards the airport, and in Piplod and Vesu.',
+        'The wedding season, Navratri and the corporate calendar keep the banquet halls, lawns and party plots of Vesu, Pal, Dumas Road, Sarthana and the Kamrej road booked months ahead. Families compare capacity, Jain and pure veg menus, parking and rooms for out of town guests long before they visit a venue.',
+        'We build hotel and banquet hall websites with a page for every room and venue, full prices with taxes, direct booking or event enquiries and a clear way to call or WhatsApp. Local SEO and your Google Business Profile help a traveller searching for a hotel near the Diamond Bourse, or a family searching for a banquet hall in Vesu, find you and book with you directly.',
       ],
     },
   },
