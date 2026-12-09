@@ -98,6 +98,8 @@ Any patient information must follow the IT Act and the Digital Personal Data Pro
 - [ ] Privacy policy covers how patient data from forms is handled
 - [ ] Social media and Google Business Profile posts follow the same rules
 
+If you are getting quotes for a new or rebuilt site, our guide to [doctor and clinic website cost in Surat](/insights/doctor-clinic-website-cost-surat) shows what to ask so this checklist is part of the job.
+
 ## FAQ
 
 **Can I still have a website for my clinic?** Yes. The guidelines are about what you say and show, not whether you can have a website. Factual information is allowed.

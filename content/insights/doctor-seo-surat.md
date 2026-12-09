@@ -150,6 +150,8 @@ Ask four questions before you pay anyone:
 3. **Will you guarantee first position?** The right answer is no. Guarantees usually mean fake reviews or spammy links, and the NMC bans manipulating search rankings.
 4. **Who owns the website, domain and Google profile?** It should be you. Our guide on [how to choose an SEO company in Surat](/insights/how-to-choose-seo-company-in-surat) lists more checks, and our [dentist SEO guide](/insights/dentist-seo-surat) covers the separate dental ethics rules if your clinic also offers dental care.
 
+If you are also budgeting for a new site, our guide to [doctor and clinic website cost in Surat](/insights/doctor-clinic-website-cost-surat) breaks down what clinics and hospitals pay.
+
 ## Doctor SEO: FAQ
 
 ### Is SEO allowed for doctors under the NMC guidelines?
