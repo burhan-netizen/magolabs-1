@@ -175,6 +175,8 @@ The project name usually ranks within a few weeks of a proper page going live. C
 
 Yes. Brokers and buyers both search the project name to check it. If your official page is missing or thin, they land on a portal or another broker's page with old prices and plans. If you are a broker yourself, our guide to [real estate agent SEO in Surat](/insights/real-estate-agent-seo-surat) covers locality pages, listings and Google profiles for agents.
 
+If you are budgeting for a new site first, our guide to [builder website cost in Surat](/insights/builder-website-cost-surat) breaks down prices and yearly costs.
+
 ## Get your projects found by Surat buyers
 
 We build builder and developer websites with a proper page for every project: configuration and locality in the title, RERA details and carpet area in text, floor plans buyers can see, and call, WhatsApp and site visit buttons on every page. Then we set up local SEO and Google Business Profiles for your offices. See our [website design and SEO for builders in Surat](/industries/real-estate), our [SEO services](/services/seo), or our page on [website design in Vesu](/web-design/vesu) if your office is in Vesu or nearby.

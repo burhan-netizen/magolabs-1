@@ -95,6 +95,8 @@ A builder website is a lead machine, so plan the path from page to phone call:
 
 **Does this apply to Instagram and Facebook posts?** Yes. GujRERA's guidelines cover social media posts and videos as well, with set placement for the RERA details.
 
+For prices and yearly costs, see our guide to [builder website cost in Surat](/insights/builder-website-cost-surat).
+
 ## Want a builder website that buyers trust and RERA accepts?
 
 We design websites for builders and developers with a page for every project, clear floor plans and progress updates, RERA details placed properly, and call and WhatsApp options that turn visitors into site visits. See our [website design service](/services/web-design) and [paid ads service](/services/paid-ads) for project launches, or message us on WhatsApp at +91 9099245605.
