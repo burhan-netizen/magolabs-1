@@ -404,6 +404,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-furniture-stores': {
+    title: 'Furniture Store Website Design in Surat | Mago Labs',
+    description: 'Websites for furniture showrooms and home decor stores in Surat: catalogues with sizes, materials and prices, showroom visits, delivery areas and local SEO.',
+    ogTitle: 'Furniture Store Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat furniture stores that show real pieces, honest prices and stock, and bring families into the showroom.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-financial-advisors': {
     title: 'Financial Advisor Website Design in Surat | Mago Labs',
     description: 'Websites for insurance agents, mutual fund distributors and investment advisers in Surat: clear service pages, registration details shown and local SEO.',

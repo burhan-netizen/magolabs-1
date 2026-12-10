@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants' | 'industry-financial-advisors' | 'industry-immigration-consultants' | 'industry-hotels';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants' | 'industry-financial-advisors' | 'industry-immigration-consultants' | 'industry-hotels' | 'industry-furniture-stores';
 
 export interface Industry {
   id: IndustryId;
@@ -1066,6 +1066,48 @@ export const INDUSTRIES: Industry[] = [
         'Most of Surat\'s hotel guests come for business: diamond buyers visiting the Surat Diamond Bourse at Khajod and the offices of Varachha and Mahidharpura, textile traders working the markets along Ring Road, and engineers and auditors visiting the plants at Hazira, Sachin and Pandesara. Hotels cluster near the railway station, along Ring Road and Athwa Lines, on Dumas Road towards the airport, and in Piplod and Vesu.',
         'The wedding season, Navratri and the corporate calendar keep the banquet halls, lawns and party plots of Vesu, Pal, Dumas Road, Sarthana and the Kamrej road booked months ahead. Families compare capacity, Jain and pure veg menus, parking and rooms for out of town guests long before they visit a venue.',
         'We build hotel and banquet hall websites with a page for every room and venue, full prices with taxes, direct booking or event enquiries and a clear way to call or WhatsApp. Local SEO and your Google Business Profile help a traveller searching for a hotel near the Diamond Bourse, or a family searching for a banquet hall in Vesu, find you and book with you directly.',
+      ],
+    },
+  },
+  {
+    id: 'industry-furniture-stores',
+    label: 'Furniture and home decor stores',
+    eyebrow: 'Furniture store website design in Surat',
+    headline: 'Families furnishing a new flat',
+    headlineMark: 'shortlist showrooms on their phone first.',
+    intro:
+      'A couple getting the keys to a flat in Vesu, a family replacing a twenty year old sofa in Athwa, a newly married pair who need a bedroom set by a fixed date: before they drive across the city to a showroom, they look at what you stock, what it is made of, what it costs and whether you deliver to their side of the Tapi. We build websites for furniture showrooms, home decor stores and custom furniture makers in Surat that show real pieces with sizes, materials and prices, say plainly what is in stock and what is made to order, and turn a browse into a showroom visit or a WhatsApp enquiry about a specific piece.',
+    problems: [
+      { title: '"Price on request" sends buyers elsewhere.', desc: 'A sofa photo with no size, no material and no price makes a family message you, wait, and often never ask at all. They visit the showroom whose site gave them a starting price, the dimensions and the fabric options before they left home.' },
+      { title: 'Ready stock and made to order look the same.', desc: 'A family that needs a bed before a housewarming or a wedding has to know whether a piece can be delivered this week or will take a month from your workshop. When the website does not say, the first visit starts with a disappointment.' },
+      { title: 'Instagram shows the piece, not the details.', desc: 'Reels show a finished room well, but they do not tell a buyer whether the frame is solid wood or engineered board, whether it fits a 10 by 12 bedroom, or what delivery and fitting cost on the 14th floor. Google does not rank a feed for those searches either.' },
+    ],
+    builds: [
+      'A catalogue by room and piece, with sizes, materials and finishes for each item',
+      'Clear ready stock and made to order labels, with the usual wait for each',
+      'Starting prices with GST, plus delivery, floor and fitting charges in words',
+      'Showroom visit booking and a WhatsApp enquiry that names the exact piece',
+      'Delivery areas, return, warranty and care pages your team can update',
+      'Showroom pages, Google Maps, product schema and local SEO setup',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'Should a furniture store show prices on its website?', answer: 'In most cases, yes, at least a starting price for each piece or range. Families compare showrooms on price, size and delivery before they visit, and a starting price answers the first question without a call. Show the price with GST included and say in words what is extra, such as delivery, lifting to a higher floor, fitting or a custom size. The Central Consumer Protection Authority\'s Guidelines for Prevention and Regulation of Dark Patterns, 2023 treat drip pricing, where parts of the price appear only later, as a dark pattern. Your team updates prices from the admin panel, so the site never shows last season\'s rate.' },
+      { question: 'How should we describe materials and finishes?', answer: 'Part by part and exactly as the piece is made, for example a solid sheesham frame with a plywood carcass and laminate shutters, or an engineered wood wardrobe with a PU finish. Calling a board or veneer piece solid wood is a misleading claim under the Consumer Protection Act, 2019 and leads to complaints and bad reviews when the buyer finds out. We set up material, finish and size fields for every product, so the description on the site matches what your team writes on the invoice. You confirm every product before launch.' },
+      { question: 'Can we sell furniture online from the website?', answer: `Yes, if you want to. Many Surat showrooms start with a catalogue and enquiries, then add online payment for ready stock, smaller pieces and decor once delivery is sorted out. Our Commerce package, from ${COMMERCE.inrLabel} and live in ${COMMERCE.days} days, adds a cart, checkout and payment gateway. Once you take orders online, the Consumer Protection (E-Commerce) Rules, 2020 expect clear return, refund, exchange, warranty, delivery and cancellation terms and a grievance contact on the site, so we build those pages with you. From 1 January 2027, under the amendment rules notified in September 2026, any sale or reduced price also has to be shown next to the prior price, meaning the lowest price in the previous 30 days.` },
+      { question: 'What if we sell imported furniture or decor?', answer: 'Each imported piece shows its country of origin and your importer details on its product page. The Consumer Protection (E-Commerce) (Amendment) Rules, 2026 ask online sellers to disclose both for imported goods, and the Legal Metrology (Packaged Commodities) Amendment Rules, 2026 ask e-commerce entities selling imported products to let shoppers search and sort them by country of origin. We add a country of origin field and filter to the catalogue, so this stays correct as your range changes.' },
+      { question: 'Can customers book a showroom visit or ask about a specific piece?', answer: 'Yes. Every product has a WhatsApp button that opens a chat with the product name and code already filled in, so your team knows exactly what the customer saw. A short visit request form asks for a name, phone number, preferred day and the rooms they are furnishing. The site runs on HTTPS with a privacy notice and consent line in line with the Digital Personal Data Protection Act, 2023.' },
+      { question: 'Can we show custom furniture and our workshop?', answer: 'Yes. Made to order work gets its own pages: what you make to size, the woods, boards and fabrics you work with, how measurement and approval work, and the usual time from order to delivery. Real photos of your workshop and finished pieces in customers\' homes, used only with their permission, show buyers that you actually make what you sell. We never use stock photos of furniture you do not stock.' },
+      { question: 'Do you do SEO for furniture stores in Surat?', answer: 'Yes. People search for the piece and the area, like sofa set in Adajan, bed shop in Katargam, dining table in Vesu or wardrobe makers in Surat. We build pages for each room and each main piece around those searches, add product schema so Google understands your catalogue, and set up a Google Business Profile for each showroom so you show up on Maps.' },
+      { question: 'How much does a furniture store website cost in Surat?', answer: COST_ANSWER('furniture store website') },
+      { question: 'How long does a furniture store website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for furniture stores in Surat',
+      paragraphs: [
+        'Surat keeps furnishing new homes. High rise towers in Vesu, Althan, Pal and along Dumas Road reach possession every year, and families there often furnish several rooms at once. Older flats and bungalows in Athwa, Ghod Dod Road, Adajan and the walled city replace and repolish good pieces, while Varachha and Katargam buy on a relative\'s advice and then check Google before visiting.',
+        'The Tapi divides the city for furniture buyers. Families in Adajan, Rander and Pal rarely cross the bridges to browse, so a showroom on one side has to say clearly that it delivers to the other, at what charge and how soon. Buying peaks before Navratri, Diwali and the wedding season, and a workshop that closes for the Diwali break needs its last order date and reopening date on the website, not only in a WhatsApp status.',
+        'We build furniture store websites with a catalogue that shows real pieces, sizes, materials and starting prices, honest ready stock and made to order labels, and a page for each showroom and the areas you deliver to. Local SEO and a Google Business Profile for each showroom help a family searching for a sofa set in Adajan or a bed shop in Katargam find you, and the website gives them a reason to visit you first.',
       ],
     },
   },

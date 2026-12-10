@@ -44,6 +44,7 @@ export type PageId =
   | 'industry-financial-advisors'
   | 'industry-immigration-consultants'
   | 'industry-hotels'
+  | 'industry-furniture-stores'
   | 'tool-website-checker'
   | 'insights'
   | 'insights-detail'

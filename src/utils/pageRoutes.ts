@@ -51,6 +51,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-financial-advisors': '/industries/financial-advisors',
   'industry-immigration-consultants': '/industries/immigration-consultants',
   'industry-hotels': '/industries/hotels',
+  'industry-furniture-stores': '/industries/furniture-stores',
   'tool-website-checker': '/tools/website-checker',
   insights: '/insights',
   contact: '/contact',
