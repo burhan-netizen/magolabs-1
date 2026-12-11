@@ -22,7 +22,7 @@ These are the realistic routes in 2026. The general price bands come from our [S
 | Studio or small agency builder site | ₹15,000 to ₹60,000 | A page per project with plans, RERA block and enquiry buttons, plus an about and completed projects section | Ask who adds the next project, and what that costs |
 | Large developer site from an established company | ₹50,000 to ₹2,00,000 and above | Project search by area and configuration, admin panel, CRM link, construction updates | Worth it only if someone in the sales team keeps it current |
 
-For a builder with one to five projects, the real choice is between the template row and the studio row. For a group with ten or more live and completed projects, it is the last two rows. Our page on [website design for builders and real estate developers in Surat](/industries/real-estate) shows what we build for developers.
+For a builder with one to five projects, the real choice is between the template row and the studio row. For a group with ten or more live and completed projects, it is the last two rows. If you are a broker or property dealer rather than a developer, see our [real estate agent website cost guide](/insights/real-estate-agent-website-cost-surat) instead. Our page on [website design for builders and real estate developers in Surat](/industries/real-estate) shows what we build for developers.
 
 ## What did we find on 16 Surat builder websites?
 
