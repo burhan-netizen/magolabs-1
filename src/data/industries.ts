@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants' | 'industry-financial-advisors' | 'industry-immigration-consultants' | 'industry-hotels' | 'industry-furniture-stores';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants' | 'industry-financial-advisors' | 'industry-immigration-consultants' | 'industry-hotels' | 'industry-furniture-stores' | 'industry-car-dealers';
 
 export interface Industry {
   id: IndustryId;
@@ -1108,6 +1108,48 @@ export const INDUSTRIES: Industry[] = [
         'Surat keeps furnishing new homes. High rise towers in Vesu, Althan, Pal and along Dumas Road reach possession every year, and families there often furnish several rooms at once. Older flats and bungalows in Athwa, Ghod Dod Road, Adajan and the walled city replace and repolish good pieces, while Varachha and Katargam buy on a relative\'s advice and then check Google before visiting.',
         'The Tapi divides the city for furniture buyers. Families in Adajan, Rander and Pal rarely cross the bridges to browse, so a showroom on one side has to say clearly that it delivers to the other, at what charge and how soon. Buying peaks before Navratri, Diwali and the wedding season, and a workshop that closes for the Diwali break needs its last order date and reopening date on the website, not only in a WhatsApp status.',
         'We build furniture store websites with a catalogue that shows real pieces, sizes, materials and starting prices, honest ready stock and made to order labels, and a page for each showroom and the areas you deliver to. Local SEO and a Google Business Profile for each showroom help a family searching for a sofa set in Adajan or a bed shop in Katargam find you, and the website gives them a reason to visit you first.',
+      ],
+    },
+  },
+  {
+    id: 'industry-car-dealers',
+    label: 'Car dealers',
+    eyebrow: 'Car dealer website design in Surat',
+    headline: 'Car buyers shortlist on their phone',
+    headlineMark: 'before they walk into a showroom.',
+    intro:
+      'A family upgrading from a hatchback, a first time buyer comparing two compact SUVs, a textile trader looking for a three year old sedan with one owner: each one checks the stock, the price, the finance and the exchange value online before they visit. We build websites for new car showrooms, multi brand used car dealers and pre-owned car businesses in Surat that list real cars with honest prices and documents, book test drives and turn a browse into a call, a WhatsApp chat or a showroom visit.',
+    problems: [
+      { title: 'Your stock lives on WhatsApp and the listing apps.', desc: 'Cars go up as photos in a broadcast list or on a classifieds app, where your dealership sits next to every other seller in the city. A buyer who likes your car cannot see the rest of your stock in one place, and the app keeps the lead.' },
+      { title: 'Prices without the details bring the wrong calls.', desc: 'A used car listed as "best price" with no year, owner count, kilometres or insurance status, or a new car shown at an ex-showroom figure with no word on the on-road cost, means every call starts with the same five questions, and some buyers stop at the first.' },
+      { title: 'Sold cars stay online.', desc: 'A buyer drives across the city for a car that sold last week and leaves annoyed. When stock is not updated in one place, the website, the listing apps and the WhatsApp catalogue all tell a different story.' },
+    ],
+    builds: [
+      'A stock page for every car, with year, owners, kilometres, fuel, transmission, insurance and real photos',
+      'Filters by budget, body type, brand, fuel and transmission, with sold cars removed in one click',
+      'Test drive booking and a WhatsApp enquiry that names the exact car',
+      'Exchange and sell your car forms that ask for the model, year, kilometres and photos',
+      'Finance and EMI pages that state the lender, rate and conditions in plain words',
+      'Showroom and service pages, Google Maps, vehicle schema and local SEO setup',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'We are an authorised dealer for a brand. Can we have our own website?', answer: 'Usually, yes, but read your dealer agreement and the manufacturer\'s brand and digital guidelines first. Many manufacturers run the main model pages and the dealer locator themselves and set rules for how dealers use logos, model names, photos and prices. We build within those rules: a website for your dealership, its showrooms, service centre, team, offers and used car stock, using brand assets only as your agreement allows, and linking to the manufacturer for model specifications where that is what they ask.' },
+      { question: 'Should new car prices show ex-showroom or on-road?', answer: 'Show both, and say what each one includes. Buyers compare on the on-road price, so the page should list the ex-showroom price, registration and road tax, insurance and any other compulsory charge, and mark optional items such as accessories and extended warranty as optional. The Central Consumer Protection Authority\'s Guidelines for Prevention and Regulation of Dark Patterns, 2023 treat drip pricing, where parts of the price appear only later, as a dark pattern. Car prices also changed for many models when GST rates were revised from 22 September 2025, so the site needs a price list your team can update the day it changes.' },
+      { question: 'What should a used car listing show?', answer: 'Everything a buyer would ask on the first call: make, model, variant, year of manufacture and registration, fuel, transmission, kilometres driven, number of owners, insurance type and expiry, the registration city and whether there is any loan on the car. Add real photos of the car itself, including the odometer and any marks, and a short note on service history if you have the records. Overstating condition or hiding a known issue is an unfair trade practice under the Consumer Protection Act, 2019, and it shows up in reviews soon enough.' },
+      { question: 'Do used car dealers need to show any registration?', answer: 'Since the December 2022 amendment to the Central Motor Vehicles Rules, 1989 (notification G.S.R. 901(E)), dealers who buy and sell registered vehicles need an authorisation certificate from the registering authority, and must keep an electronic trip register for cars in their possession. If you hold that authorisation, showing it on the website with your GST number and address tells a buyer you are an established dealer and not a one car seller. We put these details in the footer and on the about page, exactly as they appear on your certificates.' },
+      { question: 'Can the website show EMI and finance options?', answer: 'Yes, as long as the numbers are honest. An EMI calculator works when it states the interest rate and tenure it uses and makes clear that the final rate, down payment and approval depend on the lender. If you arrange finance through banks or NBFCs, we name them as your finance partners only with their agreement, and we never write "zero down payment" or "guaranteed approval" unless that is exactly what the lender offers, with the conditions stated next to it.' },
+      { question: 'How do test drive and exchange enquiries reach us?', answer: 'Through short forms built for each job. A test drive request asks for the car, a preferred day and time and whether the buyer wants a home test drive. An exchange or sell your car form asks for the model, year, kilometres, owners and a few photos, so your evaluator can give a range before the inspection. Each enquiry goes to your sales team by email and WhatsApp, and the site carries a privacy notice and consent line in line with the Digital Personal Data Protection Act, 2023.' },
+      { question: 'Do you do SEO for car dealers in Surat?', answer: 'Yes. People search by need and place: used car dealer in Adajan, second hand car in Varachha, automatic car under 8 lakh in Surat, or a model name with "on road price Surat". We build a page for each car in stock, each body type and each budget around those searches, add vehicle schema so Google understands your listings, and set up a Google Business Profile for each showroom and service centre so you show up on Maps.' },
+      { question: 'How much does a car dealer website cost in Surat?', answer: COST_ANSWER('car dealer website') },
+      { question: 'How long does a car dealer website take?', answer: TIMELINE_ANSWER },
+    ],
+    local: {
+      heading: 'Website design and SEO for car dealers in Surat',
+      paragraphs: [
+        'Surat buys cars the way it does business: after a lot of comparing. A family in Vesu or Pal will look at three showrooms online before visiting one, a diamond or textile trader in Varachha or Katargam asks a relative which dealer is honest and then checks the Google reviews, and a first time buyer in Adajan wants to know the on-road price and the EMI before anyone calls them back.',
+        'Demand peaks around Navratri, Dhanteras and Diwali, when many Surat families like to take delivery on an auspicious day, and again at the end of the financial year. A dealer website that shows current stock, delivery timelines and festival offers with their real conditions catches those buyers when they are deciding, not after they have booked elsewhere. For used cars, buyers in Surat trust a GJ-05 car with one owner and a clear service record, so the listing should say exactly that when it is true.',
+        'We build car dealer websites with a page for every car in stock, full prices with what they include, test drive and exchange forms and a clear way to call or WhatsApp. Local SEO and a Google Business Profile for each showroom help a buyer searching for a used car dealer in Adajan or an on-road price in Surat find you, and the website gives them a reason to visit you first.',
       ],
     },
   },

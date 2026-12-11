@@ -413,6 +413,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-car-dealers': {
+    title: 'Car Dealer Website Design in Surat | Mago Labs',
+    description: 'Websites for new and used car dealers in Surat: stock pages with honest prices, test drive booking, exchange enquiries, finance pages and local SEO.',
+    ogTitle: 'Car Dealer Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat car dealers that show real stock with full prices and turn browsing buyers into test drives and showroom visits.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-financial-advisors': {
     title: 'Financial Advisor Website Design in Surat | Mago Labs',
     description: 'Websites for insurance agents, mutual fund distributors and investment advisers in Surat: clear service pages, registration details shown and local SEO.',

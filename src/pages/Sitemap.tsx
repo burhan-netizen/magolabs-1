@@ -60,6 +60,7 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Websites for Immigration and Study Abroad Consultants', id: 'industry-immigration-consultants' as PageId, description: 'Country pages, honest registrations and no visa guarantees' },
         { name: 'Websites for Hotels and Banquet Halls', id: 'industry-hotels' as PageId, description: 'Room and venue pages, direct booking and full prices with taxes' },
         { name: 'Websites for Furniture and Home Decor Stores', id: 'industry-furniture-stores' as PageId, description: 'Catalogues with sizes, materials and prices, plus showroom visits' },
+        { name: 'Websites for Car Dealers', id: 'industry-car-dealers' as PageId, description: 'Stock pages with honest prices, test drives and exchange enquiries' },
         { name: 'Websites for Consultants', id: 'industry-consultants' as PageId, description: 'Service pages, credentials and consultation booking' },
         { name: 'Sales Pages for Digital Products', id: 'industry-digital-products' as PageId, description: 'Sales pages for coaches, courses and digital products' },
         { name: 'Copywriting', id: 'service-copywriting' as PageId, description: 'Words that make visitors trust you and get in touch' },
