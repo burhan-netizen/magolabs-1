@@ -6,39 +6,44 @@ import type { IndustryId } from './industries';
  * into each industry page's title, headings and FAQs. Industries not listed here are not
  * aimed at Surat searches and keep their own wording.
  */
-export const INDUSTRY_TERMS: Partial<Record<IndustryId, { term: string; service?: string }>> = {
-  'industry-dentists': { term: 'Dentist' },
-  'industry-ca-firms': { term: 'CA' },
-  'industry-manufacturers': { term: 'Manufacturer' },
-  'industry-textile': { term: 'Textile' },
-  'industry-doctors': { term: 'Doctor' },
-  'industry-real-estate': { term: 'Real Estate' },
-  'industry-hospitals': { term: 'Hospital' },
-  'industry-diamond-jewellery': { term: 'Jewellery' },
-  'industry-interior-designers': { term: 'Interior Designer' },
-  'industry-solar': { term: 'Solar' },
-  'industry-loan-advisors': { term: 'Loan Advisor' },
-  'industry-timber-traders': { term: 'Timber Trader' },
-  'industry-ecommerce': { term: 'E-commerce', service: 'Website Development' },
-  'industry-skin-clinics': { term: 'Skin Clinic' },
-  'industry-coaching': { term: 'Coaching Institute' },
-  'industry-restaurants': { term: 'Restaurant' },
-  'industry-salons': { term: 'Salon' },
-  'industry-physiotherapists': { term: 'Physiotherapy Clinic' },
-  'industry-gyms': { term: 'Gym' },
-  'industry-ivf-centres': { term: 'IVF Centre' },
-  'industry-lawyers': { term: 'Lawyer' },
-  'industry-tax-consultants': { term: 'Tax Consultant' },
-  'industry-financial-advisors': { term: 'Financial Advisor' },
-  'industry-immigration-consultants': { term: 'Immigration Consultant' },
-  'industry-hotels': { term: 'Hotel' },
-  'industry-furniture-stores': { term: 'Furniture Store' },
-  'industry-car-dealers': { term: 'Car Dealer' },
+export const INDUSTRY_TERMS: Partial<Record<IndustryId, { term: string; service?: string; audience: string[]; noAds?: boolean }>> = {
+  'industry-dentists': { term: 'Dentist', audience: ['dentists', 'dental clinics', 'orthodontists'] },
+  'industry-ca-firms': { term: 'CA', audience: ['CAs', 'chartered accountants', 'company secretaries'] },
+  'industry-manufacturers': { term: 'Manufacturer', audience: ['manufacturers and manufacturing companies', 'exporters and export companies', 'engineering and fabrication companies', 'machinery manufacturers', 'chemical, plastic and packaging companies'] },
+  'industry-textile': { term: 'Textile', audience: ['textile companies', 'saree and fabric manufacturers', 'yarn manufacturers', 'embroidery units', 'dyeing and printing mills'] },
+  'industry-doctors': { term: 'Doctor', audience: ['doctors', 'clinics', 'paediatricians and child specialists', 'gynaecologists', 'orthopaedic and ENT doctors', 'homeopathy and ayurvedic clinics'] },
+  'industry-real-estate': { term: 'Real Estate', audience: ['builders', 'real estate developers', 'real estate agents and property dealers', 'real estate projects'] },
+  'industry-hospitals': { term: 'Hospital', audience: ['hospitals', 'eye hospitals and ophthalmologists'] },
+  'industry-diamond-jewellery': { term: 'Jewellery', audience: ['diamond companies', 'jewellers and jewellery shops'] },
+  'industry-interior-designers': { term: 'Interior Designer', audience: ['interior designers', 'architects'] },
+  'industry-solar': { term: 'Solar', audience: ['solar companies', 'solar installers'] },
+  'industry-loan-advisors': { term: 'Loan Advisor', audience: ['loan consultants', 'DSAs'] },
+  'industry-timber-traders': { term: 'Timber Trader', audience: ['timber traders', 'trading companies'] },
+  'industry-ecommerce': { term: 'E-commerce', service: 'Website Development', audience: ['e-commerce brands', 'online stores'] },
+  'industry-skin-clinics': { term: 'Skin Clinic', audience: ['skin clinics', 'dermatologists', 'hair transplant clinics', 'cosmetic and plastic surgeons'] },
+  'industry-coaching': { term: 'Coaching Institute', audience: ['coaching classes', 'tuition classes', 'IELTS coaching centres'] },
+  'industry-restaurants': { term: 'Restaurant', audience: ['restaurants', 'cafes', 'cloud kitchens'] },
+  'industry-salons': { term: 'Salon', audience: ['salons', 'beauty parlours', 'spas', 'makeup artists'] },
+  'industry-physiotherapists': { term: 'Physiotherapy Clinic', audience: ['physiotherapists', 'physiotherapy clinics'] },
+  'industry-gyms': { term: 'Gym', audience: ['gyms', 'yoga studios and yoga classes'] },
+  'industry-ivf-centres': { term: 'IVF Centre', audience: ['IVF centres', 'fertility clinics'] },
+  'industry-lawyers': { term: 'Lawyer', audience: ['lawyers', 'advocates'], noAds: true },
+  'industry-tax-consultants': { term: 'Tax Consultant', audience: ['tax consultants', 'GST consultants'] },
+  'industry-financial-advisors': { term: 'Financial Advisor', audience: ['financial advisors', 'mutual fund distributors', 'insurance agents and advisors'] },
+  'industry-immigration-consultants': { term: 'Immigration Consultant', audience: ['immigration and visa consultants', 'study abroad and overseas education consultants'] },
+  'industry-hotels': { term: 'Hotel', audience: ['hotels', 'banquet halls', 'party plots'] },
+  'industry-furniture-stores': { term: 'Furniture Store', audience: ['furniture shops', 'furniture manufacturers', 'home decor stores'] },
+  'industry-car-dealers': { term: 'Car Dealer', audience: ['car dealers', 'used car dealers', 'bike showrooms'] },
 };
 
 /** Lower-case form for running text, keeping acronyms like CA and IVF as they are. */
 export function termInText(term: string): string {
   return term.split(' ').map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase())).join(' ');
+}
+
+/** "a, b and c". */
+export function listJoin(items: string[]): string {
+  return items.length <= 1 ? items.join('') : `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}`;
 }
 
 /** The page title: the strongest wording that fits in 60 characters. */

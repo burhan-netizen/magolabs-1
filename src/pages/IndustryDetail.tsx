@@ -7,7 +7,7 @@ import { PageId } from '../types';
 import SEO from '../components/SEO';
 import PageLink from '../components/PageLink';
 import { getIndustry } from '../data/industries';
-import { INDUSTRY_TERMS, keywordFaqs, termInText } from '../data/industryKeywords';
+import { INDUSTRY_TERMS, keywordFaqs, listJoin, termInText } from '../data/industryKeywords';
 import { getCaseStudyById } from '../data/caseStudies';
 import { getWorkDetailPath } from '../utils/pageRoutes';
 import ReviewCards from '../components/ReviewCards';
@@ -45,6 +45,15 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
   const kw = INDUSTRY_TERMS[industry.id];
   const kwTerm = kw ? termInText(kw.term) : '';
   const faqs = [...industry.faqs, ...keywordFaqs(industry.id, industry.label)];
+  const audience = kw ? listJoin(kw.audience) : '';
+  const onlineServices: { page: PageId; title: string; text: string }[] = kw
+    ? [
+        { page: 'service-web-design', title: `${kw.term} website design and development`, text: `Website design for ${audience} in Surat. We are the web design team and the website developer, so one person plans, designs and builds your site from scratch, with hosting included.` },
+        { page: 'service-seo', title: `${kw.term} SEO in Surat`, text: `SEO for ${audience}. As the SEO company behind your website, we work on your Google ranking for the searches your customers actually type, and report in plain words what moved.` },
+        { page: 'service-gbp', title: `Google Business Profile for ${kw.audience[0]}`, text: `Google Business Profile set up and kept active for ${audience}, so you show up on Google Maps when someone nearby searches.` },
+        ...(kw.noAds ? [] : [{ page: 'service-paid-ads' as PageId, title: `${kw.term} digital marketing in Surat`, text: `Digital marketing for ${audience}: social media and Google and Meta ads, planned around enquiries rather than likes, alongside the website and SEO.` }]),
+      ]
+    : [];
 
   const schemas = [
     {
@@ -218,6 +227,37 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
           </div>
         </div>
       </section>
+
+      {/* Everything online for this industry: covers the website, SEO, Google profile and marketing searches */}
+      {onlineServices.length > 0 && (
+        <section id="industry-online" className="py-20 bg-white font-sans">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="max-w-3xl mb-12 space-y-4">
+              <span className="eyebrow">Website, SEO and marketing</span>
+              <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900 leading-tight">
+                {`Everything ${industry.label.toLowerCase()} in Surat need online, from one team.`}
+              </h2>
+            </div>
+            <ul className={`grid grid-cols-1 sm:grid-cols-2 ${onlineServices.length === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'} gap-5`}>
+              {onlineServices.map((svc) => (
+                <li key={svc.title}>
+                  <PageLink
+                    page={svc.page}
+                    onNavigate={() => navigateTo(svc.page)}
+                    className="group flex h-full flex-col gap-3 rounded-2xl border border-neutral-200 p-6 hover:border-neutral-400 transition-colors cursor-pointer"
+                  >
+                    <h3 className="text-lg font-semibold text-neutral-900 leading-snug">{svc.title}</h3>
+                    <p className="text-sm text-neutral-600 leading-relaxed">{svc.text}</p>
+                    <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-neutral-900 group-hover:text-brand-deep">
+                      Learn more <ArrowRight className="h-3.5 w-3.5" />
+                    </span>
+                  </PageLink>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* Work in this industry */}
       {cases.length > 0 && (
