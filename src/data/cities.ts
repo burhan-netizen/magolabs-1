@@ -247,7 +247,7 @@ export const CITIES: City[] = [
     faqs: [
       { question: 'Surat is close by. Will you come to Ahmedabad for meetings?', answer: 'We run Ahmedabad projects fully remotely, on video calls and WhatsApp, which keeps the timeline short and the price fixed. Most clients find it quicker than arranging meetings.' },
     ],
-    related: ['morbi', 'mumbai', 'pune'],
+    related: ['vadodara', 'morbi', 'mumbai'],
   },
   {
     slug: 'morbi',
@@ -272,6 +272,32 @@ export const CITIES: City[] = [
       { question: 'Can you write our website in English for export buyers?', answer: 'Yes. You can explain your products and strengths to us in Gujarati, Hindi or English, and we write the website in clear, professional English that overseas buyers can trust.' },
     ],
     related: ['ahmedabad', 'mumbai', 'delhi'],
+  },
+  {
+    slug: 'vadodara',
+    id: 'city-vadodara',
+    name: 'Vadodara',
+    state: 'Gujarat',
+    intro:
+      'Vadodara builds the chemicals, switchgear, transformers, rail cars and medicines that other industries depend on, and most of its companies sell to engineers and procurement teams who shortlist suppliers online. We design and build websites that help Vadodara businesses get on those shortlists.',
+    local: [
+      'Few Indian cities of its size have an industrial base like Vadodara. The petrochemical and fertiliser complexes around Koyali and Fertilizernagar, the chemical units of Nandesari and Ranoli, multinational engineering plants at Maneja and Makarpura, and the GIDC estates at Waghodia, Por and Savli all sit within an hour of the city. Around each large plant are hundreds of smaller companies that machine, fabricate, supply, test and maintain for it, and for them a buyer\'s first check is almost always a website and a vendor list, not a visit.',
+      'Many of these companies are excellent at what they make and say very little about it online: a home page, a product list copied from an old brochure and a contact form that nobody answers. A procurement engineer in Pune, an EPC contractor in the Gulf or a plant in Dahej comparing three Vadodara suppliers will pick the one whose website shows capability, certifications and proof clearly. We build those websites fully remotely from Surat, so you can explain your work to us in Gujarati and we write it for technical buyers in clear English.',
+    ],
+    sectors: [
+      { name: 'Chemical and petrochemical manufacturers', text: 'Vadodara\'s chemical belt runs from Nandesari and the petrochemical complex to Ranoli and Padra Road, with large names such as GSFC and Gujarat Alkalies nearby. Buyers here want a product page for every chemical with its CAS number, grades, specifications and packing, downloadable technical and safety data sheets, the approvals and certifications you hold and an RFQ form that asks for the grade and quantity, so your sales team can quote on the first reply.' },
+      { name: 'Electrical and power equipment makers', text: 'Maneja and Makarpura are home to some of the best known electrical engineering plants in India, and a long chain of local companies makes transformers, panels, switchgear, cable accessories and components for them and for utilities. Your website needs a page for each product range with ratings and standards, type test and approval details, the utilities and OEMs you have supplied where you are allowed to name them, and drawings or datasheets an engineer can download.' },
+      { name: 'Rail and engineering suppliers around Savli', text: 'The Savli GIDC estate hosts engineering and electronics multinationals, and Alstom\'s Savli facility builds commuter and metro train cars and has exported more than 3,800 bogies, according to the Ministry of Railways. The machine shops, fabricators and electrical firms that supply this cluster need capability websites that show machines, tolerances, materials, quality systems and inspection, written for a supplier development engineer who has never heard of you.' },
+      { name: 'Pharma and API manufacturers', text: 'From established pharma companies with offices in Akota and Alkapuri to API and formulation units in the GIDC estates around the city, Vadodara pharma sells to distributors, contract manufacturing clients and export buyers. We build product and facility pages with dosage forms, capacities, the approvals your plant actually holds and a clear enquiry route for each kind of buyer, keeping every claim factual and within what your regulatory team signs off.' },
+      { name: 'Fabricators, machine shops and industrial service firms', text: 'Many Vadodara companies do not make a product at all. They fabricate pressure vessels and structures, run CNC and VMC shops, calibrate instruments or handle plant maintenance, shutdown and painting jobs. A website with a page for each service, the equipment you have, the plants you work in and your safety record gives a contractor something to forward to their client when they need to justify choosing you.' },
+      { name: 'Clinics, hospitals and dentists', text: 'Patients in Alkapuri, Akota, Gotri, Manjalpur and Vasna-Bhayli look up a doctor on Google before they book. We build treatment and doctor pages, timings, a map and booking by call or WhatsApp, the same approach that helped a Surat dental clinic we built for go from 25 to 58 patients a day.' },
+      { name: 'CAs and professional firms', text: 'An industrial city keeps its CA firms, tax consultants and compliance advisers busy with GST, audit, factory licensing and export work. A service page for each area of practice, partner profiles and a simple enquiry form help a growing company in Waghodia or Savli find the right firm, the kind of website that helped one of our CA clients in Surat win 34 new clients in 3 months.' },
+    ],
+    faqs: [
+      { question: 'Can you build a website for a company that supplies large plants and EPC contractors?', answer: 'Yes. For a supplier, the website is part of vendor registration and technical evaluation. We build pages for each product or service with specifications and standards, a capability and quality section, downloadable datasheets and certificates, a reference list you are allowed to publish and an RFQ form that collects what your estimator needs. You confirm every technical detail before launch.' },
+      { question: 'We are in Savli, Waghodia or Nandesari, not in the city. Does that change anything?', answer: 'No. We work with Vadodara businesses fully remotely, wherever the plant is, on video calls, screen share reviews and WhatsApp. We name your actual estate and address on the website and on your Google Business Profile, because that is what buyers and job seekers search for.' },
+    ],
+    related: ['ahmedabad', 'morbi', 'mumbai'],
   },
 ];
 

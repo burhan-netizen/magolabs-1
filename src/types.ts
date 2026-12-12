@@ -50,6 +50,7 @@ export type PageId =
   | 'industry-hotels'
   | 'industry-furniture-stores'
   | 'industry-car-dealers'
+  | 'industry-schools'
   | 'insights'
   | 'insights-detail'
   | 'contact'

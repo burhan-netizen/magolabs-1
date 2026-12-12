@@ -417,6 +417,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-schools': {
+    title: 'Best School Website Development Company in Surat | Mago Labs',
+    description: 'School website development in Surat: admission enquiries, FRC approved fees, CBSE and GSEB disclosures, notices, transport and photos shared with consent.',
+    ogTitle: 'School Website Development in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat schools that answer parents, show approved fees and board disclosures, and turn admission enquiries into visits.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-car-dealers': {
     title: 'Car Dealer Website Design in Surat | Mago Labs',
     description: 'Websites for new and used car dealers in Surat: stock pages with honest prices, test drive booking, exchange enquiries, finance pages and local SEO.',
