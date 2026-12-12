@@ -7,6 +7,7 @@ import { PageId } from '../types';
 import SEO from '../components/SEO';
 import PageLink from '../components/PageLink';
 import { getIndustry } from '../data/industries';
+import { INDUSTRY_TERMS, keywordFaqs, termInText } from '../data/industryKeywords';
 import { getCaseStudyById } from '../data/caseStudies';
 import { getWorkDetailPath } from '../utils/pageRoutes';
 import ReviewCards from '../components/ReviewCards';
@@ -41,6 +42,9 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
 
   const cases = industry.caseIds.map((id) => getCaseStudyById(id)).filter((cs) => cs !== undefined);
   const lead = cases[0];
+  const kw = INDUSTRY_TERMS[industry.id];
+  const kwTerm = kw ? termInText(kw.term) : '';
+  const faqs = [...industry.faqs, ...keywordFaqs(industry.id, industry.label)];
 
   const schemas = [
     {
@@ -54,7 +58,7 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
     {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
-      'mainEntity': industry.faqs.map((faq) => ({
+      'mainEntity': faqs.map((faq) => ({
         '@type': 'Question',
         'name': faq.question,
         'acceptedAnswer': { '@type': 'Answer', 'text': faq.answer },
@@ -196,7 +200,9 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
                 A website built around how your customers decide.
               </h2>
               <p className="text-neutral-600 text-base leading-relaxed">
-                Designed from a blank canvas, never from a template, and yours to own at the end.
+                {kw
+                  ? `As a ${kwTerm} website design and development company in Surat, we design every site from a blank canvas, never from a template, and it is yours to own at the end.`
+                  : 'Designed from a blank canvas, never from a template, and yours to own at the end.'}
               </p>
             </div>
             <ul className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -275,10 +281,12 @@ export default function IndustryDetail({ industryId, onPageChange, onOpenCaseStu
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="space-y-4 mb-10">
             <span className="eyebrow">Questions</span>
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900 leading-tight">Straight answers.</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900 leading-tight">
+              {kw ? `${kw.term} ${kw.service ? 'website development' : 'web design'} in Surat: straight answers.` : 'Straight answers.'}
+            </h2>
           </div>
           <div className="border-t border-neutral-200">
-            {industry.faqs.map((faq, idx) => {
+            {faqs.map((faq, idx) => {
               const isOpen = openFaq === idx;
               return (
                 <div key={faq.question} className="border-b border-neutral-200">

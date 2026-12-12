@@ -1,3 +1,5 @@
+import { INDUSTRY_TERMS, industryTitle } from '../data/industryKeywords';
+import type { IndustryId } from '../data/industries';
 import { PageId } from '../types';
 import { AREA_SLUGS, AREA_NAMES, areaInBySlug, type AreaPageId } from '../data/areaSlugs';
 import { CITY_SLUGS, CITY_NAMES, type CityPageId } from '../data/citySlugs';
@@ -509,6 +511,16 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
 /**
  * Dynamically updates document title, meta descriptions, and Open Graph / Twitter tags.
  */
+// Industry page titles carry the wording people search with ("best", "company").
+for (const [id, entry] of Object.entries(INDUSTRY_TERMS)) {
+  if (!entry) continue;
+  const config = SEO_CONFIG_MAP[id as IndustryId];
+  if (!config) continue;
+  const title = industryTitle(id as IndustryId, config.title);
+  config.title = title;
+  config.ogTitle = title;
+}
+
 export function updateDocumentSEO(
   pageId: PageId,
   customTitle?: string,
