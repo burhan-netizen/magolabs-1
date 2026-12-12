@@ -5,6 +5,7 @@ import SEO from '../components/SEO';
 import PageLink from '../components/PageLink';
 import { PageId } from '../types';
 import { CITIES, getCity, sharedCityFaqs } from '../data/cities';
+import { CITY_INDUSTRIES } from '../data/cityIndustries';
 import { getCaseStudyById } from '../data/caseStudies';
 import { getPackage } from '../data/packages';
 import { getPathFromPage, getWorkDetailPath } from '../utils/pageRoutes';
@@ -32,6 +33,7 @@ export default function CityDetail({ cityId, onPageChange, onOpenCaseStudy }: Ci
   const at = `in ${city.name}`;
   const faqs = [...city.faqs, ...sharedCityFaqs(city)];
   const proof = PROOF_IDS.map((id) => getCaseStudyById(id)).filter((cs) => cs !== undefined);
+  const industryPages = CITY_INDUSTRIES.filter((ci) => ci.city === city.slug);
   const related = city.related.map((slug) => CITIES.find((c) => c.slug === slug)).filter((c) => c !== undefined);
 
   const services: { page: PageId; title: string; desc: string }[] = [
@@ -198,6 +200,21 @@ export default function CityDetail({ cityId, onPageChange, onOpenCaseStudy }: Ci
               </li>
             ))}
           </ul>
+          {industryPages.length > 0 && (
+            <ul className="mt-12 flex flex-wrap gap-3">
+              {industryPages.map((ci) => (
+                <li key={ci.id}>
+                  <PageLink
+                    page={ci.id}
+                    onNavigate={() => navigateTo(ci.id)}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-neutral-300 bg-white px-4 py-2 text-sm font-semibold text-neutral-900 hover:border-neutral-500 transition-colors cursor-pointer"
+                  >
+                    {`${ci.term} website design in ${city.name}`} <ArrowRight className="h-3.5 w-3.5" />
+                  </PageLink>
+                </li>
+              ))}
+            </ul>
+          )}
           <PageLink
             page="industries"
             onNavigate={() => navigateTo('industries')}

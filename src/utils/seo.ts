@@ -3,6 +3,7 @@ import type { IndustryId } from '../data/industries';
 import { PageId } from '../types';
 import { AREA_SLUGS, AREA_NAMES, areaInBySlug, type AreaPageId } from '../data/areaSlugs';
 import { CITY_SLUGS, CITY_NAMES, type CityPageId } from '../data/citySlugs';
+import { CITY_INDUSTRY_KEYS, CITY_INDUSTRY_NAMES, type CityIndustryPageId } from '../data/cityIndustrySlugs';
 import { getPathFromPage } from './pageRoutes';
 
 export interface SEOConfig {
@@ -506,6 +507,20 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image',
   } satisfies SEOConfig])) as Record<CityPageId, SEOConfig>),
+  ...(Object.fromEntries(CITY_INDUSTRY_KEYS.map((key) => {
+    const { city, term } = CITY_INDUSTRY_NAMES[key];
+    const long = `${term} Website Design Company in ${city} | Mago Labs`;
+    const title = long.length <= 60 ? long : `${term} Website Design in ${city} | Mago Labs`;
+    return [`ci-${key}`, {
+      title,
+      description: `${term} website design and development in ${city}: project pages, enquiries and SEO built for how ${city} buyers decide. Fully remote, from a fixed price.`,
+      ogTitle: title,
+      ogDescription: `${term} websites, SEO and Google Business Profiles for ${city} businesses.`,
+      ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+      ogType: 'website',
+      twitterCard: 'summary_large_image',
+    } satisfies SEOConfig];
+  })) as Record<CityIndustryPageId, SEOConfig>),
 };
 
 /**

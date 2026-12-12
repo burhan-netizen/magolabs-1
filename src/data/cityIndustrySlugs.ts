@@ -1,0 +1,26 @@
+/**
+ * City plus industry pages, e.g. /web-design/mumbai/real-estate. Each key is
+ * "<city slug>--<industry slug>". Kept in a file with no imports so src/types.ts
+ * can use the type without a cycle.
+ */
+export const CITY_INDUSTRY_KEYS = [
+  'mumbai--real-estate',
+] as const;
+
+export type CityIndustryKey = (typeof CITY_INDUSTRY_KEYS)[number];
+export type CityIndustryPageId = `ci-${CityIndustryKey}`;
+
+export function isCityIndustryPageId(page: string): page is CityIndustryPageId {
+  return page.startsWith('ci-') && (CITY_INDUSTRY_KEYS as readonly string[]).includes(page.slice(3));
+}
+
+/** "/web-design/mumbai/real-estate" for "mumbai--real-estate". */
+export function cityIndustryPath(key: CityIndustryKey): string {
+  const [city, industry] = key.split('--');
+  return `/web-design/${city}/${industry}`;
+}
+
+/** Short names, kept here (not in cityIndustries.ts) so routes and SEO stay light. */
+export const CITY_INDUSTRY_NAMES: Record<CityIndustryKey, { city: string; term: string }> = {
+  'mumbai--real-estate': { city: 'Mumbai', term: 'Real Estate' },
+};

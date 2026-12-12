@@ -5,6 +5,7 @@ import SEO from '../components/SEO';
 import PageLink from '../components/PageLink';
 import { AREAS, areaIn } from '../data/areas';
 import { CITIES } from '../data/cities';
+import { CITY_INDUSTRIES } from '../data/cityIndustries';
 
 interface SitemapProps {
   onPageChange: (page: PageId) => void;
@@ -79,7 +80,10 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
       title: 'Cities we serve',
       description: 'Website design across India, fully remote.',
       icon: Map,
-      links: CITIES.map((city) => ({ name: `Website design in ${city.name}`, id: city.id as PageId, description: `Websites, SEO and Google Business Profiles for ${city.name} businesses` })),
+      links: [
+        ...CITIES.map((city) => ({ name: `Website design in ${city.name}`, id: city.id as PageId, description: `Websites, SEO and Google Business Profiles for ${city.name} businesses` })),
+        ...CITY_INDUSTRIES.map((ci) => ({ name: `${ci.term} website design in ${CITIES.find((c) => c.slug === ci.city)?.name ?? ''}`, id: ci.id as PageId, description: `Websites, SEO and Google Business Profiles for ${ci.label.toLowerCase()}` })),
+      ],
     },
     {
       title: 'Work and guides',

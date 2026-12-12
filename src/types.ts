@@ -1,9 +1,11 @@
 import type { AreaPageId } from './data/areaSlugs';
 import type { CityPageId } from './data/citySlugs';
+import type { CityIndustryPageId } from './data/cityIndustrySlugs';
 
 export type PageId =
   | AreaPageId
   | CityPageId
+  | CityIndustryPageId
   | 'home'
   | 'about'
   | 'services'

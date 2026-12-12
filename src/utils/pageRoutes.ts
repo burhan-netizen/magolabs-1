@@ -2,6 +2,7 @@ import { PageId } from '../types';
 import { CASE_STUDY_IDS } from '../data/caseStudies';
 import { AREA_SLUGS, AreaPageId } from '../data/areaSlugs';
 import { CITY_SLUGS, CityPageId } from '../data/citySlugs';
+import { CITY_INDUSTRY_KEYS, CityIndustryPageId, cityIndustryPath } from '../data/cityIndustrySlugs';
 
 /**
  * Single source of truth mapping every real, fixed page to a real, crawlable URL path.
@@ -61,6 +62,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   terms: '/terms',
   ...(Object.fromEntries(AREA_SLUGS.map((slug) => [`area-${slug}`, `/web-design/${slug}`])) as Record<AreaPageId, string>),
   ...(Object.fromEntries(CITY_SLUGS.map((slug) => [`city-${slug}`, `/web-design/${slug}`])) as Record<CityPageId, string>),
+  ...(Object.fromEntries(CITY_INDUSTRY_KEYS.map((key) => [`ci-${key}`, cityIndustryPath(key)])) as Record<CityIndustryPageId, string>),
 };
 
 const PATH_TO_PAGE: Record<string, PageId> = Object.entries(PAGE_TO_PATH).reduce(
