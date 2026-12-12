@@ -138,7 +138,7 @@ export default function Contact(_props: ContactProps) {
                   </a>
                 </div>
                 <p className="text-sm text-neutral-600">
-                  Monday to Saturday, 9:00 AM to 7:00 PM. Surat, Gujarat.{' '}
+                  Monday to Saturday, 9:00 AM to 8:00 PM. Surat, Gujarat.{' '}
                   <a
                     href={GOOGLE_PROFILE_URL}
                     target="_blank"
@@ -177,7 +177,7 @@ export default function Contact(_props: ContactProps) {
               </li>
               <li className="flex items-start gap-3">
                 <Clock className="h-5 w-5 mt-0.5 shrink-0 text-neutral-900" aria-hidden="true" />
-                <span>Monday to Saturday: 9:00 AM to 7:00 PM<br />Sunday: closed</span>
+                <span>Monday to Saturday: 9:00 AM to 8:00 PM<br />Sunday: closed</span>
               </li>
             </ul>
             <div className="flex flex-wrap gap-3">
