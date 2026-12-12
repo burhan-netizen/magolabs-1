@@ -64,7 +64,6 @@ Mago Labs meets clients in person anywhere in Surat. Area pages:
 
 ## Free tools
 
-- [Free website checker](https://www.magolabs.in/tools/website-checker): Scores any business website out of 100 on HTTPS, speed, mobile, Google basics, schema, and call and WhatsApp buttons.
 
 ## Company
 

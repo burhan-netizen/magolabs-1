@@ -19,7 +19,6 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Home', id: 'home' as PageId, description: 'What we do and the results we get' },
         { name: 'About', id: 'about' as PageId, description: 'Burhan Kapasi, the founder, and how we work' },
         { name: 'Pricing', id: 'pricing' as PageId, description: 'Four website packages with clear starting prices' },
-        { name: 'Free website checker', id: 'tool-website-checker' as PageId, description: 'Score your website out of 100 in seconds' },
         { name: 'For Agencies', id: 'agencies' as PageId, description: 'White label website design and development for agencies' },
         { name: 'Contact and free audit', id: 'contact' as PageId, description: 'Ask for a free website audit, or get in touch' },
       ]

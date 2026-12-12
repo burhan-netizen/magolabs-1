@@ -46,7 +46,6 @@ export type PageId =
   | 'industry-hotels'
   | 'industry-furniture-stores'
   | 'industry-car-dealers'
-  | 'tool-website-checker'
   | 'insights'
   | 'insights-detail'
   | 'contact'

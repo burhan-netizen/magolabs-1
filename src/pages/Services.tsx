@@ -181,13 +181,6 @@ export default function Services({ onPageChange }: ServicesProps) {
             <p className="text-lg leading-relaxed text-neutral-300">
               Answer five honest questions. No email, no sign-up. You get a quick read on what is working and what is costing you enquiries.
             </p>
-            <p className="text-base text-neutral-300">
-              Prefer a real test?{' '}
-              <PageLink page="tool-website-checker" onNavigate={() => onPageChange('tool-website-checker')} className="font-semibold text-brand underline underline-offset-4 cursor-pointer">
-                Run the free website checker
-              </PageLink>{' '}
-              on your actual site.
-            </p>
           </div>
           <div className="lg:col-span-7 text-left">
             <SiteHealthCheck />

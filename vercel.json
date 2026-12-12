@@ -9,5 +9,12 @@
       "source": "/insights/:slug",
       "destination": "/"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/tools/website-checker",
+      "destination": "/",
+      "permanent": true
+    }
   ]
 }

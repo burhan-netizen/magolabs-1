@@ -130,16 +130,6 @@ Return a detailed JSON object representing the design concept with the following
 });
 
 // Full-Stack Secure API Route for Contact Form Submission
-// Website checker, same handlers as the Vercel functions in api/.
-app.post('/api/site-check', async (req, res) => {
-  const { default: handler } = await import('./api/site-check');
-  return handler(req as any, res as any);
-});
-app.post('/api/site-report', async (req, res) => {
-  const { default: handler } = await import('./api/site-report');
-  return handler(req as any, res as any);
-});
-
 app.post('/api/contact', async (req, res) => {
   try {
     // Clean every field before it is used: trimmed, length-limited, and with HTML

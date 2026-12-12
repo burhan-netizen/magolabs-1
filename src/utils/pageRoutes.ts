@@ -53,7 +53,6 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-hotels': '/industries/hotels',
   'industry-furniture-stores': '/industries/furniture-stores',
   'industry-car-dealers': '/industries/car-dealers',
-  'tool-website-checker': '/tools/website-checker',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',
