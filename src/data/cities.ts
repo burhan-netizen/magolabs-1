@@ -1,0 +1,280 @@
+import { CityPageId, CitySlug } from './citySlugs';
+import { getPackage } from './packages';
+
+export interface CitySector {
+  /** The kind of business, e.g. "Real estate developers and brokers". */
+  name: string;
+  /** What these businesses need from a website in this city. Unique to the city. */
+  text: string;
+}
+
+export interface City {
+  slug: CitySlug;
+  id: CityPageId;
+  /** How the city is written in text, e.g. "Mumbai". */
+  name: string;
+  state: string;
+  /** Hero intro: one or two sentences, specific to the city. */
+  intro: string;
+  /** The city's business scene and what that means for a website. Unique to each city. */
+  local: string[];
+  /** The industries this city is known for, each with its own paragraph. */
+  sectors: CitySector[];
+  /** Questions specific to this city. Shared questions are added after these. */
+  faqs: { question: string; answer: string }[];
+  /** Other city pages to link to at the foot of the page. */
+  related: CitySlug[];
+}
+
+const LAUNCH = getPackage('launch');
+const GROWTH = getPackage('growth');
+
+/** Questions every city page answers, written with the city's name. */
+export function sharedCityFaqs(city: Pick<City, 'name'>): { question: string; answer: string }[] {
+  const name = city.name;
+  return [
+    {
+      question: `You are based in Surat. Can you work with a business in ${name}?`,
+      answer: `Yes. We work with businesses outside Surat fully remotely: the first conversation on a video call, design reviews over screen share, quick questions on WhatsApp and payment by link. We have built and launched websites for clients in Sydney and Florida without ever meeting them in person, so ${name} is no distance at all.`,
+    },
+    {
+      question: `How much does website design cost in ${name}?`,
+      answer: `Our websites start from ${LAUNCH.inrLabel} for up to 5 pages, live in ${LAUNCH.days} days. Most businesses that want regular enquiries from Google choose Growth, from ${GROWTH.inrLabel}. Every package includes hosting, a CMS and a year of support, with no monthly fees. The price is the same for ${name} as it is for Surat.`,
+    },
+    {
+      question: `Can you help my ${name} business rank on Google?`,
+      answer: `Yes. Every website is built with the on-page SEO it needs: a page for each service, your city and areas named the way customers search, fast pages and the right schema. We also offer SEO and Google Business Profile management, so the website and your Maps listing work together. Nobody can honestly promise a specific position, but this is how you give yourself the best chance.`,
+    },
+    {
+      question: 'Who will I actually be working with?',
+      answer: 'The founder, Burhan, personally, from the first call to launch. There is no account manager passing messages along, which is why decisions are quick and nothing gets lost.',
+    },
+  ];
+}
+
+export const CITIES: City[] = [
+  {
+    slug: 'mumbai',
+    id: 'city-mumbai',
+    name: 'Mumbai',
+    state: 'Maharashtra',
+    intro:
+      'Mumbai has more businesses competing for the same customer than almost anywhere in India. We design and build custom websites for Mumbai businesses that want to be the one that customer picks.',
+    local: [
+      'In Mumbai, a customer looking for a dentist in Bandra, a CA in Andheri or an interior designer in Lower Parel has dozens of options within a few kilometres. Most of them never get a look. People search, open two or three websites, and decide in under a minute. The business with the clear, fast website that answers their question and makes contact easy is the one that gets the call.',
+      'Mumbai agencies are often either expensive retainers built for big brands or template shops that put out the same site for everyone. We sit in between: a founder-led studio that designs each website from a blank page around your customers, at a fixed price, with everything handled remotely so you never have to take time out of your day for meetings across town.',
+    ],
+    sectors: [
+      { name: 'Real estate developers and brokers', text: 'Project pages with floor plans, RERA numbers, carpet areas and location maps, plus site visit booking that reaches your sales team on WhatsApp. Buyers from Thane to Navi Mumbai compare projects online long before they visit.' },
+      { name: 'CAs and tax consultants', text: 'A page for each service, from GST and audit to NRI taxation, with your credentials up front and an easy way for a business owner to share their requirement. Most firms in Mumbai still rely on a one-page site that says nothing about what they actually do.' },
+      { name: 'Doctors, clinics and dentists', text: 'Treatment pages patients can understand, doctor profiles with qualifications and registration details, timings, a map and booking in one tap. Patients in Mumbai rarely travel far for a clinic, so local search matters most.' },
+      { name: 'Diamond and jewellery businesses', text: 'From diamond traders around Bharat Diamond Bourse to jewellers in Zaveri Bazaar, buyers want to see certification, range and trust before they enquire. We build catalogue websites that show your collections properly and send enquiries straight to your team.' },
+      { name: 'Interior designers and architects', text: 'Portfolio websites built around your projects, with real photos, scope and budget ranges that help the right clients reach out and keep the wrong ones from wasting your time.' },
+      { name: 'Restaurants and cafes', text: 'Menus that load instantly on a phone, table booking or direct ordering, location and timings. A clean website helps you keep orders that would otherwise go to aggregators and their commission.' },
+      { name: 'Lawyers and law firms', text: 'Practice area pages, advocate profiles and a simple consultation enquiry, written carefully within Bar Council norms so the website informs clients without advertising.' },
+      { name: 'Import, export and trading firms', text: 'Product and capability pages in clear English for buyers in India and abroad, with certifications, packaging details and enquiry forms. For a trading business, the website is often the first and only check a new buyer makes.' },
+      { name: 'Coaching institutes', text: 'Course pages, batch timings, results and a demo class enquiry that parents and students can complete on a phone in a few seconds.' },
+    ],
+    faqs: [
+      { question: 'Mumbai has hundreds of web design agencies. Why work with a studio in Surat?', answer: 'Because you get a custom website designed around your customers by the person who actually builds it, at a fixed price lower than most Mumbai agencies charge, with no meetings across town. You can see our work and real client results before you decide.' },
+    ],
+    related: ['pune', 'ahmedabad', 'delhi'],
+  },
+  {
+    slug: 'delhi',
+    id: 'city-delhi',
+    name: 'Delhi',
+    state: 'Delhi NCR',
+    intro:
+      'Delhi NCR is home to wholesale markets, coaching hubs, hospitals, exporters and professional firms that all compete hard for attention online. We build websites that help Delhi businesses stand out and get the enquiry.',
+    local: [
+      'A lot of Delhi business still runs on reputation built in the market: Chandni Chowk, Karol Bagh, Nehru Place, Okhla. That reputation does not travel by itself anymore. A buyer in another state, a family new to Dwarka or a client comparing firms in Connaught Place looks you up on Google first, and judges you by what they find.',
+      'We design websites for Delhi businesses that turn that first search into a call: clear about what you do, fast on any phone, with the proof that makes people trust you and WhatsApp and call buttons on every page. Everything is handled remotely, so working with us takes less of your time than a single meeting would.',
+    ],
+    sectors: [
+      { name: 'Coaching institutes', text: 'From UPSC coaching in Mukherjee Nagar and Rajendra Nagar to test prep across the city, students compare institutes online. We build course pages, faculty profiles, honest results and a demo class enquiry that works on a phone.' },
+      { name: 'Hospitals, clinics and doctors', text: 'Specialty and doctor pages, OPD timings, insurance and TPA details, and appointment booking. Patients across NCR, and many from other states, research hospitals online before they travel.' },
+      { name: 'Wholesale traders and distributors', text: 'Catalogue websites for traders in Chandni Chowk, Sadar Bazaar and beyond, with product ranges, minimum order details and WhatsApp enquiries, so retailers across North India can find and order from you.' },
+      { name: 'Garment and textile exporters', text: 'Capability websites for exporters in Okhla, Noida and Gurugram, with product categories, factory capacity, compliance and certifications, written for international buyers who shortlist suppliers online.' },
+      { name: 'IT hardware and electronics dealers', text: 'For Nehru Place dealers and system integrators, product and brand pages, service and AMC details and quick quote requests that business buyers can send in a minute.' },
+      { name: 'CAs, lawyers and consultants', text: 'Service and practice pages, partner profiles and a simple way to start a conversation. A professional firm in Delhi is judged on its website before anyone picks up the phone.' },
+      { name: 'Real estate and interior designers', text: 'Project and portfolio websites with real photos, locations across NCR and enquiries that reach you directly, not through a portal that sends the same lead to five competitors.' },
+    ],
+    faqs: [
+      { question: 'Do you work with businesses in Noida, Gurugram and Faridabad too?', answer: 'Yes. We work with businesses across Delhi NCR the same way, fully remotely, and we write your website and Google profile around the parts of NCR your customers actually come from.' },
+    ],
+    related: ['mumbai', 'bengaluru', 'kolkata'],
+  },
+  {
+    slug: 'bengaluru',
+    id: 'city-bengaluru',
+    name: 'Bengaluru',
+    state: 'Karnataka',
+    intro:
+      'Bengaluru customers are some of the most demanding online in India: they notice a slow site, a template look or a vague message instantly. We design and build websites that pass that test.',
+    local: [
+      'In Bengaluru, your website is judged against the best products in the world, because that is what your customers use all day. A clinic in Indiranagar, an interior studio in HSR Layout or a manufacturer in Peenya is compared with polished, fast, clear websites, and anything that feels dated or confusing gets closed.',
+      'We build hand-coded websites for Bengaluru businesses that load fast, read clearly and look as good as the work you do. Everything runs remotely on video calls and WhatsApp, which most Bengaluru businesses prefer anyway.',
+    ],
+    sectors: [
+      { name: 'Startups and SaaS companies', text: 'Marketing websites and landing pages that explain your product in plain words, show proof and get sign-ups or demo bookings. Built so your team can update pages and launch new ones without a developer.' },
+      { name: 'IT services and consulting firms', text: 'Service and case study pages that win trust from clients in India and abroad, with a clear way to book a call. Most services firms in Bengaluru sound the same online; a sharper website is how you stop sounding like everyone else.' },
+      { name: 'Clinics, dentists and diagnostics', text: 'Treatment pages, doctor profiles, timings and booking for clinics in Koramangala, Whitefield, Jayanagar and across the city, set up for local search so nearby patients find you first.' },
+      { name: 'Interior designers and architects', text: 'With so many new apartments in Whitefield, Sarjapur Road and North Bengaluru, homeowners compare designers online. We build portfolio sites with real projects, scope and budget ranges that bring the right enquiries.' },
+      { name: 'Restaurants, cafes and breweries', text: 'Fast menu pages, table booking and event enquiries, with your own website taking direct orders instead of handing every one to an aggregator.' },
+      { name: 'Electronics and aerospace manufacturers', text: 'Capability websites for manufacturers in Peenya, Bommasandra and the industrial belts around the city, with processes, certifications, client sectors and RFQ forms that reach your sales team.' },
+    ],
+    faqs: [
+      { question: 'Can you build on a stack our team can maintain later?', answer: 'Yes. Our websites are hand-coded and come with a CMS, so non-technical staff can update content. If you have your own developers, we hand over clean code and talk through the setup with them.' },
+    ],
+    related: ['hyderabad', 'chennai', 'pune'],
+  },
+  {
+    slug: 'hyderabad',
+    id: 'city-hyderabad',
+    name: 'Hyderabad',
+    state: 'Telangana',
+    intro:
+      'From pharma manufacturers and IT firms to hospitals and jewellers, Hyderabad businesses sell to customers who check them online first. We build websites that make that first check count.',
+    local: [
+      'Hyderabad has grown into two cities in one: the old city with its long-established traders and jewellers, and the new Hyderabad of HITEC City, Gachibowli and the pharma belts. Both have the same problem online. Customers, buyers and patients compare options on Google, and the business with the clearest website wins.',
+      'We design and build custom websites for Hyderabad businesses, from technical B2B sites for manufacturers to booking-led sites for clinics, all handled remotely with a fixed price and a clear timeline.',
+    ],
+    sectors: [
+      { name: 'Pharma and bulk drug manufacturers', text: 'Product and capability websites for manufacturers in Genome Valley, Jeedimetla, Patancheru and the wider pharma belt, with product lists, regulatory approvals, facility details and enquiry forms built for buyers in India and abroad.' },
+      { name: 'IT services and startups', text: 'Service, product and case study pages that explain what you do in plain words and turn visits into booked calls, for firms in HITEC City, Madhapur and Gachibowli.' },
+      { name: 'Hospitals and specialty clinics', text: 'Specialty pages, doctor profiles, insurance details and appointment booking. Hyderabad draws patients from across Telangana, Andhra Pradesh and beyond, and they research before they travel.' },
+      { name: 'Jewellers and pearl businesses', text: 'Catalogue websites that show your collections, certification and heritage properly, with enquiries and store visits booked directly, for jewellers from Charminar to Banjara Hills.' },
+      { name: 'Real estate developers', text: 'Project websites with plans, approvals, location advantages and site visit booking, for buyers comparing projects in Kokapet, Tellapur, Kompally and the growing west and north of the city.' },
+      { name: 'Training and coaching institutes', text: 'Course pages, batch schedules, placement records and demo enquiries for the IT training institutes and coaching centres students compare online, from Ameerpet to Dilsukhnagar.' },
+    ],
+    faqs: [
+      { question: 'Can you build a website for a pharma company that exports?', answer: 'Yes. We build B2B websites in clear English with product and API lists, approvals and certifications, plant capabilities and RFQ forms, written for procurement teams who shortlist suppliers online.' },
+    ],
+    related: ['bengaluru', 'chennai', 'pune'],
+  },
+  {
+    slug: 'chennai',
+    id: 'city-chennai',
+    name: 'Chennai',
+    state: 'Tamil Nadu',
+    intro:
+      'Chennai runs on manufacturing, healthcare, IT and trade, and buyers in every one of those sectors shortlist suppliers online. We build websites that get Chennai businesses on that shortlist.',
+    local: [
+      'Chennai businesses often have decades of reputation behind them, but very little of it shows up online. A component maker in Ambattur, a hospital on Greams Road or a silk retailer in T. Nagar can be the best at what they do and still lose a new customer to a competitor with a better website.',
+      'We design websites for Chennai businesses that put that reputation in front of new customers: clear, fast, honest about what you offer and easy to contact. The whole project runs remotely, with fixed pricing and a single person responsible from start to finish.',
+    ],
+    sectors: [
+      { name: 'Auto component and engineering manufacturers', text: 'Capability websites for suppliers in Oragadam, Sriperumbudur, Ambattur and Guindy, with processes, machinery, quality certifications, OEM sectors and RFQ forms, built for procurement teams in India and abroad.' },
+      { name: 'Hospitals and clinics', text: 'Chennai is one of India’s biggest healthcare destinations, with patients arriving from other states and countries. We build specialty pages, doctor profiles, international patient information and appointment booking that work for both.' },
+      { name: 'IT services companies', text: 'Service and case study websites for firms along OMR and in Guindy and Taramani, written to win trust from clients and turn visits into booked calls.' },
+      { name: 'Silk, textile and jewellery retailers', text: 'Collection and catalogue websites for retailers in T. Nagar and Mylapore, with real photos, store details and WhatsApp enquiries, so customers who cannot visit can still buy from you.' },
+      { name: 'Education and coaching', text: 'Course pages, results, faculty and admission enquiries for schools, colleges and coaching centres that parents and students compare online.' },
+      { name: 'Real estate developers', text: 'Project websites with approvals, plans, amenities and site visit booking for buyers comparing projects along OMR, GST Road and in the western suburbs.' },
+    ],
+    faqs: [
+      { question: 'Can our website be in Tamil as well as English?', answer: 'Yes. We can build a bilingual website with Tamil and English versions of each page, set up properly so both languages can show up in Google search.' },
+    ],
+    related: ['bengaluru', 'hyderabad', 'kolkata'],
+  },
+  {
+    slug: 'kolkata',
+    id: 'city-kolkata',
+    name: 'Kolkata',
+    state: 'West Bengal',
+    intro:
+      'Kolkata’s traders, manufacturers, jewellers and professional firms have served East India for generations. We build websites that help them reach the next generation of customers, wherever they are.',
+    local: [
+      'Many of Kolkata’s best businesses grew in Burrabazar, Bowbazar and the city’s old trading streets on trust and long relationships. Those relationships still matter, but new buyers now check you online before they call, and the business with the clearer website often gets the order.',
+      'We design and build websites for Kolkata businesses that carry that trust online: your history, your range, your credentials and a simple way to get in touch. All of it handled remotely, at a fixed price, with no long agency process.',
+    ],
+    sectors: [
+      { name: 'Jewellers', text: 'Catalogue websites for jewellers in Bowbazar and across the city, with collections, hallmarking and certification details, store information and enquiries that reach you directly.' },
+      { name: 'Tea traders and exporters', text: 'Kolkata has long been the centre of India’s tea trade. We build websites that show your gardens or sourcing, grades, packaging and certifications, written for buyers in India and abroad.' },
+      { name: 'Garment, hosiery and textile businesses', text: 'Catalogue and capability websites for manufacturers and wholesalers in Burrabazar, Metiabruz and the city’s garment clusters, with product ranges, order details and WhatsApp enquiries.' },
+      { name: 'Jute and packaging manufacturers', text: 'Product, capacity and export websites for jute mills and packaging makers, with specifications and certifications that procurement teams look for.' },
+      { name: 'CAs and professional firms', text: 'Kolkata has one of India’s largest communities of chartered accountants and company secretaries. We build service pages, partner profiles and simple enquiry flows that help a firm stand out from the rest.' },
+      { name: 'Hospitals, clinics and doctors', text: 'Specialty and doctor pages, timings and appointment booking for patients from Kolkata, the rest of West Bengal and the North East.' },
+    ],
+    faqs: [
+      { question: 'Can you build a website in Bengali and English?', answer: 'Yes. We can build a bilingual website with Bengali and English versions of each page, set up properly so both can show up in Google search.' },
+    ],
+    related: ['delhi', 'chennai', 'mumbai'],
+  },
+  {
+    slug: 'pune',
+    id: 'city-pune',
+    name: 'Pune',
+    state: 'Maharashtra',
+    intro:
+      'Pune combines one of India’s biggest manufacturing belts with a fast-growing IT and education scene. We design and build websites for Pune businesses on both sides of the city.',
+    local: [
+      'On one side of Pune are the manufacturers of Chakan, Bhosari and Pimpri-Chinchwad, selling to OEMs and buyers who will never visit before they shortlist. On the other are the clinics, institutes and service businesses of Kothrud, Baner and Kharadi, competing for customers who search on their phone. Both need a website that does its job quickly.',
+      'We build websites for Pune businesses around exactly that job: capability and RFQ for B2B, booking and enquiries for local businesses. The project runs remotely, with a fixed price and the founder handling it personally.',
+    ],
+    sectors: [
+      { name: 'Auto component and engineering manufacturers', text: 'Capability websites for suppliers in Chakan, Bhosari, Talegaon and Ranjangaon MIDC, with machining and process capabilities, quality certifications, industries served and RFQ forms that reach your sales team.' },
+      { name: 'IT services and startups', text: 'Service, product and case study pages for companies in Hinjewadi, Kharadi and Magarpatta, written clearly enough that a prospect understands what you do in one scroll.' },
+      { name: 'Education and coaching institutes', text: 'Pune draws students from across India. We build course pages, faculty profiles, results and admission enquiries that parents and students can act on from a phone.' },
+      { name: 'Real estate developers', text: 'Project websites with RERA details, plans, amenities and site visit booking for buyers comparing projects in Wakad, Baner, Hadapsar and the city’s growing edges.' },
+      { name: 'Clinics and hospitals', text: 'Treatment and doctor pages, timings and appointment booking, set up for local search so patients in your part of Pune find you first.' },
+      { name: 'Interior designers and architects', text: 'Portfolio websites with real projects, scope and budget ranges, so the homeowners and businesses you want to work with get in touch.' },
+    ],
+    faqs: [
+      { question: 'Can you build a B2B website for a manufacturing company?', answer: 'Yes. We have built websites for manufacturers and processors, with product and capacity pages, certifications and enquiry forms built around what buyers check before they send an RFQ.' },
+    ],
+    related: ['mumbai', 'ahmedabad', 'bengaluru'],
+  },
+  {
+    slug: 'ahmedabad',
+    id: 'city-ahmedabad',
+    name: 'Ahmedabad',
+    state: 'Gujarat',
+    intro:
+      'Ahmedabad’s pharma companies, textile mills, chemical units, builders and professional firms are some of Gujarat’s biggest businesses. We design and build websites that help them win the next customer online.',
+    local: [
+      'Ahmedabad businesses are known for doing a lot with very little fuss, and their websites often show it: built years ago, rarely updated, and saying much less than the business deserves. Meanwhile buyers, patients and homebuyers now decide who to call based on what they find on Google.',
+      'We are a Gujarati studio from Surat, so we understand how Ahmedabad businesses work and what their customers expect. We build custom websites for them fully remotely, at a fixed price, with the founder handling every project personally.',
+    ],
+    sectors: [
+      { name: 'Pharma and healthcare manufacturers', text: 'Product, facility and approval pages for manufacturers in Changodar, Sanand, Vatva and the GIDC estates around the city, with enquiry forms built for distributors and export buyers.' },
+      { name: 'Textile mills and garment businesses', text: 'Ahmedabad has been a textile city for over a century. We build catalogue and capability websites for mills, processors and garment makers, with ranges, capacity and WhatsApp enquiries for buyers across India and abroad.' },
+      { name: 'Chemical and dye manufacturers', text: 'Technical websites for units in Vatva, Naroda and Odhav, with product specifications, applications, certifications and RFQ forms that procurement teams can use.' },
+      { name: 'Real estate developers', text: 'Project websites with RERA details, plans, amenities and site visit booking for buyers comparing projects along SG Highway, in Shela, Gota and the city’s new west.' },
+      { name: 'CAs and professional firms', text: 'Service pages, partner profiles and a simple enquiry flow for CA firms and consultants, the same kind of website that helped one of our CA clients in Surat win 34 new clients in 3 months.' },
+      { name: 'Clinics, hospitals and dentists', text: 'Treatment and doctor pages, timings and booking in one tap, the same approach that helped a Surat dental clinic we built for go from 25 to 58 patients a day.' },
+    ],
+    faqs: [
+      { question: 'Surat is close by. Will you come to Ahmedabad for meetings?', answer: 'We run Ahmedabad projects fully remotely, on video calls and WhatsApp, which keeps the timeline short and the price fixed. Most clients find it quicker than arranging meetings.' },
+    ],
+    related: ['morbi', 'mumbai', 'pune'],
+  },
+  {
+    slug: 'morbi',
+    id: 'city-morbi',
+    name: 'Morbi',
+    state: 'Gujarat',
+    intro:
+      'Morbi makes most of India’s ceramic tiles and sells them to dealers, builders and importers across the world. We build websites that help Morbi manufacturers win those buyers before a competitor does.',
+    local: [
+      'Morbi’s ceramic cluster exports to well over 100 countries, yet many of its manufacturers still have websites that show a logo, a few product photos and a phone number. A dealer in Kenya, a builder in Dubai or a distributor in Kerala searching for a tile supplier has hundreds of Morbi options and very little to tell them apart. The manufacturer whose website makes the choice easy gets the enquiry.',
+      'We build websites for Morbi manufacturers around how buyers actually decide: your full catalogue by size, finish and series, technical specifications, export experience, packaging and certifications, and enquiry forms and WhatsApp that reach your export team quickly. We are a Gujarati studio, so you can explain your business to us in Gujarati and we will write it for buyers in clear English.',
+    ],
+    sectors: [
+      { name: 'Ceramic and vitrified tile manufacturers', text: 'Catalogue websites with every series filterable by size, finish and application, downloadable catalogues, technical data and export details. Your sales team can add new designs themselves through the CMS.' },
+      { name: 'Sanitaryware manufacturers', text: 'Product pages with dimensions, installation details and finishes, dealer enquiry forms and export information, so distributors can shortlist you without waiting for a brochure on WhatsApp.' },
+      { name: 'Wall clock and gift item makers', text: 'Morbi is also known across India for wall clocks. We build product catalogues with ranges, bulk order details and dealer enquiries for clock and gift manufacturers.' },
+      { name: 'Kraft paper and packaging mills', text: 'Capability websites with GSM and BF ranges, capacity, quality checks and enquiry forms for the paper mills that supply packaging makers across India.' },
+      { name: 'Tile traders and exporters', text: 'Websites that show the range you can supply, the countries you have shipped to and your container and packaging options, written for overseas buyers comparing exporters.' },
+    ],
+    faqs: [
+      { question: 'Can the website show our full tile catalogue?', answer: 'Yes. We build catalogues where buyers can filter by size, finish, series and application, view each design and send an enquiry for it. Your team can add and remove designs through the CMS, without a developer.' },
+      { question: 'Can you write our website in English for export buyers?', answer: 'Yes. You can explain your products and strengths to us in Gujarati, Hindi or English, and we write the website in clear, professional English that overseas buyers can trust.' },
+    ],
+    related: ['ahmedabad', 'mumbai', 'delhi'],
+  },
+];
+
+export function getCity(id: string): City | undefined {
+  return CITIES.find((city) => city.id === id);
+}

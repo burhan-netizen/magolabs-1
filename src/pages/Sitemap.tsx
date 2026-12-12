@@ -4,6 +4,7 @@ import { PageId } from '../types';
 import SEO from '../components/SEO';
 import PageLink from '../components/PageLink';
 import { AREAS, areaIn } from '../data/areas';
+import { CITIES } from '../data/cities';
 
 interface SitemapProps {
   onPageChange: (page: PageId) => void;
@@ -73,6 +74,12 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
       description: 'Website design across Surat.',
       icon: Map,
       links: AREAS.map((area) => ({ name: `Website design ${areaIn(area)}`, id: area.id as PageId, description: `Websites, SEO and Google Business Profiles for ${area.name} businesses` })),
+    },
+    {
+      title: 'Cities we serve',
+      description: 'Website design across India, fully remote.',
+      icon: Map,
+      links: CITIES.map((city) => ({ name: `Website design in ${city.name}`, id: city.id as PageId, description: `Websites, SEO and Google Business Profiles for ${city.name} businesses` })),
     },
     {
       title: 'Work and guides',

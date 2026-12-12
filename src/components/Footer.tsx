@@ -5,6 +5,7 @@ import { PageId } from '../types';
 import { GOOGLE_PROFILE_URL, GOOGLE_REVIEW_URL } from '../utils/contactLinks';
 import PageLink from './PageLink';
 import { AREA_SLUGS, AREA_NAMES } from '../data/areaSlugs';
+import { CITY_SLUGS, CITY_NAMES } from '../data/citySlugs';
 
 interface FooterProps {
   onPageChange: (page: PageId) => void;
@@ -304,6 +305,20 @@ export default function Footer({ onPageChange }: FooterProps) {
               <li key={slug}>
                 <PageLink page={`area-${slug}`} onNavigate={() => handleLinkClick(`area-${slug}`)} className="hover:text-neutral-900 dark:hover:text-white transition-colors">
                   {AREA_NAMES[slug]}
+                </PageLink>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Cities we serve across India, fully remotely */}
+        <div className="border-t border-neutral-200 dark:border-neutral-800/80 py-6 text-xs">
+          <p className="mb-3 font-semibold uppercase tracking-wider text-neutral-900 dark:text-white">Website design across India</p>
+          <ul className="flex flex-wrap gap-x-4 gap-y-2">
+            {CITY_SLUGS.map((slug) => (
+              <li key={slug}>
+                <PageLink page={`city-${slug}`} onNavigate={() => handleLinkClick(`city-${slug}`)} className="hover:text-neutral-900 dark:hover:text-white transition-colors">
+                  {CITY_NAMES[slug]}
                 </PageLink>
               </li>
             ))}

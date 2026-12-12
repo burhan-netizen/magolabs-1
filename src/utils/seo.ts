@@ -1,5 +1,6 @@
 import { PageId } from '../types';
 import { AREA_SLUGS, AREA_NAMES, areaInBySlug, type AreaPageId } from '../data/areaSlugs';
+import { CITY_SLUGS, CITY_NAMES, type CityPageId } from '../data/citySlugs';
 import { getPathFromPage } from './pageRoutes';
 
 export interface SEOConfig {
@@ -494,6 +495,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image',
   } satisfies SEOConfig])) as Record<AreaPageId, SEOConfig>),
+  ...(Object.fromEntries(CITY_SLUGS.map((slug) => [`city-${slug}`, {
+    title: `Website Design Company in ${CITY_NAMES[slug]} | Mago Labs`,
+    description: `Looking for a website design company in ${CITY_NAMES[slug]}? Mago Labs designs and builds custom websites, SEO and Google Business Profiles for ${CITY_NAMES[slug]} businesses, fully remote, from a fixed price.`,
+    ogTitle: `Website Design Company in ${CITY_NAMES[slug]} | Mago Labs`,
+    ogDescription: `Custom websites, SEO and Google Business Profiles for ${CITY_NAMES[slug]} businesses, built by a founder-led studio.`,
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image',
+  } satisfies SEOConfig])) as Record<CityPageId, SEOConfig>),
 };
 
 /**
