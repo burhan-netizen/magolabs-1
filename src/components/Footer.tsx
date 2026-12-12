@@ -293,7 +293,7 @@ export default function Footer({ onPageChange }: FooterProps) {
                 <Clock className="h-4 w-4 text-neutral-900 shrink-0 mt-1" />
                 <div>
                   <p className="text-xs text-neutral-500 dark:text-neutral-500 uppercase font-medium">Business Hours</p>
-                  <p className="text-neutral-700 dark:text-neutral-300 font-medium">Mon to Sat: 9:00 AM to 7:00 PM</p>
+                  <p className="text-neutral-700 dark:text-neutral-300 font-medium whitespace-nowrap">Mon to Sat: 9:00 AM to 7:00 PM</p>
                   <p className="text-neutral-500 dark:text-neutral-400 text-xs">Sunday: Closed</p>
                 </div>
               </li>
