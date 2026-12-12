@@ -63,7 +63,7 @@ These are ordered by how quickly they pay off for a clinic that already has pati
 
 Most new patients meet your clinic on Google Maps before they see your website. Check the basics: your exact clinic name, the right category, every treatment listed as a service, Sunday and evening hours, real photos of the entrance and treatment room, and an appointment link. Google lets you add a [booking or appointment link](https://support.google.com/business/answer/6218037) to the profile, so a patient can go straight from the map to your booking page or a WhatsApp chat.
 
-We cover the ranking side in detail in our [dentist SEO guide for Surat](/insights/dentist-seo-surat). If you would rather hand it over, our [Google Business Profile service](/services/google-business-profile) does the setup and monthly upkeep.
+We cover the ranking side in detail in our [dentist SEO guide for Surat](/insights/dentist-seo-surat). If you would rather hand it over, our [Google Business Profile service](/services/google-business-profile) does the setup and monthly upkeep. For data on what the top three Surat clinics on Maps do differently, see our post on [dental clinic Google Maps ranking in Surat](/insights/dental-clinic-google-maps-ranking-surat).
 
 ### 2. Make booking a one tap job
 

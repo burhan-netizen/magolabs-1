@@ -33,7 +33,7 @@ For most clinics, the Google Business Profile brings more calls than the website
 - **Photos:** clinic front with signboard, reception, the treatment room and equipment. Real photos help a patient recognise the building from the road.
 - **Appointment link:** point it to your booking page or a WhatsApp chat link, so a patient can book straight from Maps.
 
-If your clinic does not show on Maps at all, the cause is usually verification, a duplicate listing or a suspension. Our guide on [how to rank on Google Maps in Surat](/insights/how-to-rank-on-google-maps-in-surat) walks through each step, and our [Google Business Profile service](/services/google-business-profile) handles setup for clinics that would rather not.
+If your clinic does not show on Maps at all, the cause is usually verification, a duplicate listing or a suspension. Our guide on [how to rank on Google Maps in Surat](/insights/how-to-rank-on-google-maps-in-surat) walks through each step, and our [Google Business Profile service](/services/google-business-profile) handles setup for clinics that would rather not. To see what the clinics already in the top three on Maps have in common, read our check of [dental clinic Google Maps ranking in Surat](/insights/dental-clinic-google-maps-ranking-surat).
 
 ## Build one page for each treatment
 
