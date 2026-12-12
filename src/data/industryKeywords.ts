@@ -60,26 +60,3 @@ export function industryTitle(id: IndustryId, fallback: string): string {
   ];
   return options.find((t) => t.length <= 60) ?? fallback;
 }
-
-/** Two questions every listed industry page answers, covering the "best / top / agency / development" searches. */
-export function keywordFaqs(id: IndustryId, plural: string): { question: string; answer: string }[] {
-  const entry = INDUSTRY_TERMS[id];
-  if (!entry) return [];
-  const t = termInText(entry.term);
-  const isDev = entry.service === 'Website Development';
-  return [
-    {
-      question: `How do I choose the best ${t} ${isDev ? 'website development' : 'website design'} company in Surat?`,
-      answer: `Search for the best or top ${t} web design agency in Surat and you will find plenty of options. Ask each one three things: have they built websites for ${plural.toLowerCase()} before, is the site designed from scratch or from a template, and do they handle SEO and your Google Business Profile so the website actually brings enquiries. We design and develop every website from a blank page, include on-page SEO, and show our work and real client results before you decide.`,
-    },
-    isDev
-      ? {
-          question: `Do you design the store as well as develop it?`,
-          answer: `Yes. We are a website design and development company, so the same team designs your ${t} store around how your customers shop and then builds it, fast on any phone, with a CMS your staff can use, hosting included and no monthly fees.`,
-        }
-      : {
-          question: `Do you offer ${t} website development as well as design?`,
-          answer: `Yes. We are a website design and development company, so the same team designs your ${t} website and hand-codes it, fast on any phone, with a CMS your staff can use, hosting included and no monthly fees.`,
-        },
-  ];
-}

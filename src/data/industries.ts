@@ -28,9 +28,6 @@ const COMMERCE = getPackage('commerce');
 const COST_ANSWER = (what: string) =>
   `Our website packages start from ${LAUNCH.inrLabel} for a ${what} with up to 5 pages, live in ${LAUNCH.days} days. Most businesses that want enquiries from Google choose Growth, from ${GROWTH.inrLabel}. Every package includes hosting, a CMS and a year of support, with no monthly fees.`;
 
-const TIMELINE_ANSWER =
-  'It depends on the package. A Launch website is live in 5 days, Growth in 14 days and Scale in 21 days.';
-
 export const INDUSTRIES: Industry[] = [
   {
     id: 'industry-dentists',
@@ -59,7 +56,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Will my clinic show up on Google Maps?', answer: 'We set up local SEO on the website, and we can set up and manage your Google Business Profile too. Nobody can honestly promise a specific position, but together they give you the best chance.' },
       { question: 'How much does a dentist website cost in Surat?', answer: COST_ANSWER('dental clinic website') },
       { question: 'Do you do SEO for dentists in Surat?', answer: 'Yes. We build the website for local search from day one: a page for each treatment, your area named the way patients search, fast pages and clinic schema. Our SEO service and Google Business Profile setup take it further.' },
-      { question: 'How long does a clinic website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for dentists in Surat',
@@ -98,7 +94,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'How much does a CA firm website cost in Surat?', answer: COST_ANSWER('CA firm website') },
       { question: 'Does the website follow ICAI guidelines?', answer: 'We write CA firm websites to keep to the ICAI guidelines on websites: factual information about the firm, its partners and its services, with no solicitation or claims of being the best. Your firm stays responsible for the final content, so we take you through it before launch.' },
       { question: 'Do you do SEO for CA firms in Surat?', answer: 'Yes. People search for a CA for GST, income tax, audit or company registration in their area. We build a page for each service you offer and set up local SEO and your Google Business Profile so your firm shows up for those searches.' },
-      { question: 'How long does a website for a CA firm take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for CA firms in Surat',
@@ -134,7 +129,6 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       { question: 'Can the website show our full product range?', answer: 'Yes. For Santosh Timbers we built a full product catalogue with a direct enquiry form.' },
       { question: 'Can our team update the website without a developer?', answer: 'Yes. For Prabhakar Processors we built a custom admin panel, so their team manages content on their own.' },
-      { question: 'How long does a website like this take?', answer: TIMELINE_ANSWER },
     ],
   },
   {
@@ -165,7 +159,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Do you work with textile traders as well as mills?', answer: 'Yes. Mills, processors, manufacturers and traders all need the same thing from a website: to look as established online as they are in the market, and to make enquiries easy.' },
       { question: 'How much does a textile website cost in Surat?', answer: COST_ANSWER('textile business website') },
       { question: 'Do you do SEO for textile businesses?', answer: 'Yes. Buyers search for the fabric, the process and the city, like rayon fabric manufacturer Surat or digital printing mill Surat. We build pages around those searches so the right buyers find you, not just people who already know your name.' },
-      { question: 'How long does a textile business website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for textile businesses in Surat',
@@ -202,7 +195,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'We are a small consultancy. Can our website compete with bigger firms?', answer: 'Yes. For Astrabizz Consultancy we built a site that positions a focused team as a credible digital transformation partner, so they can hold their own when pitching to bigger companies.' },
       { question: 'Will you write the content for our services?', answer: 'Yes. Conversion copywriting is part of what we do. We turn what you know into plain language a buyer understands quickly.' },
       { question: 'Can clients book a consultation on the website?', answer: 'Yes. We build a consultation booking flow, along with click-to-call and WhatsApp, so an interested visitor can reach you in one step.' },
-      { question: 'How long does a consultant website take?', answer: TIMELINE_ANSWER },
     ],
   },
   {
@@ -231,7 +223,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Have you built sales pages for digital products before?', answer: 'Yes. Momrise and Tiny Humans, Big Feelings are our own digital product brands. We wrote, designed and built both sales pages, so we test what we recommend on our own products first.' },
       { question: 'Do you write the sales copy as well?', answer: 'Yes. On a sales page the words do most of the selling, so conversion copywriting is included, not an extra.' },
       { question: 'Can the page take payments and deliver the product?', answer: 'Yes. We set up checkout and instant delivery, so a buyer can pay and receive the product in one step.' },
-      { question: 'How long does a sales page take?', answer: TIMELINE_ANSWER },
     ],
   },
   {
@@ -260,7 +251,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Does the website follow NMC rules on advertising?', answer: 'We keep doctor and clinic websites factual, as the NMC conduct rules expect: qualifications, registration, specialties, timings and how to reach you, with no exaggerated claims or guaranteed results. You stay responsible for the final content, so we take you through it before launch.' },
       { question: 'How much does a doctor or clinic website cost in Surat?', answer: COST_ANSWER('clinic website') },
       { question: 'Do you do SEO for doctors in Surat?', answer: 'Yes. Patients search for a specialty and an area, like skin specialist in Vesu or orthopaedic doctor in Adajan. We build pages around those searches and set up your Google Business Profile so your clinic shows up.' },
-      { question: 'How long does a clinic website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for doctors in Surat',
@@ -298,7 +288,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can we add new projects ourselves?', answer: 'Yes. We build an admin panel so your team can add a new project, update plans and mark units as sold without a developer.' },
       { question: 'How much does a builder or real estate website cost in Surat?', answer: COST_ANSWER('real estate website') },
       { question: 'Do you do SEO for builders and real estate in Surat?', answer: 'Yes. Buyers search for the area and the home they want, like 3 BHK flats in Vesu or new projects in Pal. We build project and location pages around those searches and set up your Google Business Profile.' },
-      { question: 'How long does a real estate website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for builders and real estate in Surat',
@@ -338,7 +327,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can we show our accreditations and insurance tie-ups?', answer: 'Yes. Accreditations such as NABH, and the insurance companies and TPAs you work with, get a clear place on the site, so patients can check them before they come in. You confirm every detail before launch.' },
       { question: 'How much does a hospital website cost in Surat?', answer: COST_ANSWER('hospital website') },
       { question: 'Do you do SEO for hospitals in Surat?', answer: 'Yes. Patients search for the treatment and the area, like maternity hospital in Adajan or orthopaedic hospital in Surat. We build department pages around those searches and set up your Google Business Profile so your hospital shows up.' },
-      { question: 'How long does a hospital website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for hospitals in Surat',
@@ -377,7 +365,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can the website sell jewellery online?', answer: 'Yes. Our Commerce package is built for online sales. Many jewellery businesses start with collection pages and enquiries, and add online sales once they know which pieces sell.' },
       { question: 'How much does a diamond or jewellery website cost in Surat?', answer: COST_ANSWER('diamond or jewellery website') },
       { question: 'Do you do SEO for diamond and jewellery businesses?', answer: 'Yes. Buyers search for the product and the place, like lab grown diamond manufacturer Surat or diamond jewellery showroom in Surat. We build pages around those searches and set up your Google Business Profile so nearby customers find your showroom.' },
-      { question: 'How long does a diamond or jewellery website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for diamond and jewellery businesses in Surat',
@@ -416,7 +403,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Do you build websites for architects too?', answer: 'Yes. Architects and interior designers both need a strong portfolio, a clear account of how they work and an easy way to start a conversation. We plan the site around the kind of projects you want more of.' },
       { question: 'How much does an interior designer website cost in Surat?', answer: COST_ANSWER('portfolio website') },
       { question: 'Do you do SEO for interior designers?', answer: 'Yes. Clients search for the service and the area, like interior designer in Vesu or office interior designer Surat. We build pages around those searches and set up your Google Business Profile.' },
-      { question: 'How long does an interior designer website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for interior designers in Surat',
@@ -455,7 +441,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can homeowners and businesses get separate information?', answer: 'Yes. A homeowner and a factory owner ask different questions, so we give each their own page and their own quote request.' },
       { question: 'How much does a solar company website cost?', answer: COST_ANSWER('solar company website') },
       { question: 'Do you do SEO for solar companies?', answer: 'Yes. Buyers search for the service and the place, like rooftop solar installer Surat or solar EPC company Gujarat. We build pages around those searches and set up your Google Business Profile.' },
-      { question: 'How long does a solar company website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for solar companies in Surat and Gujarat',
@@ -494,7 +479,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can we list the banks and NBFCs we work with?', answer: 'Yes, where you have their permission to use their names and logos. You confirm the list before launch.' },
       { question: 'How much does a loan advisor website cost?', answer: COST_ANSWER('loan advisory website') },
       { question: 'Do you do SEO for loan advisors?', answer: 'Yes. Borrowers search for the loan and the place, like business loan consultant Surat or home loan advisor near me. We build a page for each loan type around those searches and set up your Google Business Profile.' },
-      { question: 'How long does a loan advisor website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for loan advisors in Surat and Gujarat',
@@ -533,7 +517,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Do you also build websites for plywood, laminate and building material traders?', answer: 'Yes. Any business selling materials in bulk needs the same things from a website: a clear catalogue, proof that it is established, and an enquiry that captures what the buyer needs.' },
       { question: 'How much does a timber business website cost?', answer: COST_ANSWER('timber business website') },
       { question: 'Do you do SEO for timber traders?', answer: 'Yes. Buyers search for the product and the place, like teak wood supplier Surat or timber importer Gujarat. We build product pages around those searches so the right buyers find you.' },
-      { question: 'How long does a timber business website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for timber traders in Surat and Gujarat',
@@ -611,7 +594,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can each treatment have its own page?', answer: 'Yes. A page for each treatment or concern answers patients\' questions and gives Google a page to show for each search, like laser hair removal or hair fall treatment.' },
       { question: 'How much does a skin clinic website cost in Surat?', answer: COST_ANSWER('clinic website') },
       { question: 'Do you do SEO for skin and hair clinics?', answer: 'Yes. Patients search for the treatment and the area, like skin specialist in Vesu or hair transplant in Surat. We build treatment pages around those searches and set up your Google Business Profile.' },
-      { question: 'How long does a skin clinic website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for skin and hair clinics in Surat',
@@ -650,7 +632,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can parents book a demo class on the website?', answer: 'Yes. We add demo class booking by form, call and WhatsApp on every page, so an interested parent can reach you in one step.' },
       { question: 'How much does a coaching institute website cost in Surat?', answer: COST_ANSWER('coaching institute website') },
       { question: 'Do you do SEO for coaching classes?', answer: 'Yes. Parents search for the course and the area, like NEET coaching in Adajan or class 10 tuition in Vesu. We build course and branch pages around those searches and set up your Google Business Profile.' },
-      { question: 'How long does a coaching institute website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for coaching classes in Surat',
@@ -689,7 +670,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can we take party and catering enquiries?', answer: 'Yes. A separate enquiry form for parties, catering and banquets asks for the date, number of guests and budget, so your team can reply with a quote quickly.' },
       { question: 'How much does a restaurant website cost in Surat?', answer: COST_ANSWER('restaurant website') },
       { question: 'Do you do SEO for restaurants and cafes?', answer: 'Yes. Diners search for food and an area, like best cafe in Vesu or Gujarati thali in Adajan. We set up your Google Business Profile and build pages around those searches so nearby diners find you.' },
-      { question: 'How long does a restaurant website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for restaurants and cafes in Surat',
@@ -728,7 +708,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can we update services, prices and photos ourselves?', answer: 'Yes. We build an admin panel so you can change prices, add services and upload new work without a developer.' },
       { question: 'How much does a salon website cost in Surat?', answer: COST_ANSWER('salon website') },
       { question: 'Do you do SEO for salons and spas?', answer: 'Yes. Clients search for the service and the area, like bridal makeup in Adajan or unisex salon in Vesu. We set up your Google Business Profile and build pages around those searches.' },
-      { question: 'How long does a salon website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for salons and spas in Surat',
@@ -767,7 +746,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Will the website make claims about results?', answer: 'No. We keep the content factual: your qualifications, the conditions you treat, how a session works and how to reach you, with no promised outcomes. You confirm the final content before launch.' },
       { question: 'How much does a physiotherapy clinic website cost in Surat?', answer: COST_ANSWER('clinic website') },
       { question: 'Do you do SEO for physiotherapists?', answer: 'Yes. Patients search for the problem and the area, like physiotherapist in Adajan or back pain treatment in Vesu. We build condition pages around those searches and set up your Google Business Profile.' },
-      { question: 'How long does a physiotherapy website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for physiotherapists in Surat',
@@ -808,7 +786,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can members renew or pay online?', answer: 'Yes. We can add online payment by UPI and cards for new memberships and renewals, linked to the plans on the site.' },
       { question: 'How much does a gym website cost in Surat?', answer: COST_ANSWER('gym website') },
       { question: 'Do you do SEO for gyms in Surat?', answer: 'Yes. People search for the workout and the area, like gym in Vesu, ladies gym in Adajan or yoga classes in Pal. We build branch and programme pages around those searches and set up a Google Business Profile for each branch.' },
-      { question: 'How long does a gym website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for gyms in Surat',
@@ -849,7 +826,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can couples from outside Surat plan their visits from the site?', answer: 'Yes. We add a page for couples travelling in from nearby towns, explaining how many visits a typical cycle needs, which steps can be done closer to home if your doctors allow it, and how to reach the centre, so they can plan time off work and travel before they book.' },
       { question: 'How much does an IVF centre website cost in Surat?', answer: COST_ANSWER('fertility clinic website') },
       { question: 'Do you do SEO for IVF centres in Surat?', answer: 'Yes. Couples search for a treatment and the city or area, like IVF centre in Surat, IUI treatment in Adajan or egg freezing in Surat. We build a page for each treatment around those searches and set up your Google Business Profile so your centre shows up.' },
-      { question: 'How long does an IVF centre website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for IVF centres in Surat',
@@ -890,7 +866,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can people contact us through the website?', answer: 'Yes. Your address, phone numbers and email are part of the information the rule allows, and we add a plain contact page with a short form for clients and others who have already chosen to reach you. The form asks only for a name, a phone number, an email and a one-line subject, never for the details of a matter, and the site runs on HTTPS with a privacy notice in line with the DPDP Act, 2023. There are no pop-ups, chatbots or adverts pushing people to book.' },
       { question: 'Will the website show up on Google?', answer: 'It is built to. We handle the technical side: fast pages, clear titles, structured data and Google Search Console, so the site appears when people search your name or your firm, and a factual page for each area of practice gives Google something to show for related searches. We do not run paid ads, write "best lawyer in Surat" claims or chase reviews, because that would be advertising under Rule 36.' },
       { question: 'How much does a law firm website cost in Surat?', answer: COST_ANSWER('law firm website') },
-      { question: 'How long does a lawyer website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design for lawyers and law firms in Surat',
@@ -932,7 +907,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can the site help during the return filing rush?', answer: 'Yes. Your team can update notices on the site from the admin panel, for example a due date reminder, a list of documents to send early or changed office hours, so clients see the same message on the website, Google and WhatsApp without your team answering the same question all week.' },
       { question: 'How much does a tax consultant website cost in Surat?', answer: COST_ANSWER('tax consultant website') },
       { question: 'Do you do SEO for tax and GST consultants in Surat?', answer: 'Yes. People search for the service and the area, like GST registration in Surat, GST return filing in Varachha or income tax return filing in Adajan. We build a page for each service around those searches and set up your Google Business Profile so your office shows up on Maps.' },
-      { question: 'How long does a tax consultant website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for tax and GST consultants in Surat',
@@ -974,7 +948,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can the site help existing clients with claims and renewals?', answer: 'Yes. A claims help page lists the steps, the documents usually needed and the insurer helplines, and a renewal reminder form lets clients ask you to check a due date. Your team updates these from the admin panel, so clients find the same answer on the website, Google and WhatsApp.' },
       { question: 'How much does a financial advisor website cost in Surat?', answer: COST_ANSWER('financial advisor website') },
       { question: 'Do you do SEO for insurance and financial advisors in Surat?', answer: 'Yes. People search for the service and the area, like health insurance agent in Adajan, LIC agent in Varachha or mutual fund distributor in Surat. We build a page for each service around those searches, add guides that answer the questions clients ask before they call, and set up your Google Business Profile so your office shows up on Maps.' },
-      { question: 'How long does a financial advisor website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for insurance and financial advisors in Surat',
@@ -1016,7 +989,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'How do students and families share their documents?', answer: 'Forms ask only for what you need to call someone back: name, number, the country and course they are looking at and the intake they want. Passports, mark sheets and bank statements are collected later, in your office or through a secure upload once the student has signed up. The site runs on HTTPS and carries a privacy notice and consent line in line with the DPDP Act, 2023.' },
       { question: 'Do you do SEO for immigration and study abroad consultants in Surat?', answer: 'Yes. People search for the country, the course and the city, like study in Canada consultants in Surat, UK student visa consultant in Adajan or IELTS coaching in Vesu. We build a page for each country and service around those searches, add guides that answer the questions families ask before they visit, and set up your Google Business Profile so your office shows up on Maps.' },
       { question: 'How much does an immigration consultant website cost in Surat?', answer: COST_ANSWER('immigration consultant website') },
-      { question: 'How long does an immigration consultant website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for immigration and study abroad consultants in Surat',
@@ -1058,7 +1030,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'What guest details should the booking form collect?', answer: 'Only what you need to confirm the stay or call back about an event: name, phone number, email, dates and the number of guests. ID proofs are checked at the front desk at check-in, not uploaded through a website form. The site runs on HTTPS and carries a privacy notice and a consent line in line with the Digital Personal Data Protection Act, 2023.' },
       { question: 'Do you do SEO for hotels and banquet halls in Surat?', answer: 'Yes. People search by need and place: hotel near Surat railway station, hotel near Surat Diamond Bourse, banquet hall in Vesu, party plot on Dumas Road. We build a page for each room type, each hall and lawn and each kind of event around those searches, add hotel schema so Google understands your rooms and location, and set up your Google Business Profile with real photos so you show up on Maps.' },
       { question: 'How much does a hotel or banquet hall website cost in Surat?', answer: COST_ANSWER('hotel or banquet hall website') },
-      { question: 'How long does a hotel website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for hotels and banquet halls in Surat',
@@ -1100,7 +1071,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'Can we show custom furniture and our workshop?', answer: 'Yes. Made to order work gets its own pages: what you make to size, the woods, boards and fabrics you work with, how measurement and approval work, and the usual time from order to delivery. Real photos of your workshop and finished pieces in customers\' homes, used only with their permission, show buyers that you actually make what you sell. We never use stock photos of furniture you do not stock.' },
       { question: 'Do you do SEO for furniture stores in Surat?', answer: 'Yes. People search for the piece and the area, like sofa set in Adajan, bed shop in Katargam, dining table in Vesu or wardrobe makers in Surat. We build pages for each room and each main piece around those searches, add product schema so Google understands your catalogue, and set up a Google Business Profile for each showroom so you show up on Maps.' },
       { question: 'How much does a furniture store website cost in Surat?', answer: COST_ANSWER('furniture store website') },
-      { question: 'How long does a furniture store website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for furniture stores in Surat',
@@ -1142,7 +1112,6 @@ export const INDUSTRIES: Industry[] = [
       { question: 'How do test drive and exchange enquiries reach us?', answer: 'Through short forms built for each job. A test drive request asks for the car, a preferred day and time and whether the buyer wants a home test drive. An exchange or sell your car form asks for the model, year, kilometres, owners and a few photos, so your evaluator can give a range before the inspection. Each enquiry goes to your sales team by email and WhatsApp, and the site carries a privacy notice and consent line in line with the Digital Personal Data Protection Act, 2023.' },
       { question: 'Do you do SEO for car dealers in Surat?', answer: 'Yes. People search by need and place: used car dealer in Adajan, second hand car in Varachha, automatic car under 8 lakh in Surat, or a model name with "on road price Surat". We build a page for each car in stock, each body type and each budget around those searches, add vehicle schema so Google understands your listings, and set up a Google Business Profile for each showroom and service centre so you show up on Maps.' },
       { question: 'How much does a car dealer website cost in Surat?', answer: COST_ANSWER('car dealer website') },
-      { question: 'How long does a car dealer website take?', answer: TIMELINE_ANSWER },
     ],
     local: {
       heading: 'Website design and SEO for car dealers in Surat',

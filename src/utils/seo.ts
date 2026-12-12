@@ -242,7 +242,7 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     description: 'Website design and SEO for doctors and clinics in Surat: doctor profiles, specialty pages, appointment booking and Google Maps setup.',
     ogTitle: 'Doctor & Clinic Website Design in Surat | Mago Labs',
     ogDescription: 'A clinic website that shows your qualifications and makes booking easy.',
-    ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
@@ -260,7 +260,7 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     description: 'Hospital website design and SEO in Surat: a page per department, doctor profiles and OPD timings, emergency details on every page and appointment requests.',
     ogTitle: 'Hospital Website Design & SEO in Surat | Mago Labs',
     ogDescription: 'A hospital website that helps patients find the right department and reach you fast.',
-    ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
@@ -323,7 +323,7 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     description: 'Website design and SEO for skin, hair and cosmetology clinics in Surat: treatment pages, doctor credentials, consultation booking and Google Maps.',
     ogTitle: 'Skin & Hair Clinic Website Design in Surat | Mago Labs',
     ogDescription: 'A clinic website that explains each treatment and makes booking easy.',
-    ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
@@ -359,7 +359,7 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     description: 'Website design and SEO for physiotherapists in Surat: a page per condition, qualifications, home visit details and session booking by call or WhatsApp.',
     ogTitle: 'Physiotherapy Clinic Website Design in Surat | Mago Labs',
     ogDescription: 'A physio website that helps patients in pain find and book you.',
-    ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
@@ -377,7 +377,7 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     description: 'Website design and SEO for IVF and fertility centres in Surat: clear treatment pages, specialist profiles, private enquiries and content within the ART Act.',
     ogTitle: 'IVF Centre Website Design in Surat | Mago Labs',
     ogDescription: 'An IVF centre website couples can trust, with private enquiries.',
-    ogImage: 'https://www.magolabs.in/og-image-dentists.jpg',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
