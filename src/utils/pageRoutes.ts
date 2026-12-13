@@ -56,6 +56,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-furniture-stores': '/industries/furniture-stores',
   'industry-car-dealers': '/industries/car-dealers',
   'industry-schools': '/industries/schools',
+  'industry-diagnostic-labs': '/industries/diagnostic-labs',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',

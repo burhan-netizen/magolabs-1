@@ -63,6 +63,7 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Websites for Furniture and Home Decor Stores', id: 'industry-furniture-stores' as PageId, description: 'Catalogues with sizes, materials and prices, plus showroom visits' },
         { name: 'Websites for Car Dealers', id: 'industry-car-dealers' as PageId, description: 'Stock pages with honest prices, test drives and exchange enquiries' },
         { name: 'Websites for Schools', id: 'industry-schools' as PageId, description: 'Admissions, approved fees, board disclosures and parent notices' },
+        { name: 'Websites for Pathology Labs and Diagnostic Centres', id: 'industry-diagnostic-labs' as PageId, description: 'Test prices, home collection booking, reports and NABL details' },
         { name: 'Websites for Consultants', id: 'industry-consultants' as PageId, description: 'Service pages, credentials and consultation booking' },
         { name: 'Sales Pages for Digital Products', id: 'industry-digital-products' as PageId, description: 'Sales pages for coaches, courses and digital products' },
         { name: 'Copywriting', id: 'service-copywriting' as PageId, description: 'Words that make visitors trust you and get in touch' },

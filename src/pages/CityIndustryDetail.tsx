@@ -6,7 +6,7 @@ import PageLink from '../components/PageLink';
 import { PageId } from '../types';
 import { getCity, sharedCityFaqs } from '../data/cities';
 import { getCityIndustry } from '../data/cityIndustries';
-import { listJoin } from '../data/industryKeywords';
+import { listJoin, termInText } from '../data/industryKeywords';
 import { getCaseStudyById } from '../data/caseStudies';
 import { getPackage } from '../data/packages';
 import { getPathFromPage, getWorkDetailPath } from '../utils/pageRoutes';
@@ -34,7 +34,7 @@ export default function CityIndustryDetail({ pageId, onPageChange, onOpenCaseStu
   const launch = getPackage('launch');
   const at = `in ${city.name}`;
   const faqs = [...page.faqs, ...sharedCityFaqs(city)];
-  const term = page.term.toLowerCase();
+  const term = termInText(page.term);
   const audience = listJoin(page.audience);
   const proof = PROOF_IDS.map((id) => getCaseStudyById(id)).filter((cs) => cs !== undefined);
 

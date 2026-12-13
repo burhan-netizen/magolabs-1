@@ -52,6 +52,38 @@ export const CITY_INDUSTRIES: CityIndustry[] = [
       { question: 'How do I choose the best real estate website design company in Mumbai?', answer: 'Search for the best or top real estate web design agency in Mumbai and you will find plenty. Ask each one whether they understand MahaRERA requirements, whether the site is designed from scratch or a template, and whether they handle SEO and Google Business Profile so the website actually brings enquiries. We design and develop every site from a blank page, include on-page SEO and show our work and client results before you decide.' },
     ],
   },
+  {
+    key: 'mumbai--ca-firms',
+    id: 'ci-mumbai--ca-firms',
+    city: 'mumbai',
+    label: 'CA firms',
+    term: 'CA Firm',
+    audience: ['CA firms', 'chartered accountants', 'tax consultants'],
+    intro:
+      'A founder in Andheri needs a CA for GST and ROC filings, an NRI in Dubai needs someone in Mumbai for a capital gains return on a flat sale, a trader in Masjid Bunder wants a firm that handles his audit. Each of them checks the firm online before calling. We design and build websites for CA firms, chartered accountants and tax consultants in Mumbai that explain your practice clearly and keep to the ICAI website guidelines.',
+    local: [
+      'The Western India Regional Council of ICAI is based in Mumbai, and the city\'s practices range from sole practitioners in Ghatkopar, Borivali, Thane and Vashi to multi-partner practices around Fort, Nariman Point and BKC that audit listed companies, banks and large groups. When a prospective client has a dozen names from friends and a search, the firm whose website explains what it actually does, who the partners are and how to reach them is the one that gets the call.',
+      'What a Mumbai client needs varies more than in most cities. Startups want company incorporation, FEMA filings for foreign investment and monthly bookkeeping; NRIs want help with property sale, TDS refunds and Form 15CA and 15CB; traders and small manufacturers want GST, audits and Maharashtra profession tax, which the state GST department administers. A website with a clear page for each of these, written in the words clients search, does more than a single list of fifteen services ever will.',
+      'A CA firm website also has to stay inside rules most businesses never think about. The ICAI website guidelines, last revised by the Council in February 2020, and the Institute\'s 2020 advisory on them, bar client names and logos, testimonials with client names, mentions of fees, phrases such as "best firm" or "leading firm", "why choose us" sections, awards, rankings, media coverage and event photo galleries. We build within those limits from the start: factual pages about the firm, its partners and its services, passport style partner photos, and a simple enquiry route, with your firm signing off every word.',
+    ],
+    builds: [
+      'A page for each area of practice: GST, income tax, audit, company law, FEMA, NRI taxation and more',
+      'Partner and team profiles with qualifications, membership details and passport style photos',
+      'NRI pages that explain property sale, TDS refunds, Form 15CA and 15CB and repatriation in plain words',
+      'A knowledge section for articles, due date calendars and budget updates your team can post',
+      'Branch pages for firms with offices in more than one part of Mumbai or outside the city',
+      'An enquiry form, click to call and WhatsApp that reach the right partner',
+      'Copy and structure written to the ICAI website guidelines, with no fees, client names or testimonials',
+      'On-page SEO for each service and area, plus Google Business Profile setup',
+    ],
+    faqs: [
+      { question: 'What can a CA firm website in Mumbai show under the ICAI guidelines?', answer: 'Factual information about the firm: its name, partners and their qualifications, the professional services it offers, its offices and contact details, and educational content such as articles and videos. The ICAI advisory on its website guidelines lists what is not allowed, including client names and logos, testimonials with client names, mentions of professional fees or free services, expressions such as "best firm", "leading firm" or "top firm", "why choose us" sections, awards, gradings such as "Tier 2 firm", media coverage, and photographs other than passport style. We write every page with those limits in mind, and your firm stays responsible for the final content.' },
+      { question: 'Can a chartered accountant in Mumbai do SEO and appear on Google?', answer: 'Yes. Nothing in the ICAI advisory stops a firm from having a well built, fast website that Google can understand. What changes is the wording: the pages describe your services factually, without claims of being the best or comparisons with other firms. A page for each service, with the areas you serve named the way clients search, such as GST consultant in Andheri or NRI tax filing in Mumbai, and a properly set up Google Business Profile, is how a CA firm gets found without breaking any rule.' },
+      { question: 'Many of our clients are NRIs. How should the website speak to them?', answer: 'NRIs usually find a Mumbai CA from abroad, often for one job: selling a flat, claiming a TDS refund, filing a return or sending money out. We build NRI pages that explain each of these in plain words, list the documents needed, show working hours in IST, and let them reach you by email or WhatsApp across time zones. Everything stays factual, as the guidelines require.' },
+      { question: 'We are a small practice of one or two partners. Is a website worth it?', answer: 'Yes, often more than for a large firm, because a small practice relies on people being able to check it after a referral. A clean website with your profile, your services and a way to reach you is enough to start, and you can add a knowledge section later. One CA firm we built a website for won 34 new clients in 3 months.' },
+      { question: 'How do I choose the best CA firm website design company in Mumbai?', answer: 'Search for the best or top CA website design agency in Mumbai and you will find plenty, many selling the same template to every firm. Ask each one whether they know the ICAI website guidelines well enough to keep your site within them, whether the site is designed from scratch, and whether they handle SEO and your Google Business Profile so the website brings enquiries. We design and develop every site from a blank page, write to the ICAI guidelines, include on-page SEO, and show our CA firm work before you decide.' },
+    ],
+  },
 ];
 
 export function getCityIndustry(id: string): CityIndustry | undefined {

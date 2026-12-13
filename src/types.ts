@@ -51,6 +51,7 @@ export type PageId =
   | 'industry-furniture-stores'
   | 'industry-car-dealers'
   | 'industry-schools'
+  | 'industry-diagnostic-labs'
   | 'insights'
   | 'insights-detail'
   | 'contact'

@@ -426,6 +426,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-diagnostic-labs': {
+    title: 'Best Pathology Lab Website Design Company in Surat | Mago Labs',
+    description: 'Websites for pathology labs and diagnostic centres in Surat: test prices, home collection booking, report download, NABL details and local SEO.',
+    ogTitle: 'Pathology Lab and Diagnostic Centre Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat labs that list every test with its price, take home collection bookings and show NABL accreditation the right way.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-car-dealers': {
     title: 'Car Dealer Website Design in Surat | Mago Labs',
     description: 'Websites for new and used car dealers in Surat: stock pages with honest prices, test drive booking, exchange enquiries, finance pages and local SEO.',
