@@ -32,7 +32,7 @@ Your firm's name, address and phone number should be exactly the same on your we
 
 ### 4. A complete Google Business Profile
 
-Your Google Business Profile is what appears on the map. Choose the right category, add your services, hours and real photos, and keep it active. If your firm does not appear at all, our guide on [why a business does not show on Google Maps](/insights/why-is-my-business-not-showing-on-google-maps) walks through the usual causes. We also offer [Google Business Profile setup and optimisation](/services/google-business-profile).
+Your Google Business Profile is what appears on the map. Choose the right category, add your services, hours and real photos, and keep it active. If your firm does not appear at all, our guide on [why a business does not show on Google Maps](/insights/why-is-my-business-not-showing-on-google-maps) walks through the usual causes. We also offer [Google Business Profile setup and optimisation](/services/google-business-profile). For what Surat CA listings on Maps actually look like, see our check of [100 chartered accountant listings and CA firm Google Maps ranking in Surat](/insights/ca-firm-google-maps-ranking-surat).
 
 ### 5. Genuine reviews, steadily
 

@@ -69,7 +69,7 @@ Clear phone number, email, office address with a map, and a simple enquiry form.
 
 ### 4. Use your Google Business Profile carefully
 
-Your Google Business Profile helps local clients find your office. Keep the information factual and consistent with your website. Treat it with the same care as your website: factual information only.
+Your Google Business Profile helps local clients find your office. Keep the information factual and consistent with your website. Treat it with the same care as your website: factual information only. Our guide to [CA firm Google Maps ranking in Surat](/insights/ca-firm-google-maps-ranking-surat) covers the right category, name and a review routine that stays within the rules.
 
 ### 5. Keep the design professional and restrained
 
