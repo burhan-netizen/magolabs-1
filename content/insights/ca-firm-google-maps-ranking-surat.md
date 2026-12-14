@@ -173,6 +173,8 @@ You can do most of this yourself. The profile fixes take an afternoon, and the r
 
 If you hire someone, avoid anyone who promises first place on Maps, offers to "boost" reviews, or wants to add "Best CA in Surat" to your name. Those shortcuts break Google's rules and sit badly with ICAI's. Our [Google Business Profile service](/services/google-business-profile) covers setup, cleanup and upkeep, our [SEO services](/services/seo) cover the website side, and our page on [websites for chartered accountants in Surat](/industries/ca-firms) shows how the profile and the site work together. If you are pricing a new site as well, see our guide to [CA firm website cost in Surat](/insights/ca-firm-website-cost-surat).
 
+For the other ways a practice wins work, such as referrals, a client focus and useful updates, read our guide on [how to get more clients for a CA firm](/insights/how-to-get-more-clients-for-ca-firm).
+
 ## FAQ
 
 ### How long does it take a CA firm to rank higher on Google Maps in Surat?

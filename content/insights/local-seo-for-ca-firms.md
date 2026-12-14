@@ -95,6 +95,8 @@ Read the full [K.D. Mayani & Co. case study](/work/kdmayani).
 
 For the full picture, read our [complete local SEO guide for small businesses](/insights/local-seo-in-2026-the-complete-guide-for-small-businesses-to-rank-higher-on-google).
 
+Search is one of several ways a practice grows; our guide on [how to get more clients for a CA firm](/insights/how-to-get-more-clients-for-ca-firm) covers referrals, a client focus and updates within ICAI's rules.
+
 ## Want help getting your firm found?
 
 We build websites with local SEO for [CA firms](/industries/ca-firms), and offer [SEO services](/services/seo) on their own. [Get a free website audit](/contact) and we will show you where your firm stands on Google today.
