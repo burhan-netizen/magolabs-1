@@ -426,6 +426,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-psychologists': {
+    title: 'Best Psychologist Website Design Company in Surat | Mago Labs',
+    description: 'Websites for psychologists and counsellors in Surat: who you help, RCI registration shown correctly, private booking, online sessions and local SEO.',
+    ogTitle: 'Psychologist and Counsellor Website Design in Surat | Mago Labs',
+    ogDescription: 'Calm, private websites for Surat psychologists and counsellors that explain who you help, show your credentials honestly and make booking a first session easy.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-diagnostic-labs': {
     title: 'Best Pathology Lab Website Design Company in Surat | Mago Labs',
     description: 'Websites for pathology labs and diagnostic centres in Surat: test prices, home collection booking, report download, NABL details and local SEO.',

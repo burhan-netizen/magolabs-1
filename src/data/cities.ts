@@ -271,7 +271,7 @@ export const CITIES: City[] = [
       { question: 'Can the website show our full tile catalogue?', answer: 'Yes. We build catalogues where buyers can filter by size, finish, series and application, view each design and send an enquiry for it. Your team can add and remove designs through the CMS, without a developer.' },
       { question: 'Can you write our website in English for export buyers?', answer: 'Yes. You can explain your products and strengths to us in Gujarati, Hindi or English, and we write the website in clear, professional English that overseas buyers can trust.' },
     ],
-    related: ['ahmedabad', 'mumbai', 'delhi'],
+    related: ['rajkot', 'ahmedabad', 'mumbai'],
   },
   {
     slug: 'vadodara',
@@ -298,6 +298,32 @@ export const CITIES: City[] = [
       { question: 'We are in Savli, Waghodia or Nandesari, not in the city. Does that change anything?', answer: 'No. We work with Vadodara businesses fully remotely, wherever the plant is, on video calls, screen share reviews and WhatsApp. We name your actual estate and address on the website and on your Google Business Profile, because that is what buyers and job seekers search for.' },
     ],
     related: ['ahmedabad', 'morbi', 'mumbai'],
+  },
+  {
+    slug: 'rajkot',
+    id: 'city-rajkot',
+    name: 'Rajkot',
+    state: 'Gujarat',
+    intro:
+      'Rajkot makes diesel engines, pumps, castings, machine tools, bearings and auto parts for buyers across India and abroad, and its Soni Bazar has been a centre of gold and silver jewellery for generations. We design and build websites that help Rajkot manufacturers and jewellers win buyers who have never visited Saurashtra.',
+    local: [
+      'Rajkot is the engineering capital of Saurashtra. The Ministry of MSME\'s district profile lists diesel engines, foundry, machine tools, automotive parts, submersible pumps, ball bearings, plastics and gems and jewellery among the district\'s clusters, spread across estates like Aji, Bhaktinagar, Kuvadva and Lodhika GIDC, the Metoda belt and the industrial roads out towards Shapar and Veraval. Most of these companies are family run, started by an engineer or a craftsman, and they sell to dealers, OEMs and importers who judge them from a distance.',
+      'That is where many Rajkot companies lose out. A purchase manager at a tractor maker, a pump dealer in Maharashtra or an importer in Africa searching for a casting or a CNC lathe from Rajkot finds a hundred suppliers, many with a single page website or only an IndiaMART listing. The supplier with a clear catalogue, real capability details and a quick way to send an RFQ gets the call. We build those websites fully remotely from Surat: you explain your products to us in Gujarati, and we write them for technical buyers in clear English.',
+    ],
+    sectors: [
+      { name: 'Diesel engine and pump manufacturers', text: 'Rajkot\'s oil engine and pump makers sell to farmers through dealers across India and to export distributors. Buyers want each model with horsepower, head and discharge, the pipe size and the phase it runs on, performance charts, spare parts and a dealer locator. We build model pages your team can update, a dealer enquiry route separate from end customers, and pages in Gujarati or Hindi for farmers if your dealers ask for them.' },
+      { name: 'Foundries, castings and forgings', text: 'Castings and forgings are one of Rajkot\'s largest industries and one of its biggest exports. An OEM buyer comparing foundries wants the metals and grades you pour, the weight range you can handle, moulding lines, machining, testing and inspection, and the certifications you hold. A capability website with photos of real parts and an RFQ form that asks for the drawing, material and annual quantity puts you on the shortlist.' },
+      { name: 'Machine tool and CNC manufacturers', text: 'Rajkot builds lathes, CNC turning centres, VMCs, drills, presses and other machines for workshops across India. A buyer spending lakhs on a machine needs full specifications, accessories, videos of the machine running, installation and service support and a clear demo or quotation request. We build machine catalogues with spec tables, downloadable brochures and a lead form that reaches your sales engineer quickly.' },
+      { name: 'Auto component and bearing makers', text: 'Many Rajkot units make bearings, gears, pistons, liners and other components for vehicle makers and the replacement market. OEM supplier development teams look for quality systems, process capability and a list of parts you can make; aftermarket distributors want part numbers, applications and packing. We give each audience its own route through the website.' },
+      { name: 'Gold and silver jewellery', text: 'Soni Bazar and the workshops around it make gold and silver jewellery that is sold across India, and many Rajkot firms now sell to retailers and wholesalers far beyond Gujarat. We build catalogue websites with designs by category, purity and weight details your team keeps current, a wholesale enquiry route and, where it suits you, retail pages that link to WhatsApp, so a jeweller in another state can shortlist your designs without a visit.' },
+      { name: 'Plastics, kitchenware and agricultural equipment', text: 'Plastic moulders, kitchenware makers and agricultural equipment manufacturers in and around Rajkot sell mostly through distributors. A website with every product, its sizes and packing, a distributor enquiry form and clear photos does the work a salesman used to do with a printed catalogue.' },
+      { name: 'Clinics, hospitals and professional firms', text: 'Patients on Kalavad Road, University Road and Raiya Road search for a doctor or dentist before they book, and Rajkot\'s many industrial companies keep CA firms and tax consultants busy. We build clinic and practice websites with service pages, profiles, timings and booking by call or WhatsApp, the kind of website that helped a Surat dental clinic go from 25 to 58 patients a day and one of our CA clients in Surat win 34 new clients in 3 months.' },
+    ],
+    faqs: [
+      { question: 'We already have an IndiaMART listing. Do we still need a website?', answer: 'Yes, for a different job. IndiaMART brings enquiries, but your listing sits next to dozens of Rajkot competitors and the platform decides who sees it. Your own website is where a serious buyer goes after the first call, to check your capability, certifications and product range before placing an order. We build it so both work together: the listing brings the first contact, the website wins the trust.' },
+      { question: 'Our factory is in Metoda or Shapar, not in Rajkot city. Does that matter?', answer: 'No. We work with Rajkot businesses fully remotely, wherever the factory is, over video calls, screen share reviews and WhatsApp. We use your real estate and address on the website and on your Google Business Profile, because buyers, transporters and job seekers search for exactly that.' },
+    ],
+    related: ['morbi', 'ahmedabad', 'vadodara'],
   },
 ];
 

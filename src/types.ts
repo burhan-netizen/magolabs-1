@@ -52,6 +52,7 @@ export type PageId =
   | 'industry-car-dealers'
   | 'industry-schools'
   | 'industry-diagnostic-labs'
+  | 'industry-psychologists'
   | 'insights'
   | 'insights-detail'
   | 'contact'
