@@ -87,7 +87,7 @@ According to [Google's Business Profile guidelines](https://support.google.com/b
 - **Hours:** market hours, the weekly market holiday and the Diwali vacation, which in Surat's textile markets is often longer than in other trades. A profile showing "Open" when the market is shut costs you trust.
 - **Photos:** the market building front, your shop or office, your machines, fabric rolls and a few designs, all real.
 
-Our [Google Business Profile service](/services/google-business-profile) handles this setup for businesses that would rather not, and our guide on [ranking on Google Maps in Surat](/insights/how-to-rank-on-google-maps-in-surat) covers each step in detail.
+Our [Google Business Profile service](/services/google-business-profile) handles this setup for businesses that would rather not, and our guide on [ranking on Google Maps in Surat](/insights/how-to-rank-on-google-maps-in-surat) covers each step in detail. For data from 99 Surat mill, saree and fabric listings and a Maps plan for each, read our guide to [textile Google Maps ranking in Surat](/insights/textile-google-maps-ranking-surat).
 
 ## Trust signals textile buyers look for
 

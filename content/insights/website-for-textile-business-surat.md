@@ -75,6 +75,8 @@ Buyers search for specific things: "georgette fabric manufacturer Surat", "saree
 - **Descriptive image names and text**, because Google can't read a photo of a saree; it reads the words around it
 - **Fast loading on mobile data**, since heavy, uncompressed product photos are the most common problem on textile websites
 
+For what mill and trader listings in Surat actually look like on Maps, see our check of [textile Google Maps ranking in Surat](/insights/textile-google-maps-ranking-surat).
+
 ## Common mistakes on textile websites
 
 - A homepage slider of models with no information about what you make
