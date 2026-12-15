@@ -435,6 +435,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-dietitians': {
+    title: 'Best Dietitian Website Design Company in Surat | Mago Labs',
+    description: 'Websites for dietitians and nutritionists in Surat: specialty pages, honest credentials, online consultation booking and payment, and local SEO.',
+    ogTitle: 'Dietitian and Nutritionist Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat dietitians and nutritionists that explain what you specialise in, show your qualifications honestly and let clients book and pay online.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-diagnostic-labs': {
     title: 'Best Pathology Lab Website Design Company in Surat | Mago Labs',
     description: 'Websites for pathology labs and diagnostic centres in Surat: test prices, home collection booking, report download, NABL details and local SEO.',

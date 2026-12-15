@@ -53,6 +53,7 @@ export type PageId =
   | 'industry-schools'
   | 'industry-diagnostic-labs'
   | 'industry-psychologists'
+  | 'industry-dietitians'
   | 'insights'
   | 'insights-detail'
   | 'contact'

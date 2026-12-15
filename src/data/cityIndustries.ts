@@ -84,6 +84,38 @@ export const CITY_INDUSTRIES: CityIndustry[] = [
       { question: 'How do I choose the best CA firm website design company in Mumbai?', answer: 'Search for the best or top CA website design agency in Mumbai and you will find plenty, many selling the same template to every firm. Ask each one whether they know the ICAI website guidelines well enough to keep your site within them, whether the site is designed from scratch, and whether they handle SEO and your Google Business Profile so the website brings enquiries. We design and develop every site from a blank page, write to the ICAI guidelines, include on-page SEO, and show our CA firm work before you decide.' },
     ],
   },
+  {
+    key: 'mumbai--doctors',
+    id: 'ci-mumbai--doctors',
+    city: 'mumbai',
+    label: 'Doctors and clinics',
+    term: 'Doctor',
+    audience: ['doctors', 'clinics', 'dentists'],
+    intro:
+      'A family in Chembur looking for a paediatrician who sees children on Sunday mornings, an office worker in Lower Parel who wants a dentist close to work, a patient in Borivali comparing knee specialists before a second opinion: in Mumbai almost everyone checks a doctor online before they call. We design and build websites for doctors, clinics and dentists in Mumbai that set out who you are, what you treat, where and when you consult, and that keep to the NMC rules on advertising.',
+    local: [
+      'Mumbai practice rarely fits in one address. A consultant might see patients at their own clinic in Dadar in the morning, at a hospital in Bandra or Andheri in the afternoon and at a polyclinic in Thane on two evenings a week, and patients choose by specialty, suburb and which local train line they live on. Listing apps put you next to every other doctor in the area. Your own website is the one place that shows every location you consult at, the days and hours for each, and how to book at the one nearest the patient.',
+      'The rules on what a doctor can say online tightened in 2026. The National Medical Commission\'s Guidelines on Ethical Advertising and Public Communication, issued on 6 October 2026 and read with the 2002 conduct regulations, ask doctors to show their name, qualifications, registration status and State Medical Register or National Medical Register number, and bar phrases such as "best doctor" or "No.1 specialist", patient testimonials for promotion, before and after photographs, discounts and offers, and AI generated promotional campaigns. Factual information such as qualifications, services, facilities, timings and a plain statement of charges is still allowed. For most Mumbai doctors the registration on the page is with the Maharashtra Medical Council, and we put that number on every profile.',
+      'Dentists follow their own code. The Revised Dentists (Code of Ethics) Regulations, 2014 allow a dentist or group of dentists to advertise as long as they maintain decorum, now under the National Dental Commission, and the same factual, no hype approach serves a dental clinic in Ghatkopar or Malad just as well. Nursing homes and day care centres registered under the Maharashtra Nursing Homes Registration Act also have a Standard Charter of Patients\' Rights under the 2021 amendment rules, and a clinic website is a natural place to publish it next to your facilities, in English, Marathi and Hindi.',
+    ],
+    builds: [
+      'A page for each place you consult, with days, timings, the nearest station, a map and a booking route for that location',
+      'Doctor profiles with qualifications, specialty, Maharashtra Medical Council or NMR registration number and languages spoken',
+      'Condition and treatment pages written as plain health information, with no cure claims, testimonials or before and after photos',
+      'Appointment requests by WhatsApp, call or a short form that follow each location\'s schedule',
+      'Dental clinic pages for treatments, equipment and sterilisation, with fees shown factually if you choose to show them',
+      'A doctor directory and facility pages for polyclinics and nursing homes, with the patient rights charter',
+      'Pages in Marathi, Hindi or Gujarati where your patients prefer them',
+      'On-page SEO for each specialty and suburb, plus a Google Business Profile for every clinic you run',
+    ],
+    faqs: [
+      { question: 'What must a doctor\'s website in Mumbai show under the 2026 NMC guidelines?', answer: 'Under the NMC Guidelines on Ethical Advertising and Public Communication of 6 October 2026, a doctor publishing online should show their name, qualifications, registration status and SMR or NMR registration number, and a clinic should list its doctors with the same details. The website can carry factual information: services, facilities, equipment, timings, locations and a plain statement of charges. It should not carry "best" or "No.1" claims, promotional patient testimonials, before and after photographs, discounts or offers, fear based messages, or AI generated promotional material. We build every page within those limits, and you stay responsible for the final content, so we take you through it before launch.' },
+      { question: 'I consult at three places in Mumbai. Can one website handle that?', answer: 'Yes, and it should. We build a page for each location with its address, days and hours, the nearest station, a map and its own booking route, so a patient in Mulund is not sent to your Colaba clinic. Each location can have its own Google Business Profile linked to its page, which is also how Google learns to show you for searches in each suburb. When your schedule changes, you or your staff update it in the CMS.' },
+      { question: 'Can we show patient reviews and stories on the website?', answer: 'Not as promotion. The 2026 NMC guidelines bar doctors from requesting or sharing patient testimonials for professional promotion, and say that patient consent alone does not make a promotional testimonial or before and after picture acceptable. Genuine Google reviews that patients choose to leave on your Business Profile are a different thing, but they must never be bought, written for patients or rewarded. On the website we let your qualifications, your locations and clear health information do the work instead.' },
+      { question: 'Can a dental clinic in Mumbai have the same kind of website?', answer: 'Yes. Dentists follow the Revised Dentists (Code of Ethics) Regulations, 2014, which allow a dentist to advertise while maintaining decorum, and the regulator is now the National Dental Commission. We build dental sites with treatment pages, the dentists\' qualifications and registration, equipment and sterilisation details and easy booking, all written factually. The Surat dental clinic we built a website for went from 25 to 58 patients a day.' },
+      { question: 'How do I choose the best doctor website design company in Mumbai?', answer: 'Search for the best or top website design agency for doctors in Mumbai and you will find plenty, many still selling sites full of testimonials and "best doctor" banners that the 2026 NMC guidelines now rule out. Ask each one whether they know those guidelines, whether the site is designed from scratch, whether it can handle several consulting locations, and whether they handle SEO and your Google Business Profile. We design and develop every site from a blank page, write within the NMC rules, include on-page SEO, and show our clinic work before you decide.' },
+    ],
+  },
 ];
 
 export function getCityIndustry(id: string): CityIndustry | undefined {

@@ -6,6 +6,7 @@
 export const CITY_INDUSTRY_KEYS = [
   'mumbai--real-estate',
   'mumbai--ca-firms',
+  'mumbai--doctors',
 ] as const;
 
 export type CityIndustryKey = (typeof CITY_INDUSTRY_KEYS)[number];
@@ -25,4 +26,5 @@ export function cityIndustryPath(key: CityIndustryKey): string {
 export const CITY_INDUSTRY_NAMES: Record<CityIndustryKey, { city: string; term: string }> = {
   'mumbai--real-estate': { city: 'Mumbai', term: 'Real Estate' },
   'mumbai--ca-firms': { city: 'Mumbai', term: 'CA Firm' },
+  'mumbai--doctors': { city: 'Mumbai', term: 'Doctor' },
 };
