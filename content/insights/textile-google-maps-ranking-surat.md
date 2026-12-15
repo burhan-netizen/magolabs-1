@@ -215,4 +215,4 @@ Yes. Reply briefly, without arguing, and offer to talk on a call. Buyers read th
 
 ## Get your textile business found on Google Maps
 
-We set up and clean up Google Business Profiles for Surat mills, processors and traders, and build the websites behind them with fabric pages, MOQ details and one tap WhatsApp. See our [textile website design and Google Maps work in Surat](/industries/textile), or message us on WhatsApp at +91 9099245605 for a free check of how your listing looks in your area today.
+We set up and clean up Google Business Profiles for Surat mills, processors and traders, and build the websites behind them with fabric pages, MOQ details and one tap WhatsApp. See our [textile website design and Google Maps work in Surat](/industries/textile), or message us on WhatsApp at +91 9099245605 for a free check of how your listing looks in your area today. Maps is one source of new buyers among several; our guide on [how to get more buyers for a textile business](/insights/how-to-get-more-buyers-for-textile-business) covers the rest, from repeat orders to WhatsApp and trade fairs.
