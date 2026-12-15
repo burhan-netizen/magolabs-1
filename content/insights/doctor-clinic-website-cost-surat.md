@@ -174,7 +174,7 @@ On our side, the Growth package is ₹44,999, live in 14 days, with up to 10 pag
 
 A clinic website is worth what it brings through the door. When we built the website for Dr. Mihir Shah Smile Care Clinic's new location, the clinic went from 25 to 58 patients a day within two months of launch. The [case study](/insights/dental-clinic-website-design-case-study) is a dental clinic, but what did the work applies to any doctor: the doctor front and centre, treatments explained in plain words, booking that takes seconds and local SEO.
 
-After launch, most of the growth comes from search and the map results. Ongoing work such as new condition pages and Business Profile management is usually a separate [SEO service](/services/seo) or [Google Business Profile service](/services/google-business-profile), so ask what a quote includes and what it leaves for later.
+After launch, most of the growth comes from search and the map results. Ongoing work such as new condition pages and Business Profile management is usually a separate [SEO service](/services/seo) or [Google Business Profile service](/services/google-business-profile), so ask what a quote includes and what it leaves for later. For what the map side looks like across Surat today, see our check of [100 doctor and clinic listings on Google Maps](/insights/doctor-clinic-google-maps-ranking-surat).
 
 ## How to compare two quotes for a clinic or hospital website
 

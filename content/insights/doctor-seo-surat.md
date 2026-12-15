@@ -75,6 +75,8 @@ For "doctor in [area]" and "near me" searches, the map results sit above everyth
 
 Hospitals can also give public-facing departments, such as a separate eye or dialysis unit with its own entrance and timings, their own profiles. Google calls these [departments](https://support.google.com/business/answer/3038177) and expects each to have a distinct name and category. Our step by step guide on [ranking on Google Maps in Surat](/insights/how-to-rank-on-google-maps-in-surat) covers verification, duplicates and the rest, and our [Google Business Profile service](/services/google-business-profile) handles the setup if you would rather not.
 
+For real numbers on how Surat clinics set up their listings, see our [doctor and clinic Google Maps ranking check of 100 Surat listings](/insights/doctor-clinic-google-maps-ranking-surat).
+
 ## What should be on a doctor's website for SEO?
 
 Directories win the "doctor in [area]" searches. Your own website wins the more specific ones, where a patient already knows what is wrong: "PCOS treatment Surat", "knee replacement cost Surat", "tonsil surgery for child Surat". Directory pages rarely go that deep, and those searches come from patients closest to booking.
