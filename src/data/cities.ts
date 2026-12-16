@@ -271,7 +271,7 @@ export const CITIES: City[] = [
       { question: 'Can the website show our full tile catalogue?', answer: 'Yes. We build catalogues where buyers can filter by size, finish, series and application, view each design and send an enquiry for it. Your team can add and remove designs through the CMS, without a developer.' },
       { question: 'Can you write our website in English for export buyers?', answer: 'Yes. You can explain your products and strengths to us in Gujarati, Hindi or English, and we write the website in clear, professional English that overseas buyers can trust.' },
     ],
-    related: ['rajkot', 'ahmedabad', 'mumbai'],
+    related: ['rajkot', 'jamnagar', 'ahmedabad'],
   },
   {
     slug: 'vadodara',
@@ -324,6 +324,33 @@ export const CITIES: City[] = [
       { question: 'Our factory is in Metoda or Shapar, not in Rajkot city. Does that matter?', answer: 'No. We work with Rajkot businesses fully remotely, wherever the factory is, over video calls, screen share reviews and WhatsApp. We use your real estate and address on the website and on your Google Business Profile, because buyers, transporters and job seekers search for exactly that.' },
     ],
     related: ['morbi', 'ahmedabad', 'vadodara'],
+  },
+  {
+    slug: 'jamnagar',
+    id: 'city-jamnagar',
+    name: 'Jamnagar',
+    state: 'Gujarat',
+    intro:
+      'Jamnagar turns brass into the small precision parts that end up inside switches, taps, valves, gas fittings and machines across India and abroad. We design and build websites that help Jamnagar brass part makers, and the other businesses around them, win buyers who will never walk through Shankar Tekri or Dared.',
+    local: [
+      'Brass parts are Jamnagar\'s identity. The Ministry of MSME\'s industrial profile of the district names brass parts as its major exportable item and counts about 3,500 units in the cluster, with the Factory Owners Association, Jamnagar as its cluster body. A study under the BEE SME programme broke those units down into roughly 900 foundries, 150 extrusion units, 2,100 machining units and 350 electroplating units, making parts from a gram to ten kilograms for building hardware, bathroom fittings, electrical accessories, automobile and industrial valves and tractors. Most of this work happens in GIDC Shankar Tekri at Udyognagar and the three phases of Dared GIDC.',
+      'The buyers are mostly far away: an electrical brand in Delhi, a sanitaryware company in Morbi, a valve maker in Europe or an importer in the Gulf comparing quotes for the same turned part. Many Jamnagar units still sell through a cousin, an agent or a directory listing, and their own website, if they have one, shows a logo and a few photos of shiny components. The supplier that shows its machines, tolerances, alloys, plating options and quality checks, and makes it easy to send a drawing for a quote, gets taken seriously. We build those websites fully remotely from Surat, over video calls, screen share reviews and WhatsApp, and you can explain your process to us in Gujarati.',
+    ],
+    sectors: [
+      { name: 'Brass precision turned components', text: 'The machining units are the heart of the cluster, running CNC turning centres, traub and sliding head machines to make inserts, bushes, nozzles, connectors and custom parts to drawing. A buyer\'s engineer wants the alloys you work in, such as free cutting brass and lead free grades, the diameter and length range, tolerances, thread types, secondary operations and inspection equipment. We build a capability website with real photos of parts and machines, an RFQ form that takes the drawing, alloy, quantity and finish, and pages your team can update when you add a machine.' },
+      { name: 'Electrical and electronic brass parts', text: 'Terminals, earthing parts, neutral links, pins and contacts for switchgear, plugs and meters are a large share of Jamnagar\'s output, sold to electrical brands that run strict vendor approvals. Their purchase teams look for part ranges, the standards you make to, plating and testing, and evidence that you can supply steadily. We build product range pages by part family, a vendor registration friendly about page with your quality system and capacity, and a sample request route.' },
+      { name: 'Sanitary, building hardware and gas fittings', text: 'Brass inserts for CPVC and PPR fittings, tap and valve parts, door and furniture hardware and LPG and gas fittings go to manufacturers across India and to importers abroad. Buyers compare catalogue pages, sizes, threads and finishes, so we build a catalogue with each item, its dimensions and finishes, downloadable drawings or PDFs and a bulk enquiry form that reaches your sales person on WhatsApp.' },
+      { name: 'Brass foundries, extrusion and rod mills', text: 'Jamnagar\'s foundries and extrusion units melt scrap into rods, sections and castings for the machining shops and for buyers in other cities. A website that shows the sections and rod sizes you make, the alloys, your melting and testing set up and how you handle scrap purchase lets a buyer outside Gujarat shortlist you, and gives scrap suppliers a clear route to reach you as well.' },
+      { name: 'Electroplating and job work units', text: 'Hundreds of units in the cluster plate, polish, anodise or machine parts for other companies. Job work buyers want the finishes you offer, such as nickel, chrome, tin or silver, the batch sizes you handle, turnaround times and pollution control approvals. A simple, honest website with photos of finished parts and a quick enquiry form turns word of mouth into steady work from new principals.' },
+      { name: 'Exporters of brass parts', text: 'Many Jamnagar firms already ship to Europe, the UK, the US and the Middle East, and more want to. Overseas buyers check English language pages, export experience, packing, documentation, payment terms and whether someone answers email in their time zone. We write the site in clear English, add pages for export markets and certifications you actually hold, and set up enquiry routes that go to your export desk, not to the factory landline.' },
+      { name: 'Industrial suppliers and contractors', text: 'The Reliance refinery complex and the other large plants in the district buy services and supplies from fabricators, mechanical and electrical contractors, scaffolding, manpower and safety suppliers in and around Jamnagar. Their vendor teams want company profiles, past project types, safety records, equipment lists and contact details that look as professional as the plants they serve. We build that kind of company profile website, with project and capability pages you can extend over time.' },
+      { name: 'Ayurveda, clinics and local services', text: 'Jamnagar is home to the Institute of Teaching and Research in Ayurveda, which hosts the interim office of the WHO Global Traditional Medicine Centre, and Ayurveda practitioners, Panchakarma centres and clinics here see patients from across India and abroad. We build practice websites with treatment pages written within the advertising rules, practitioner profiles, timings and booking by call or WhatsApp, along with sites for schools, CA firms and shops serving the city.' },
+    ],
+    faqs: [
+      { question: 'We make parts to customer drawings, not a standard catalogue. What would our website show?', answer: 'Your capability, which is what an engineer is really buying. We show the machines you run, the alloys and size range you work in, tolerances, secondary operations, plating options, inspection equipment and photos of typical parts with any customer names removed. Then we add an RFQ form that accepts a drawing in PDF or STEP, the alloy, the quantity and the finish, so a serious enquiry reaches you with everything needed to quote.' },
+      { question: 'Our unit is in Dared GIDC. Will buyers find us on Google?', answer: 'Yes, if the website and Google Business Profile say clearly what you make and where. We use your real plot address in Dared or Shankar Tekri, build pages around the part names buyers search for, such as brass inserts, electrical brass parts or brass turned components from Jamnagar, and add schema so Google understands your business. We work with Jamnagar companies fully remotely, so we never need to visit the unit to do this.' },
+    ],
+    related: ['rajkot', 'morbi', 'ahmedabad'],
   },
 ];
 

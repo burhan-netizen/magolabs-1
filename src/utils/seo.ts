@@ -435,6 +435,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-pharmacies': {
+    title: 'Best Pharmacy Website Design Company in Surat | Mago Labs',
+    description: 'Websites for pharmacies and medical stores in Surat: store timings, delivery areas, prescription upload, licence details and local SEO within drug rules.',
+    ogTitle: 'Pharmacy and Medical Store Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat pharmacies and medical stores that show timings and licence details, take prescriptions on WhatsApp and stay within drug advertising rules.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-dietitians': {
     title: 'Best Dietitian Website Design Company in Surat | Mago Labs',
     description: 'Websites for dietitians and nutritionists in Surat: specialty pages, honest credentials, online consultation booking and payment, and local SEO.',

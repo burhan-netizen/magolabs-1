@@ -54,6 +54,7 @@ export type PageId =
   | 'industry-diagnostic-labs'
   | 'industry-psychologists'
   | 'industry-dietitians'
+  | 'industry-pharmacies'
   | 'insights'
   | 'insights-detail'
   | 'contact'

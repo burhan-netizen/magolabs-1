@@ -38,6 +38,7 @@ export const INDUSTRY_TERMS: Partial<Record<IndustryId, { term: string; service?
   'industry-diagnostic-labs': { term: 'Pathology Lab', audience: ['pathology labs', 'diagnostic centres'] },
   'industry-psychologists': { term: 'Psychologist', audience: ['psychologists', 'counsellors'] },
   'industry-dietitians': { term: 'Dietitian', audience: ['dietitians', 'nutritionists'] },
+  'industry-pharmacies': { term: 'Pharmacy', audience: ['pharmacies', 'medical stores'] },
 };
 
 /** Lower-case form for running text, keeping acronyms like CA and IVF as they are. */

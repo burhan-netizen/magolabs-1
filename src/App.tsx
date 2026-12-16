@@ -96,6 +96,7 @@ function pageComponentFor(page: PageId): LazyPage | null {
     case 'industry-diagnostic-labs':
     case 'industry-psychologists':
     case 'industry-dietitians':
+    case 'industry-pharmacies':
     case 'industry-real-estate': return IndustryDetail;
     case 'insights': return Insights;
     case 'insights-detail': return InsightDetail;
@@ -321,6 +322,7 @@ function AppContent({ initialPath }: AppProps) {
       case 'industry-diagnostic-labs':
       case 'industry-psychologists':
       case 'industry-dietitians':
+      case 'industry-pharmacies':
       case 'industry-real-estate':
         return <IndustryDetail industryId={currentPage} onPageChange={handlePageChange} onOpenCaseStudy={handleOpenWork} />;
       case 'insights':

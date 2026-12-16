@@ -59,6 +59,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-diagnostic-labs': '/industries/diagnostic-labs',
   'industry-psychologists': '/industries/psychologists',
   'industry-dietitians': '/industries/dietitians',
+  'industry-pharmacies': '/industries/pharmacies',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',
