@@ -103,7 +103,7 @@ Google's [business eligibility guidelines](https://support.google.com/business/a
 - **Post each project.** Profile posts with a photo, the project name, configuration, RERA number and a link to the project page keep the profile active and send buyers to the right page.
 - **Keep the same name, address and phone number** on your website, Google profile, Justdial and portal builder profiles.
 
-Our step by step guide on [ranking on Google Maps in Surat](/insights/how-to-rank-on-google-maps-in-surat) covers verification and the rest, and our [Google Business Profile service](/services/google-business-profile) handles setup for head and sales offices.
+Our step by step guide on [ranking on Google Maps in Surat](/insights/how-to-rank-on-google-maps-in-surat) covers verification and the rest, and our [Google Business Profile service](/services/google-business-profile) handles setup for head and sales offices. For what 93 Surat builder listings actually look like on Maps, and a month's plan to move up, read our guide to [builder Google Maps ranking in Surat](/insights/builder-google-maps-ranking-surat).
 
 ## What should happen to a project page after it sells out?
 
