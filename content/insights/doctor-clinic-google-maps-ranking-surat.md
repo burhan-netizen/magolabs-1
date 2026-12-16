@@ -123,7 +123,7 @@ What that leaves a clinic:
 5. **Answer a negative review calmly** and offer to talk by phone.
 6. **If you want to ask patients for reviews in any form,** check with the Gujarat Medical Council first.
 
-That is a narrower path than a dental clinic or a shop has, which is why the parts you fully control (category, name, services, photos, hours and website) matter more for doctors than for most businesses. Our guide on [how to get more Google reviews](/insights/how-to-get-more-google-reviews) covers Google's side in more detail.
+That is a narrower path than a dental clinic or a shop has, which is why the parts you fully control (category, name, services, photos, hours and website) matter more for doctors than for most businesses. Our guide on [how to get more Google reviews](/insights/how-to-get-more-google-reviews) covers Google's side in more detail. For the wider picture of [how to get more patients for a clinic within the NMC rules](/insights/how-to-get-more-patients-for-doctors-clinic), see our Surat guide.
 
 ## Does a clinic need a website to rank on Google Maps?
 

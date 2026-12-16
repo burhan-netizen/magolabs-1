@@ -76,7 +76,7 @@ Replace "best" and "leading" with facts: qualifications, years in practice, regi
 
 ### 4. Make booking easy
 
-A clear phone number with a direct call option, a simple appointment form, timings and a map. Removing friction is allowed; it isn't advertising.
+A clear phone number with a direct call option, a simple appointment form, timings and a map. Removing friction is allowed; it isn't advertising. Our guide on [how to get more patients for a clinic](/insights/how-to-get-more-patients-for-doctors-clinic) shows what we found when we tested 20 Surat clinics' call and booking links.
 
 ### 5. Publish genuine health education
 
