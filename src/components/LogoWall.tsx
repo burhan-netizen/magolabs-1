@@ -41,6 +41,7 @@ export const LOGOS: WallLogo[] = [
   { caseId: 'prabhakarprocessors', name: 'Prabhakar Processors', file: 'prabhakarprocessors', width: 407, height: 103, h: 47, proof: 'Content managed in-house' },
   { caseId: 'centurion', name: 'Centurion Strategic Ventures', file: 'centurion', width: 217, height: 167, h: 76, proof: 'Separate paths for borrowers and partners' },
   { caseId: 'ladsonconcrete', name: 'Ladson Concrete', file: 'ladsonconcrete', width: 292, height: 167, h: 54, proof: 'Real pours, one tap to an estimate' },
+  { caseId: 'educationment', name: 'EducationMent', file: 'educationment', width: 278, height: 167, h: 66, proof: 'A website plus its own CRM and partner portal', dark: true },
   { caseId: 'solway', name: 'SolWay Energies', file: 'solway', width: 376, height: 42, h: 25, proof: 'A website that backs up every sales call' },
   { caseId: 'astrabizz', name: 'Astrabizz Consultancy', file: 'astrabizz', width: 208, height: 167, h: 76, proof: 'Enquiries directly through the site' },
   { caseId: 'kdmayani', name: 'K.D. Mayani & Co.', file: 'kdmayani', width: 604, height: 91, h: 35, proof: 'A stronger first impression' },

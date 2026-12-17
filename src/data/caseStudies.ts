@@ -271,6 +271,27 @@ export const CASE_STUDIES: CaseStudy[] = [
     screenshotUrl: '/screenshots/ladsonconcrete.webp',
   },
   {
+    id: 'educationment',
+    clientName: 'EducationMent',
+    url: 'https://educationment.com',
+    domain: 'educationment.com',
+    industry: 'Education & Academic Mentoring',
+    business:
+      "A Surat-based academic and software mentoring company for university students in the UK, USA, Australia, Dubai, Canada, New Zealand, Europe and India, with 5,000+ students mentored across 30+ subjects and 46+ software tools.",
+    challenge:
+      "EducationMent asks students on the other side of the world to trust a mentor they have never met, often days before a deadline. A big share of its students also come through education consultants and agents, and those partners needed a simple way to refer students and see what they earn.",
+    approach:
+      "We built the site around the one question a stressed student asks: can these people actually help me? Subject specialists, a clear four-step process, an integrity promise and a free consultation answer it on every page. The referral side was treated as a product of its own, not a form at the bottom of a page.",
+    build:
+      "A fast, multi-page website with service, subject and software pages, free student guides and tools, a smart consultation form and 24/7 WhatsApp. Behind it, a custom CRM: an Admin Panel where the team manages partners, student requests and payouts, and a Partner Portal where consultants and agents refer students and track their earnings.",
+    outcome:
+      "EducationMent now runs its website and its partner business on one system built for it. Students find a credible place to start in a couple of minutes, and partners can refer students and follow their earnings on their own.",
+    scope: ['Website Design', 'Custom CRM', 'Partner Portal'],
+    accent: '#FF8A2B',
+    logoUrl: '/logos/sm/educationment.webp',
+    screenshotUrl: '/screenshots/educationment.webp',
+  },
+  {
     id: 'momrise',
     clientName: 'Momrise',
     domain: 'Momrise',
@@ -320,7 +341,7 @@ export function getCaseStudyById(id: string): CaseStudy | undefined {
 /** The 8 strongest stories (the two with measured results, then the biggest
  *  businesses and the newest builds) get featured, larger cards with the full 5-part narrative visible on /work.
  *  The rest sit in a compact row so the section reads as "range of work." */
-export const FEATURED_CASE_STUDY_IDS = ['drmihirshah', 'darshangalani', 'jaymocivil', 'santoshtimbers', 'prabhakarprocessors', 'centurion', 'ladsonconcrete', 'solway'];
+export const FEATURED_CASE_STUDY_IDS = ['drmihirshah', 'darshangalani', 'jaymocivil', 'santoshtimbers', 'prabhakarprocessors', 'centurion', 'ladsonconcrete', 'educationment', 'solway'];
 
 /** Derives real, non-duplicate SEO metadata for a case study's dedicated page
  *  straight from its own already-written copy, rather than hand-writing (and

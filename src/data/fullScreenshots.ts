@@ -19,4 +19,5 @@ export const FULL_SCREENSHOTS: Record<string, { width: number; height: number }>
   jaymocivil: { width: 560, height: 2275 },
   centurion: { width: 560, height: 2275 },
   ladsonconcrete: { width: 560, height: 2275 },
+  educationment: { width: 560, height: 2074 },
 };

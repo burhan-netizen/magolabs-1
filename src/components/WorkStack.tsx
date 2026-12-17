@@ -9,7 +9,7 @@ interface WorkStackProps {
 }
 
 // The sites with the strongest results, plus the clients Burhan most wants seen.
-const HOME_IDS = ['drmihirshah', 'darshangalani', 'ladsonconcrete', 'jaymocivil', 'centurion', 'prabhakarprocessors'];
+const HOME_IDS = ['drmihirshah', 'darshangalani', 'ladsonconcrete', 'jaymocivil', 'centurion', 'educationment', 'prabhakarprocessors'];
 const SITES = HOME_IDS.map((id) => CASE_STUDIES.find((cs) => cs.id === id)).filter(
   (cs): cs is (typeof CASE_STUDIES)[number] => Boolean(cs)
 );
