@@ -116,6 +116,38 @@ export const CITY_INDUSTRIES: CityIndustry[] = [
       { question: 'How do I choose the best doctor website design company in Mumbai?', answer: 'Search for the best or top website design agency for doctors in Mumbai and you will find plenty, many still selling sites full of testimonials and "best doctor" banners that the 2026 NMC guidelines now rule out. Ask each one whether they know those guidelines, whether the site is designed from scratch, whether it can handle several consulting locations, and whether they handle SEO and your Google Business Profile. We design and develop every site from a blank page, write within the NMC rules, include on-page SEO, and show our clinic work before you decide.' },
     ],
   },
+  {
+    key: 'mumbai--diamond-jewellery',
+    id: 'ci-mumbai--diamond-jewellery',
+    city: 'mumbai',
+    label: 'Diamond companies and jewellers',
+    term: 'Jewellery',
+    audience: ['diamond companies', 'jewellers'],
+    intro:
+      'A buyer in Antwerp checking a polished diamond supplier at Bharat Diamond Bourse, a retailer in Dubai looking for a jewellery manufacturer in SEEPZ, a bride\'s family in Ghatkopar comparing bridal sets before a trip to Zaveri Bazaar: in Mumbai\'s diamond and jewellery trade, people look you up before they ask for a price. We design and build websites for diamond companies and jewellers in Mumbai that present your goods with the clarity the trade expects and turn a careful look into a serious enquiry.',
+    local: [
+      'The Gem and Jewellery Export Promotion Council, which has its registered office at Bharat Diamond Bourse in Bandra Kurla Complex, describes Mumbai as India\'s largest exporter of gems and jewellery, and names Zaveri Bazaar, Bharat Diamond Bourse and SEEPZ as its key hubs. Each has a different buyer. A polished diamond trader at BDB sells to importers and manufacturers abroad, a SEEPZ jewellery unit sells to retail chains and brands overseas, and a showroom in Zaveri Bazaar, Dadar, Borivali or Ghatkopar sells to families buying gold, diamond and bridal jewellery. A website has to be built for the buyer you actually serve, not a generic "luxury" template.',
+      'For trade buyers, a diamond company website is due diligence. They want to see how long you have been in the business, what you specialise in by shape, size and quality range, which grading labs certify your stones, whether you deal in natural or lab grown diamonds or both, and how to reach the right person across time zones. Many Mumbai diamond houses also have cutting and polishing units in Surat, and a website that explains the whole chain, from rough to polished to set, answers the questions a new buyer would otherwise ask over several emails.',
+      'Retail customers check different things. Gold hallmarking has been mandatory in notified districts since 2021, and every hallmarked piece now carries a six digit HUID that buyers can verify in the Bureau of Indian Standards\' BIS Care app, so a jeweller\'s website should show its BIS registration and explain hallmarking plainly. We also make sure prices or price ranges, making charges, buyback and exchange terms and certification details are stated honestly, natural and lab grown stones are always labelled clearly, and enquiries for high value pieces go privately to your team on WhatsApp or by appointment.',
+    ],
+    builds: [
+      'Trade pages for diamond companies by shape, size, colour and clarity range, with the grading labs you work with and a private enquiry route',
+      'Clear labelling of natural and lab grown diamonds on every product and collection page',
+      'Collection pages for jewellers, from daily wear gold to bridal and diamond jewellery, with photography and video that load fast on phones',
+      'BIS hallmarking and HUID information, your BIS registration and certification details where buyers look for them',
+      'Appointment booking for showroom visits and private viewings, sent to your team on WhatsApp',
+      'Pages for export buyers with your capabilities, manufacturing setup in Mumbai or Surat, and contact hours in IST',
+      'Gold rate, making charges and buyback or exchange policy pages your team can update in the CMS',
+      'On-page SEO for each collection and area, plus Google Business Profile setup for every showroom',
+    ],
+    faqs: [
+      { question: 'Should a jewellery website in Mumbai show BIS hallmarking and HUID details?', answer: 'Yes. Hallmarking of gold jewellery has been mandatory in notified districts since 2021, and each hallmarked piece carries a six digit HUID that a customer can check in the BIS Care app from the Bureau of Indian Standards. Showing your BIS registration and a short, plain explanation of hallmarking and HUID on the website reassures buyers before they visit. We add these details exactly as they appear on your certificates, and your team confirms them before launch.' },
+      { question: 'We sell to diamond buyers abroad. What should our website show them?', answer: 'Trade buyers use your website to decide whether you are worth a call. We build pages that set out your history and specialisation, the shapes, sizes and quality ranges you deal in, the grading labs that certify your stones, whether you supply natural or lab grown diamonds, your manufacturing setup and how to reach your team across time zones. We do not put stock or prices online unless you want them there, and enquiries go privately to the right person.' },
+      { question: 'Can a jeweller in Mumbai sell online through the website?', answer: 'Yes, if it suits your business. Many jewellers prefer a catalogue with price ranges and an appointment or WhatsApp enquiry for high value pieces, while others sell daily wear gold, silver or diamond jewellery online with secure payment and insured delivery. We plan the right mix with you, show making charges and policies clearly, and keep your stock and gold rate easy to update in the CMS.' },
+      { question: 'How do we show both natural and lab grown diamonds without confusing buyers?', answer: 'Label them clearly and separately. Every collection and product page we build states whether the stone is natural or lab grown, alongside its certification, and the two are kept in separate collections with their own explanation, so a buyer never has to ask. Clear labelling protects your reputation with both trade and retail customers.' },
+      { question: 'How do I choose the best jewellery website design company in Mumbai?', answer: 'Search for the best or top jewellery web design agency in Mumbai and you will find plenty, many selling the same luxury theme to every jeweller. Ask each one whether they understand the difference between a trade diamond website and a retail showroom website, whether the site is designed from scratch, whether product photography will load fast on phones, and whether they handle SEO and your Google Business Profile so the website brings enquiries. We work with Mumbai businesses fully remotely over video calls, screen share reviews and WhatsApp, design and develop every site from a blank page, include on-page SEO, and show our diamond and jewellery work before you decide.' },
+    ],
+  },
 ];
 
 export function getCityIndustry(id: string): CityIndustry | undefined {

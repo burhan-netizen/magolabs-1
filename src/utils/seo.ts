@@ -435,6 +435,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-vet-clinics': {
+    title: 'Best Vet Clinic Website Design Company in Surat | Mago Labs',
+    description: 'Websites for vet clinics and pet clinics in Surat: vet profiles, timings, emergency details, appointment requests, grooming and boarding pages, and local SEO.',
+    ogTitle: 'Vet Clinic and Pet Clinic Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat vet clinics and pet clinics that show your vets, hours and emergency number and stay within the veterinary code of ethics.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-pharmacies': {
     title: 'Best Pharmacy Website Design Company in Surat | Mago Labs',
     description: 'Websites for pharmacies and medical stores in Surat: store timings, delivery areas, prescription upload, licence details and local SEO within drug rules.',

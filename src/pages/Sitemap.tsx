@@ -67,6 +67,7 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Websites for Psychologists and Counsellors', id: 'industry-psychologists' as PageId, description: 'Who you help, RCI details, private session booking and online therapy' },
         { name: 'Websites for Dietitians and Nutritionists', id: 'industry-dietitians' as PageId, description: 'Specialty pages, honest credentials, online consultation booking and FSSAI shop pages' },
         { name: 'Websites for Pharmacies and Medical Stores', id: 'industry-pharmacies' as PageId, description: 'Store timings, prescription upload, refill orders and licence details within drug advertising rules' },
+        { name: 'Websites for Vet Clinics and Pet Clinics', id: 'industry-vet-clinics' as PageId, description: 'Vet profiles, timings, emergency details, appointment requests, grooming and boarding' },
         { name: 'Websites for Consultants', id: 'industry-consultants' as PageId, description: 'Service pages, credentials and consultation booking' },
         { name: 'Sales Pages for Digital Products', id: 'industry-digital-products' as PageId, description: 'Sales pages for coaches, courses and digital products' },
         { name: 'Copywriting', id: 'service-copywriting' as PageId, description: 'Words that make visitors trust you and get in touch' },

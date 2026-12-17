@@ -1,7 +1,7 @@
 import { PageId } from '../types';
 import { getPackage } from './packages';
 
-export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants' | 'industry-financial-advisors' | 'industry-immigration-consultants' | 'industry-hotels' | 'industry-furniture-stores' | 'industry-car-dealers' | 'industry-schools' | 'industry-diagnostic-labs' | 'industry-psychologists' | 'industry-dietitians' | 'industry-pharmacies';
+export type IndustryId = 'industry-dentists' | 'industry-ca-firms' | 'industry-manufacturers' | 'industry-textile' | 'industry-consultants' | 'industry-digital-products' | 'industry-doctors' | 'industry-real-estate' | 'industry-hospitals' | 'industry-diamond-jewellery' | 'industry-interior-designers' | 'industry-solar' | 'industry-loan-advisors' | 'industry-timber-traders' | 'industry-ecommerce' | 'industry-skin-clinics' | 'industry-coaching' | 'industry-restaurants' | 'industry-salons' | 'industry-physiotherapists' | 'industry-gyms' | 'industry-ivf-centres' | 'industry-lawyers' | 'industry-tax-consultants' | 'industry-financial-advisors' | 'industry-immigration-consultants' | 'industry-hotels' | 'industry-furniture-stores' | 'industry-car-dealers' | 'industry-schools' | 'industry-diagnostic-labs' | 'industry-psychologists' | 'industry-dietitians' | 'industry-pharmacies' | 'industry-vet-clinics';
 
 export interface Industry {
   id: IndustryId;
@@ -1324,6 +1324,45 @@ export const INDUSTRIES: Industry[] = [
         'Surat has medical stores on almost every main road, from the chemists clustered around New Civil Hospital, SMIMER and the private hospitals on Ring Road and Majura Gate to the family pharmacies of Adajan, Pal, Vesu, Katargam, Varachha and Udhna. Many are open late, many deliver, and most still depend on walk in customers and word of mouth while national apps take the online orders.',
         'The pharmacies that hold their ground online are the ones whose details are easy to trust: correct timings, a delivery area, a pharmacist you can talk to, licence numbers in plain sight and a quick way to send a prescription. Very few Surat medical stores have that today, which makes it a real opening for an independent store or a small local chain.',
         'As a website developer and web design company for pharmacies and medical stores, we build sites with store pages, prescription upload checked by your pharmacist, refill orders and a careful product catalogue. Our SEO, Google Business Profile setup and digital marketing within the drug advertising rules help someone searching for a pharmacy or medical store in Surat find you, and the website gives them a reason to order from you.',
+      ],
+    },
+  },
+  {
+    id: 'industry-vet-clinics',
+    label: 'Vet clinics',
+    eyebrow: 'Vet clinic and pet clinic website design in Surat',
+    headline: 'When a pet is unwell, owners search',
+    headlineMark: 'for a vet they can reach tonight.',
+    intro:
+      'A family in Vesu whose puppy needs its first vaccines, a cat owner in Adajan worried about a pet that has stopped eating, a couple in Citylight looking for someone to sterilise their dog, a pet parent in Pal searching for a clinic that is open late: they all pick up their phone and search for a vet or pet clinic near them. We build websites for vet clinics and pet clinics in Surat that show who the vets are, what you treat, when you are open and what to do in an emergency, written within the Veterinary Council of India\'s rules on how vets may present themselves.',
+    problems: [
+      { title: 'Owners cannot tell if you are open or what to do in an emergency.', desc: 'Most pet clinics in Surat rely on an old Google listing and a phone number. When a dog has swallowed something at ten at night, the owner needs to see at once whether you are open, whether you take emergencies and how to reach you, and the clinic that makes that clear gets the call.' },
+      { title: 'The services that bring regular visits are invisible.', desc: 'Vaccination schedules, deworming, sterilisation, dental cleaning, grooming and boarding are what turn a one time visit into years of care. If none of it is listed, owners book grooming at one place, boarding at another and come to you only when something goes wrong.' },
+      { title: 'Generic websites make claims a vet should not make.', desc: 'Template sites for pet businesses are full of "best vet in the city" banners, discount coupons and thank you letters from clients. The Veterinary Council of India\'s code of ethics restricts that kind of self promotion, and it does nothing to tell an anxious owner who will actually examine their pet.' },
+    ],
+    builds: [
+      'Vet profiles with qualifications, registration with the Veterinary Council and the animals each vet sees, from dogs and cats to birds, rabbits and small pets',
+      'A clear timings and emergency section on every page: clinic hours, whether you see emergencies after hours, what an owner should do on the way and a one tap call button',
+      'Service pages for consultation, vaccination and deworming schedules, sterilisation and surgery, dental care, diagnostics, grooming, boarding and home visits, written as plain information for owners',
+      'Appointment requests by WhatsApp or a short form that ask for the pet\'s name, species, age and the problem, so your front desk can plan the day',
+      'Pet care guides your team can post, such as a puppy vaccination calendar or summer care for dogs in Surat, written without cure claims',
+      'Local SEO, veterinary schema and Google Business Profile setup for searches like vet near me, pet clinic in Vesu, dog doctor in Adajan or 24 hour vet in Surat',
+    ],
+    caseIds: [],
+    faqs: [
+      { question: 'What can a vet clinic say on its website under the Veterinary Council of India rules?', answer: 'The Indian Veterinary Council Act, 1984 lets the Council set standards of professional conduct and a code of ethics, and the Council did so in its 1992 regulations on professional conduct, etiquette and the code of ethics for veterinary practitioners. Those regulations restrict a veterinarian from soliciting clients through advertisements and from publishing cases or letters of thanks from clients for publicity, while allowing formal announcements such as opening a practice, a change of address or a return to practice. So we build your website as factual information: who your vets are and their qualifications, what you treat, your facilities, timings, location and how to book. We leave out "best vet" claims, discount offers and promotional client testimonials. Check the final content with your state veterinary council if you are unsure about any page.' },
+      { question: 'Who should we name as the vet on the website?', answer: 'Only registered veterinary practitioners should be presented as the people who examine and treat animals. Section 30 of the Indian Veterinary Council Act, 1984 says that no person other than a registered veterinary practitioner shall practise veterinary medicine, with a narrow exception for minor veterinary services such as vaccination and dressing of wounds given by permitted staff under a registered vet\'s supervision. We show each vet\'s name, qualifications and registration on their profile, and describe assistants, groomers and boarding staff by their real roles.' },
+      { question: 'Can owners book appointments and emergency visits online?', answer: 'Owners can request routine appointments online, and we set the form or WhatsApp route to match your consulting hours. Emergencies are different: the website should tell the owner to call, show your number in large type on every page, and say plainly whether you see emergencies after hours or, if you do not, where they can go. We never let an online form stand in for a phone call when an animal is in danger.' },
+      { question: 'We also offer grooming, boarding and a pet shop. Can that all go on one site?', answer: 'Yes. Most Surat pet clinics earn steady income from grooming, boarding and selling pet food and accessories alongside consultations. We give each service its own page with what is included, timings and how to book, so owners searching for dog grooming in Piplod or cat boarding in Adajan find you. Products are described plainly, and any medicines you dispense are kept off open sale and handled at the clinic.' },
+      { question: 'Do you do SEO for vet clinics and pet clinics in Surat?', answer: 'Yes. Owners search in simple words: vet near me, pet clinic in Vesu, dog doctor in Adajan, cat vet in Surat, puppy vaccination near Citylight, 24 hour vet Surat. We build service and area pages around those searches, add veterinary care schema, and set up your Google Business Profile with the right category, hours, emergency details and real photos of the clinic. That is how a clinic earns a better Google ranking over time; nobody can honestly promise the first position. Any digital marketing we run stays factual, in line with the code of ethics.' },
+      { question: 'How much does a vet clinic website cost in Surat?', answer: COST_ANSWER('vet clinic or pet clinic website') },
+    ],
+    local: {
+      heading: 'Vet clinic and pet clinic website design and SEO in Surat',
+      paragraphs: [
+        'Pet ownership has grown quickly in Surat\'s newer residential areas. Families in Vesu, Pal, Adajan, Citylight, Piplod and Althan now keep dogs, cats and birds in apartments, and they want a vet close by, a clinic that is open after office hours and someone who will explain vaccines, diet and care in plain words.',
+        'Most of these owners find a vet the same way: a search on Google or Google Maps, a look at the timings and photos, and a call. A clinic with a clear website, correct hours, named vets and an obvious emergency number stands out, because very few Surat pet clinics have one today.',
+        'As a website developer and web design company for vet clinics and pet clinics, we build sites with vet profiles, service and emergency pages, appointment requests and pet care guides. Our SEO, Google Business Profile setup and digital marketing within the veterinary code of ethics help someone searching for a vet clinic or pet clinic in Surat find you, and the website gives them the confidence to bring their pet in.',
       ],
     },
   },
