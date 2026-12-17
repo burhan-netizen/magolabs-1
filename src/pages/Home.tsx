@@ -190,7 +190,7 @@ const FAQS = [
 const HERO_FACTS = [
   { value: '75+', label: 'Businesses helped' },
   { value: '5 to 28', label: 'Days to launch' },
-  { value: '5.0', star: true, label: '8 Google reviews', href: 'https://maps.app.goo.gl/fnTiihMdcem2z4fn7' },
+  { value: '5.0', star: true, label: '12 Google reviews', href: 'https://maps.app.goo.gl/fnTiihMdcem2z4fn7' },
 ];
 
 /** The one primary action on the page, repeated wherever a visitor might be ready. */
@@ -335,7 +335,7 @@ export default function Home({ onPageChange, onOpenCaseStudy }: HomeProps) {
               <h1 className="font-bold text-[#ffffff]">
                 {/* The search phrase this page targets, set small above the promise. */}
                 <span className="block mb-6 font-mono text-xs sm:text-sm font-semibold uppercase tracking-[0.18em] text-brand leading-snug">
-                  Website Design &amp; Development Company in Surat
+                  Top-Rated Website Design Company in Surat
                 </span>
                 <span className="block max-w-[12ch] text-[clamp(2.9rem,7vw,6.4rem)] leading-[0.98]">
                   Websites that turn visitors into <span className="marker marker-on">customers.</span>

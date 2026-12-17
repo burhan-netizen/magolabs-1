@@ -22,8 +22,8 @@ export interface SEOConfig {
 
 export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
   home: {
-    title: 'Mago Labs | Website Design & Development Company in Surat',
-    description: 'Custom websites that turn visitors into customers. One clinic went from 25 to 58 patients a day. Founder-led studio in Surat. Get a free website audit.',
+    title: 'Top-Rated Website Design Company in Surat | Mago Labs',
+    description: 'Top-rated website design company in Surat. Custom websites, SEO and Google Maps setup that bring enquiries. One clinic went from 25 to 58 patients a day.',
     // What link previews show when the homepage is shared. Kept separate from the
     // page title above, which is written for search and must not change.
     ogTitle: 'Mago Labs | Websites that get you found, trusted and chosen',
