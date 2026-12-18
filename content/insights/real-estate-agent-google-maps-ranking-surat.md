@@ -95,6 +95,8 @@ A message that works for a Surat dealer, in plain words:
 
 Our guide on [how to get more Google reviews](/insights/how-to-get-more-google-reviews) has more templates and the steps to create a short review link.
 
+For the rest of the work of winning owners, buyers and tenants, see our guide on [how to get more clients as a real estate agent](/insights/how-to-get-more-clients-for-real-estate-agent).
+
 ## What should agents post on their Google Business Profile?
 
 Your current listings, the same way a portal would show them, plus proof that you know the area. Posts keep the profile active and give Google words to match with "flat for rent in Vesu" or "shop on Ring Road".

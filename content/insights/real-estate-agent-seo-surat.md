@@ -153,6 +153,8 @@ All 13 sites we checked were set up for mobile screens, so that is the minimum n
 
 Your name and "near me" searches can improve within weeks of a properly set up profile. Locality searches usually take several months, because you are competing with Justdial and the portals.
 
+Search is only one source of clients; our guide on [how to get more clients as a real estate agent](/insights/how-to-get-more-clients-for-real-estate-agent) covers owner listings, follow up and referrals too.
+
 ## How to choose a real estate SEO company in Surat
 
 Ask these before you pay anyone:
