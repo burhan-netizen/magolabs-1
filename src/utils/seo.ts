@@ -435,6 +435,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-preschools': {
+    title: 'Best Preschool Website Design Company in Surat | Mago Labs',
+    description: 'Websites for preschools and play schools in Surat: class and age pages, admission steps, real photos, daycare timings, visit booking and local SEO.',
+    ogTitle: 'Preschool and Play School Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat preschools and play schools that show parents your classes, ages, teachers, timings and how to book a visit.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-vet-clinics': {
     title: 'Best Vet Clinic Website Design Company in Surat | Mago Labs',
     description: 'Websites for vet clinics and pet clinics in Surat: vet profiles, timings, emergency details, appointment requests, grooming and boarding pages, and local SEO.',

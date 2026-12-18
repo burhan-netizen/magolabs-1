@@ -61,6 +61,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-dietitians': '/industries/dietitians',
   'industry-pharmacies': '/industries/pharmacies',
   'industry-vet-clinics': '/industries/vet-clinics',
+  'industry-preschools': '/industries/preschools',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',

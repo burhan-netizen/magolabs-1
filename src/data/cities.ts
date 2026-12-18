@@ -247,7 +247,7 @@ export const CITIES: City[] = [
     faqs: [
       { question: 'Surat is close by. Will you come to Ahmedabad for meetings?', answer: 'We run Ahmedabad projects fully remotely, on video calls and WhatsApp, which keeps the timeline short and the price fixed. Most clients find it quicker than arranging meetings.' },
     ],
-    related: ['vadodara', 'morbi', 'mumbai'],
+    related: ['gandhinagar', 'vadodara', 'morbi'],
   },
   {
     slug: 'morbi',
@@ -351,6 +351,33 @@ export const CITIES: City[] = [
       { question: 'Our unit is in Dared GIDC. Will buyers find us on Google?', answer: 'Yes, if the website and Google Business Profile say clearly what you make and where. We use your real plot address in Dared or Shankar Tekri, build pages around the part names buyers search for, such as brass inserts, electrical brass parts or brass turned components from Jamnagar, and add schema so Google understands your business. We work with Jamnagar companies fully remotely, so we never need to visit the unit to do this.' },
     ],
     related: ['rajkot', 'morbi', 'ahmedabad'],
+  },
+  {
+    slug: 'gandhinagar',
+    id: 'city-gandhinagar',
+    name: 'Gandhinagar',
+    state: 'Gujarat',
+    intro:
+      'Gandhinagar runs the state of Gujarat, hosts India\'s first international financial services centre at GIFT City and has a growing base of IT companies, institutes and suppliers around them. We design and build websites that help Gandhinagar businesses win clients, vendor approvals and enquiries from people who judge them online first.',
+    local: [
+      'Gandhinagar was built as Gujarat\'s new capital in the 1960s, and much of its business life still grows around government: the Sachivalaya and Capital Complex, state corporations and boards, and the contractors, consultants and suppliers who work for them. Two newer engines sit alongside. Infocity has long housed IT and software companies, and GIFT City, between Gandhinagar and Ahmedabad, is home to the International Financial Services Centres Authority, set up on 27 April 2020 under the International Financial Services Centres Authority Act, 2019, and to the banks, funds, insurers, lessors and fintech firms it regulates. IFSCA reports about 1,350 registrations and authorisations in GIFT IFSC as of September 2026.',
+      'The buyers these businesses sell to are rarely local walk-ins. A fund in Singapore, a software client in the US, a department\'s purchase committee or an EPC contractor in another state will look at your website before they reply to your email. Many Gandhinagar firms still rely on a profile PDF and a few contacts, and their site, if they have one, says little about what they have actually done. We build the websites that close that gap, fully remotely from Surat, over video calls, screen share reviews and WhatsApp, and you can explain your work to us in Gujarati, Hindi or English.',
+    ],
+    sectors: [
+      { name: 'GIFT City financial services firms', text: 'IFSCA lists banking, fund management, capital markets, insurance, aircraft and ship leasing, bullion, fintech and global in house centres among the businesses carried on in GIFT IFSC. A new fund manager, broker, insurance intermediary or leasing company there needs a website that overseas clients and partners can trust: who the team is, what the entity is registered for, its regulatory details and a clean way to make contact. We build those sites in clear English, keep every statement about products and licences to what your compliance team approves, and set up the pages so you can add disclosures as they are needed.' },
+      { name: 'TechFin, legal and advisory firms serving GIFT IFSC', text: 'Around the regulated entities sits a growing group of technology providers, accountants, company secretaries, law firms, trustees and fund administrators. IFSCA counts 133 TechFin and ancillary service providers as of September 2026. These firms compete for the same small set of clients, often founders setting up in GIFT City for the first time, so the website needs service pages that explain each setup and compliance step in plain words, partner profiles and a fast enquiry route.' },
+      { name: 'IT and software companies', text: 'Infocity and the offices along the Gandhinagar to Ahmedabad corridor host software development, testing, BPO and product companies, many of them selling to clients abroad. Those clients compare vendors on their websites before a first call. We build sites with a page for each service and technology, case studies written within your client agreements, a team and hiring section for the engineers you want to attract from the city\'s institutes, and contact routes for each time zone you serve.' },
+      { name: 'Government suppliers and contractors', text: 'As the seat of the state government, Gandhinagar has a large community of firms that supply goods, software, printing, furniture, security, manpower, civil works and consulting to departments, boards and state corporations, often through GeM and e-tender portals. A purchase or technical committee wants to see a proper company profile: registrations, certifications, the categories you supply, capacity, the type of work you have completed and a reachable office. We build that profile as a website your team can keep current.' },
+      { name: 'Electronics manufacturers in GIDC Gandhinagar', text: 'GIDC lists an electronics estate at Gandhinagar of about 247 hectares, one of its specialised estates. Units there make components, assemblies, panels and devices for OEMs and institutional buyers who expect product pages with specifications and standards, downloadable datasheets, quality and testing details and an RFQ form that takes part numbers and quantities.' },
+      { name: 'Gems and jewellery units at Bhat', text: 'GIDC set up a dedicated gems and jewellery estate at Bhat in Gandhinagar district, where manufacturers work for retailers and exporters. A catalogue website with collections, metal and stone options, certification and hallmarking details where they apply, and a trade enquiry route lets a buyer in Mumbai or abroad shortlist you without asking for photos on WhatsApp first.' },
+      { name: 'Engineering units in Chhatral and Kalol', text: 'The Chhatral engineering estate in Kalol taluka and the units around it machine, fabricate and assemble parts and equipment for industries across Gujarat. We build capability websites that show the machines you run, materials, tolerances, inspection and the industries you supply, written for a sourcing engineer who has never visited your plant.' },
+      { name: 'Institutes, coaching classes and real estate', text: 'Gandhinagar is home to institutes such as IIT Gandhinagar and to coaching classes that prepare students for government recruitment and entrance exams, while new housing has grown in Kudasan, Raysan, Sargasan and towards GIFT City. We build course pages, faculty profiles, batch timings and enquiry forms for institutes, and project websites with Gujarat RERA registration details, plans and site visit booking for builders.' },
+    ],
+    faqs: [
+      { question: 'We are setting up an entity in GIFT City. What should our website include?', answer: 'The basics an overseas client or partner checks: the legal name of the entity, what it is registered or authorised for and by whom, the leadership team, the registered office address in GIFT City, how to contact you and the disclosures your regulator expects. We build the site in English, keep product and return statements out unless your compliance team approves the wording, and make it easy to add disclosures and policies later. We work with GIFT City firms fully remotely, so the timeline does not depend on meetings.' },
+      { question: 'We sell to government departments. Does a website really help?', answer: 'Yes, because the people who evaluate a vendor almost always look the company up. A website with your registrations, certifications, product or service categories, capacity, the kind of work you have delivered where you may describe it, and a named contact supports your bid and your GeM or tender profile. We write it in plain, factual language and leave out claims you cannot back with documents.' },
+    ],
+    related: ['ahmedabad', 'vadodara', 'rajkot'],
   },
 ];
 

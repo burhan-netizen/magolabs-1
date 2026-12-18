@@ -56,6 +56,7 @@ export type PageId =
   | 'industry-dietitians'
   | 'industry-pharmacies'
   | 'industry-vet-clinics'
+  | 'industry-preschools'
   | 'insights'
   | 'insights-detail'
   | 'contact'
