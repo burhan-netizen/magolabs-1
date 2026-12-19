@@ -97,7 +97,7 @@ Only promise a reply time you can keep.
 
 "How much will it cost?" is the question behind most dental enquiries. Clause 8.2.9 of the [Revised Dentists (Code of Ethics) Regulations, 2014](https://www.legitquest.com/act/revised-dentists-code-of-ethics-regulations-2014/CBD5) says a dentist's website may carry details of the treatment facilities available and the fees for them, as long as everything is factual. Clause 5.7.1 also expects the dentist to indicate the cost of treatment and estimate the likely costs before starting.
 
-So put honest ranges on your website: consultation, scaling, filling, root canal, crown, extraction, braces, aligners, implants. Explain what moves the price within a range (the tooth, the material, the number of sittings). A patient who already knows the range arrives ready to start, instead of leaving to "think about it". Only 2 of the 13 clinics we checked did this, so it is also an easy way to stand out.
+So put honest ranges on your website: consultation, scaling, filling, root canal, crown, extraction, braces, aligners, implants. Explain what moves the price within a range (the tooth, the material, the number of sittings). A patient who already knows the range arrives ready to start, instead of leaving to "think about it". Only 2 of the 13 clinics we checked did this, so it is also an easy way to stand out. Our guide to [dental clinic website features](/insights/dental-clinic-website-features) shows how to lay out a fees page alongside the other pages a clinic site needs.
 
 ### 5. Bring back the patients you already have
 

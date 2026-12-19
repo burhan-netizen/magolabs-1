@@ -67,6 +67,8 @@ If you answered no to two or more, your website is probably sending patients to 
 
 If you are budgeting for a new site, see what a [dental clinic website costs in Surat](/insights/dental-clinic-website-cost-surat), including the yearly costs.
 
+For the full list of pages and tools to plan for, see our guide to [dental clinic website features](/insights/dental-clinic-website-features).
+
 ## Want a website like this for your clinic?
 
 We offer [dentist website design in Surat](/industries/dentists), designed from a blank canvas and focused on booked appointments. [Get a free website audit](/contact) and we will tell you exactly what is stopping patients from booking, or see our [website packages and pricing](/pricing).
