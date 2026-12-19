@@ -62,6 +62,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-pharmacies': '/industries/pharmacies',
   'industry-vet-clinics': '/industries/vet-clinics',
   'industry-preschools': '/industries/preschools',
+  'industry-colleges': '/industries/colleges',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',

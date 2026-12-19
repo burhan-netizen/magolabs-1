@@ -435,6 +435,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-colleges': {
+    title: 'Best College Website Development Company in Surat | Mago Labs',
+    description: 'College and institute websites in Surat: course pages, fees, UGC and AICTE disclosures, admission guidance, faculty profiles, enquiry forms and local SEO.',
+    ogTitle: 'College and Institute Website Development in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat colleges and institutes that answer students and parents: courses, fees, approvals, admission steps and how to enquire.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-preschools': {
     title: 'Best Preschool Website Design Company in Surat | Mago Labs',
     description: 'Websites for preschools and play schools in Surat: class and age pages, admission steps, real photos, daycare timings, visit booking and local SEO.',
