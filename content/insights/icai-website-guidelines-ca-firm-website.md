@@ -57,7 +57,7 @@ Yes. We've seen it first-hand: a CA firm we built a website for, Darshan Galani 
 
 ### 1. Explain your services clearly
 
-Give each main service its own page: GST registration and returns, income tax filing, audit, company incorporation, accounting, and so on. Explain what's involved, who it's for, what documents are needed and the process. That's informative, permitted, and exactly what people search for.
+Give each main service its own page: GST registration and returns, income tax filing, audit, company incorporation, accounting, and so on. Explain what's involved, who it's for, what documents are needed and the process. That's informative, permitted, and exactly what people search for. Our guide to [CA firm website features](/insights/ca-firm-website-features) lists every page and tool a compliant site should have.
 
 ### 2. Publish professional updates
 
