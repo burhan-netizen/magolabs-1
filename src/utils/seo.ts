@@ -435,6 +435,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-dance-music-academies': {
+    title: 'Best Dance Academy Website Design Company in Surat | Mago Labs',
+    description: 'Websites for dance academies and music classes in Surat: style and instrument pages, batch timings, fees, trial class booking, videos and local SEO.',
+    ogTitle: 'Dance Academy and Music Class Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat dance academies and music classes that show styles, instruments, teachers, batch timings and how to book a trial class.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-colleges': {
     title: 'Best College Website Development Company in Surat | Mago Labs',
     description: 'College and institute websites in Surat: course pages, fees, UGC and AICTE disclosures, admission guidance, faculty profiles, enquiry forms and local SEO.',

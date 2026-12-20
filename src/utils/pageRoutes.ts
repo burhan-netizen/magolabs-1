@@ -63,6 +63,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-vet-clinics': '/industries/vet-clinics',
   'industry-preschools': '/industries/preschools',
   'industry-colleges': '/industries/colleges',
+  'industry-dance-music-academies': '/industries/dance-music-academies',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',

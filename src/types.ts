@@ -58,6 +58,7 @@ export type PageId =
   | 'industry-vet-clinics'
   | 'industry-preschools'
   | 'industry-colleges'
+  | 'industry-dance-music-academies'
   | 'insights'
   | 'insights-detail'
   | 'contact'
