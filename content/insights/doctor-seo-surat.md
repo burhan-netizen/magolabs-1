@@ -102,6 +102,8 @@ Two details that help in Surat:
 1. **Name the area and a landmark once** on the home and contact pages, such as "near Someshwar Enclave, Vesu" or "near Adajan Char Rasta". Patients type landmarks, and only 4 of the 20 sites we checked named an area in their title.
 2. **Use the words patients use next to the medical term,** for example "slip disc (lumbar disc herniation)" or "sugar (diabetes)". Patients search in everyday words, not textbook ones.
 
+For the full list of pages and features a clinic or hospital site needs beyond SEO, see our guide to [doctor and clinic website features](/insights/doctor-clinic-website-features).
+
 We build all of this into our [doctor and clinic website design in Surat](/industries/doctors), and multispeciality hospitals with many departments are covered on our [hospital website design](/industries/hospitals) page.
 
 ## The technical basics a clinic website needs

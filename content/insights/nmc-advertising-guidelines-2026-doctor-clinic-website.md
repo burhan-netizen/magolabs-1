@@ -68,7 +68,7 @@ When someone searches "dentist near me" or "skin specialist in Vesu", the map re
 
 ### 2. Give each service its own factual page
 
-A page for each treatment or speciality, explaining what it is, who it is for, how the procedure works, what to expect and common questions. This is patient information, and it is also exactly what Google needs to show you for treatment searches.
+A page for each treatment or speciality, explaining what it is, who it is for, how the procedure works, what to expect and common questions. This is patient information, and it is also exactly what Google needs to show you for treatment searches. Our guide to [doctor and clinic website features](/insights/doctor-clinic-website-features) sets out every page a clinic site needs, with a doctor profile template.
 
 ### 3. Show credentials, not claims
 
