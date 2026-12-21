@@ -82,6 +82,8 @@ For retail jewellers, an online catalogue with "enquire" or "book a showroom vis
 
 **How important is photography?** Critical. For diamonds and jewellery, photography quality directly affects how buyers judge your goods.
 
+**How do jewellers get found on Google once the site is live?** Our guide to [jewellery SEO in Surat](/insights/jewellery-seo-surat) covers the page plan, Google Business Profile and what we found checking 50 Surat search results.
+
 ## Building a website for your diamond or jewellery business?
 
 We build premium, fast websites for Surat businesses that need to earn trust before the first call. See our [diamond and jewellery website design in Surat](/industries/diamond-jewellery) page, or message us on WhatsApp at +91 9099245605 for a free audit.
