@@ -435,6 +435,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-photographers': {
+    title: 'Best Photographer Web Design Company in Surat | Mago Labs',
+    description: 'Websites for photographers and wedding photographers in Surat: fast portfolio galleries, packages, date enquiries, private client galleries and local SEO.',
+    ogTitle: 'Photographer and Wedding Photographer Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat photographers that show your best work fast on a phone and turn a couple or a brand into a booked date.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-dance-music-academies': {
     title: 'Best Dance Academy Website Design Company in Surat | Mago Labs',
     description: 'Websites for dance academies and music classes in Surat: style and instrument pages, batch timings, fees, trial class booking, videos and local SEO.',

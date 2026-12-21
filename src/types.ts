@@ -59,6 +59,7 @@ export type PageId =
   | 'industry-preschools'
   | 'industry-colleges'
   | 'industry-dance-music-academies'
+  | 'industry-photographers'
   | 'insights'
   | 'insights-detail'
   | 'contact'

@@ -9,6 +9,7 @@ export const CITY_INDUSTRY_KEYS = [
   'mumbai--doctors',
   'mumbai--diamond-jewellery',
   'mumbai--interior-designers',
+  'mumbai--restaurants',
 ] as const;
 
 export type CityIndustryKey = (typeof CITY_INDUSTRY_KEYS)[number];
@@ -31,4 +32,5 @@ export const CITY_INDUSTRY_NAMES: Record<CityIndustryKey, { city: string; term: 
   'mumbai--doctors': { city: 'Mumbai', term: 'Doctor' },
   'mumbai--diamond-jewellery': { city: 'Mumbai', term: 'Jewellery' },
   'mumbai--interior-designers': { city: 'Mumbai', term: 'Interior Designer' },
+  'mumbai--restaurants': { city: 'Mumbai', term: 'Restaurant' },
 };

@@ -180,6 +180,38 @@ export const CITY_INDUSTRIES: CityIndustry[] = [
       { question: 'How do I choose the best interior designer website design company in Mumbai?', answer: 'Search for the best or top web design agency for interior designers in Mumbai and you will find plenty, many selling the same portfolio theme to every studio. Ask each one whether the site is designed from scratch around your work, whether your photos will stay sharp and still load fast on a phone, whether they understand the limits on how architects can present themselves, and whether they handle SEO and your Google Business Profile so the website brings enquiries. As a website developer for design studios, we work with Mumbai businesses fully remotely over video calls, screen share reviews and WhatsApp, design and develop every site from a blank page, include on-page SEO, and show our work before you decide.' },
     ],
   },
+  {
+    key: 'mumbai--restaurants',
+    id: 'ci-mumbai--restaurants',
+    city: 'mumbai',
+    label: 'Restaurants, cafes and cloud kitchens',
+    term: 'Restaurant',
+    audience: ['restaurants', 'cafes', 'cloud kitchens'],
+    intro:
+      'Friends deciding between a brunch place in Bandra and a new cafe in Khar, an office team in BKC looking for a private dining room for Friday, a family in Thane ordering dinner from a cloud kitchen they found last week: in Mumbai, people check the menu, the photos and the location before they choose where to eat or order. We design and build websites for restaurants, cafes and cloud kitchens in Mumbai that show your food properly, keep the menu current and bring bookings and orders straight to you.',
+    local: [
+      'Mumbai has one of the most crowded food scenes in the country, and every neighbourhood plays by its own rules. Lower Parel and Worli draw evening crowds to the mill compounds, Bandra, Khar and Juhu are full of cafes and brunch places, Colaba, Fort and Kala Ghoda mix old Irani cafes with new restaurants for office goers and tourists, and Andheri, Powai, Thane and Navi Mumbai have their own busy dining streets and large residential catchments for delivery. A diner looking for a place near them rarely scrolls far, so a restaurant whose website and Google profile clearly say where it is, what it serves and when it is open has a real advantage.',
+      'Delivery is a large part of the business here, and for cloud kitchens it is the whole business. Aggregator apps bring new customers, but each order through them carries a commission and the customer relationship stays with the app. A website with your own menu, ordering and WhatsApp route lets regular customers order from you directly, lets a cloud kitchen with several brands give each brand its own page and lets corporate and party orders reach your team without going through anyone else.',
+      'Food businesses in Mumbai also work under FSSAI rules that a website should respect. Since January 2022 FSSAI has required the 14 digit licence or registration number on bills and invoices, and under the Food Safety and Standards (Labelling and Display) Regulations, 2020, food service establishments with a central licence or outlets at ten or more locations must show calorie information on their menus. We show your FSSAI number in the footer and on online orders, keep veg, non-veg and Jain markings clear on every dish, and for chains we build menus that can carry calorie and allergen details as the regulations ask, with your team confirming every figure.',
+    ],
+    builds: [
+      'A menu your team can update in minutes, with veg, non-veg and Jain markings, prices and seasonal specials, so the website always matches the kitchen',
+      'Direct ordering with online payment, plus WhatsApp ordering for regulars, so repeat customers can order without an aggregator',
+      'Table reservation and enquiry forms for private dining, birthdays, office parties and large groups',
+      'Outlet pages for each location, with the address, nearest station, timings, map and its own booking route',
+      'Brand pages for cloud kitchens running several brands from one kitchen, each with its own menu and story',
+      'Food and interior photo galleries that look appetising and stay fast on a phone',
+      'Catering and corporate order pages for offices in BKC, Lower Parel, Andheri and Powai',
+      'On-page SEO for each cuisine, dish and area, plus a Google Business Profile for every outlet',
+    ],
+    faqs: [
+      { question: 'What FSSAI details should a restaurant website in Mumbai show?', answer: 'At the very least, your FSSAI licence or registration number. FSSAI has required the 14 digit number on bills, invoices and cash memos since January 2022, so we show it in the website footer and on every online order confirmation. If you run a chain with a central licence or outlets at ten or more locations, the Labelling and Display Regulations, 2020 also ask you to show calorie information on your menus, and we build the online menu so it can carry the same details. Your team confirms the licence number and every figure before launch.' },
+      { question: 'We are a cloud kitchen with three brands. Do we need three websites?', answer: 'Usually not. One website with a clear page for each brand, each with its own menu, photos and ordering link, is easier to manage and builds one strong presence with Google, while each brand still looks like itself. If a brand has grown large enough to need its own domain, we can build it on the same system so your team updates menus in one place.' },
+      { question: 'Can customers order directly from our website instead of through the apps?', answer: 'Yes. We add direct ordering with online payment or cash on delivery, delivery areas by pincode, and a WhatsApp ordering option for regulars. Many Mumbai restaurants keep the aggregator apps for new customers and use their own website to give returning customers a direct way to order, which keeps those orders and that relationship with you.' },
+      { question: 'We have outlets in Bandra, Lower Parel and Thane. How should the website handle that?', answer: 'Each outlet gets its own page with its address, the nearest station, timings, a map, photos and its own booking or order route, so a diner in Thane is never sent to your Bandra outlet. Each page links to that outlet\'s Google Business Profile, which is also how Google learns to show the right outlet for searches in each part of the city. Menus that differ by outlet can be managed separately in the CMS.' },
+      { question: 'How do I choose the best restaurant website design company in Mumbai?', answer: 'Search for the best or top restaurant web design agency in Mumbai and you will find plenty, many selling the same food template to every restaurant. Ask each one whether the menu is easy for your own team to update, whether direct ordering is included, whether the site can handle several outlets or brands, whether your photos will stay fast on a phone and whether they handle SEO and your Google Business Profile so the website brings bookings and orders. We work with Mumbai businesses fully remotely over video calls, screen share reviews and WhatsApp, design and develop every site from a blank page, include on-page SEO, and show our work before you decide.' },
+    ],
+  },
 ];
 
 export function getCityIndustry(id: string): CityIndustry | undefined {
