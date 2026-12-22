@@ -22,7 +22,7 @@ These are the realistic routes in 2026. The general price bands come from our [S
 | Studio or small agency agent site | ₹15,000 to ₹60,000 | Locality pages, listing pages your team can update, RERA details, call and WhatsApp on every page | Ask who adds listings, and whether your staff can do it without them |
 | Large agency site from an established company | ₹50,000 to ₹1,50,000 and above | Property search with filters, several staff logins, CRM link, owner and tenant enquiry flows | Worth it only if your team keeps hundreds of listings current |
 
-For a one or two person office in Adajan, Vesu or Varachha, the real choice is between the portal-supplied site, the theme site and the studio site. For an agency with several staff and a large rental book, it is the last two rows. Our page on [real estate agent website design in Surat](/industries/real-estate) shows what we build for agents and developers.
+For a one or two person office in Adajan, Vesu or Varachha, the real choice is between the portal-supplied site, the theme site and the studio site. For an agency with several staff and a large rental book, it is the last two rows. Our page on [real estate agent website design in Surat](/industries/real-estate) shows what we build for agents and developers. For the pages and listing details the site should include, see our guide to [real estate agent website features](/insights/real-estate-agent-website-features).
 
 If you are a builder pricing project pages rather than listings, read our [builder website cost guide](/insights/builder-website-cost-surat) instead. A developer's costs are driven by projects and RERA project details; an agent's are driven by listings and localities.
 

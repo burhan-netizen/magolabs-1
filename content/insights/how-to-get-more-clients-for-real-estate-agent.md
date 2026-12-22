@@ -102,6 +102,8 @@ Most first enquiries ask the same things: the price or rent, the carpet area, th
 
 On your own website, give each listing its own page and each locality its own page, so a buyer who finds you can see everything you have in Vesu in one place. That is how we build every [real estate agent website in Surat](/industries/real-estate): listings you can add from your phone, a page per area you cover, and call and WhatsApp buttons tested on a phone before launch.
 
+Our guide to [real estate agent website features](/insights/real-estate-agent-website-features) has a listing page template you can copy.
+
 ### 5. Collect a review from every closed deal
 
 The data above says it plainly: your review count is the number buyers compare. Ask every client whose deal you closed, on both sides, at the moment they are happiest, which for most is the day of the registry or the day the keys change hands.
