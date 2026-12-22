@@ -444,6 +444,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-event-planners': {
+    title: 'Best Event Planner Web Design Company in Surat | Mago Labs',
+    description: 'Websites for event planners and wedding planners in Surat: event type pages, real event stories, corporate sections, date and guest count enquiries and SEO.',
+    ogTitle: 'Event Planner and Wedding Planner Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat event planners that show the events you have run and turn a family or a company into a booked date.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-dance-music-academies': {
     title: 'Best Dance Academy Website Design Company in Surat | Mago Labs',
     description: 'Websites for dance academies and music classes in Surat: style and instrument pages, batch timings, fees, trial class booking, videos and local SEO.',

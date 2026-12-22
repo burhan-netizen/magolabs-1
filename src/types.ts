@@ -60,6 +60,7 @@ export type PageId =
   | 'industry-colleges'
   | 'industry-dance-music-academies'
   | 'industry-photographers'
+  | 'industry-event-planners'
   | 'insights'
   | 'insights-detail'
   | 'contact'
