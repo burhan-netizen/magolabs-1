@@ -53,7 +53,7 @@ A page for each product line, with the product name and location, can appear on 
 
 ### Supports exports
 
-International buyers rarely rely on Indian marketplaces alone. They look for a credible company website, ideally with technical specifications, capacity and export experience.
+International buyers rarely rely on Indian marketplaces alone. They look for a credible company website, ideally with technical specifications, capacity and export experience. Our guide to [manufacturer SEO in Surat](/insights/manufacturer-seo-surat) shows which product and export searches a factory website can win.
 
 ### Gives you a link to send
 

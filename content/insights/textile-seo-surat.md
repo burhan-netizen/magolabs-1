@@ -99,7 +99,7 @@ A buyer in Kolkata or Dubai who finds you on Google has never visited your shop.
 - Certifications you actually hold, with the certificate number, for example OEKO-TEX or GOTS. Never show a logo for a certification you do not have.
 - The same name, address and phone number on the website, Google profile, IndiaMART, TradeIndia and Justdial.
 
-If you list on B2B portals, keep doing it, but link back to your own site from your portal profile where the portal allows. We compare the two in [IndiaMART vs your own website](/insights/indiamart-vs-own-website-for-manufacturers).
+If you list on B2B portals, keep doing it, but link back to your own site from your portal profile where the portal allows. We compare the two in [IndiaMART vs your own website](/insights/indiamart-vs-own-website-for-manufacturers). If you also make non-textile products, our guide to [manufacturer SEO in Surat](/insights/manufacturer-seo-surat) covers plastics, packaging, chemicals and engineering units.
 
 ## Exporters: pages for buyers outside India
 
