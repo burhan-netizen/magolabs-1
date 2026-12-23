@@ -130,6 +130,8 @@ Many specialist patients arrive because another doctor sent them: the family phy
 
 What you must not do is pay. Clause 8.1 vii forbids any commission, rebate, referral fee or lead-generation fee connected with referring patients, in either direction. The same goes for paying labs, chemists or ambulance drivers for patients.
 
+Dermatologists who receive many of these referrals can find a skin specific version in our guide on [how to get more patients for a skin clinic](/insights/how-to-get-more-patients-for-skin-clinic).
+
 ### 7. Teach in public, without selling
 
 Health awareness talks at housing societies in Vesu or Adajan, school health sessions, corporate talks, local newspaper columns and patient leaflets are all allowed under clauses 5.1 and 8.2, provided they do not promote your practice, do not solicit patients and are not monetised. Speak in your own name and designation, explain the condition, and leave out the "visit my clinic" pitch. People remember a doctor who explained thyroid problems clearly at their society hall, and they look that doctor up later. That is exactly why the first three steps matter.

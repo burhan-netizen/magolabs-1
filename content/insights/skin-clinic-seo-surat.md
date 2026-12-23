@@ -122,6 +122,8 @@ Reviews still help map rankings, and one Surat skin chain's website shows close 
 - Reply to reviews politely without confirming a diagnosis or treatment, to protect the patient's privacy.
 - On Instagram, educational posts about a concern ("why hair fall rises after dengue", "what a chemical peel does") are far safer than transformation reels, and they give you material for your treatment pages.
 
+Once patients find you, our guide on [how to get more patients for a skin clinic](/insights/how-to-get-more-patients-for-skin-clinic) covers turning those enquiries into booked and completed courses.
+
 ## The technical basics a skin clinic website needs
 
 All 10 sites had HTTPS, so that is the minimum. The next layer is where sites differ:
