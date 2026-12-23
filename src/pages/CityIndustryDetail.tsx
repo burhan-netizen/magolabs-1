@@ -193,7 +193,7 @@ export default function CityIndustryDetail({ pageId, onPageChange, onOpenCaseStu
             <div className="lg:col-span-5 space-y-4">
               <span className="eyebrow">What we build</span>
               <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900 leading-tight">
-                {`A ${term} website built around how ${city.name} buyers decide.`}
+                {`${/^[AEIOU]/i.test(term) ? "An" : "A"} ${term} website built around how ${city.name} buyers decide.`}
               </h2>
               <p className="text-neutral-600 text-base leading-relaxed">
                 {`As a ${term} website design and development company working with ${city.name} businesses, we design every site from a blank canvas, never a template, and it is yours to own.`}

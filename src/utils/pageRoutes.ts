@@ -66,6 +66,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-dance-music-academies': '/industries/dance-music-academies',
   'industry-photographers': '/industries/photographers',
   'industry-event-planners': '/industries/event-planners',
+  'industry-travel-agents': '/industries/travel-agents',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',

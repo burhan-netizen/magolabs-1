@@ -444,6 +444,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-travel-agents': {
+    title: 'Best Travel Agency Web Design Company in Surat | Mago Labs',
+    description: 'Websites for travel agencies and tour operators in Surat: package pages with clear prices and inclusions, fixed departures, visa pages, enquiry forms and SEO.',
+    ogTitle: 'Travel Agency and Tour Operator Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat travel agencies that show real itineraries and honest prices and turn a browsing traveller into a trip enquiry.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-event-planners': {
     title: 'Best Event Planner Web Design Company in Surat | Mago Labs',
     description: 'Websites for event planners and wedding planners in Surat: event type pages, real event stories, corporate sections, date and guest count enquiries and SEO.',

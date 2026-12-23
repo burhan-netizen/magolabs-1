@@ -45,6 +45,7 @@ export const INDUSTRY_TERMS: Partial<Record<IndustryId, { term: string; service?
   'industry-dance-music-academies': { term: 'Dance Academy', audience: ['dance academies', 'music classes'] },
   'industry-photographers': { term: 'Photographer', audience: ['photographers', 'wedding photographers'] },
   'industry-event-planners': { term: 'Event Planner', audience: ['event planners', 'wedding planners'] },
+  'industry-travel-agents': { term: 'Travel Agency', audience: ['travel agencies', 'tour operators'] },
 };
 
 /** Lower-case form for running text, keeping acronyms like CA and IVF as they are. */

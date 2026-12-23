@@ -73,6 +73,7 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Websites for Dance Academies and Music Classes', id: 'industry-dance-music-academies' as PageId, description: 'Style and instrument pages, batch timings, trial class booking, teacher profiles and performance videos' },
         { name: 'Websites for Photographers and Wedding Photographers', id: 'industry-photographers' as PageId, description: 'Portfolio galleries by shoot type, packages, date availability enquiries, private client galleries and local SEO' },
         { name: 'Websites for Event Planners and Wedding Planners', id: 'industry-event-planners' as PageId, description: 'Event type pages, full event stories, corporate event sections, venue pages and enquiry forms with date and guest count' },
+        { name: 'Websites for Travel Agencies and Tour Operators', id: 'industry-travel-agents' as PageId, description: 'Destination and package pages with clear inclusions and prices, fixed departure bookings, visa pages and trip enquiry forms' },
         { name: 'Websites for Consultants', id: 'industry-consultants' as PageId, description: 'Service pages, credentials and consultation booking' },
         { name: 'Sales Pages for Digital Products', id: 'industry-digital-products' as PageId, description: 'Sales pages for coaches, courses and digital products' },
         { name: 'Copywriting', id: 'service-copywriting' as PageId, description: 'Words that make visitors trust you and get in touch' },
