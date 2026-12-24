@@ -89,6 +89,8 @@ Most searches are local: "maths tuition near me", "IIT JEE coaching in Vesu", "s
 - **Give each course and branch its own page** with a clear title, such as "NEET coaching in Adajan, Surat", rather than one page listing everything.
 - **Publish useful content around exam dates**, such as preparation timelines or how to choose between board and entrance focus. This brings search traffic year after year.
 
+For the full step by step plan, see our guide to [coaching classes SEO in Surat](/insights/coaching-classes-seo-surat).
+
 ## Common mistakes on coaching institute websites
 
 - Topper photos with no rank, course or year, and no consent on file.
