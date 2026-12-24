@@ -114,6 +114,8 @@ Yes, but as listings, not as a replacement for your own site. Since directories 
 
 What a listing cannot do is explain how you treat a frozen shoulder, which areas you cover for home visits, or why a patient should choose you. That is your website's job, and it is the page Google will rank for the more specific searches.
 
+Our guide on [how to get more patients for a physiotherapy clinic](/insights/how-to-get-more-patients-for-physiotherapy-clinic) shows what a complete directory profile should include, from fees to home visit areas.
+
 ## Why your physio website should be on your own domain
 
 Every ranking site we found was on a free address such as yourclinic.pages.dev or yourclinic.vercel.app. Free builders are a reasonable way to start, and the sites showed that Google will rank them. The risk is ownership. The rankings, links and reviews that point to that address belong to an account on someone else's platform. Move later and you start again unless redirects are set up properly.
