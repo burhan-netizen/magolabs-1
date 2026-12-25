@@ -41,6 +41,8 @@ Timing does more than wording. Ask when the customer has just felt the value of 
 
 Ask in person when you can, then follow up with the link. A personal "it would really help us if you shared your experience on Google" gets far more reviews than a generic automated message.
 
+If you run a restaurant or cafe, our guide to [restaurant SEO in Surat](/insights/restaurant-seo-surat) shows how table reviews fit with your Google profile, menu and website.
+
 ## Step 4: Use a short, honest message
 
 Keep the request short and do not tell the customer what to write or what rating to give. For example:

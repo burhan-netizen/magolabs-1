@@ -32,6 +32,8 @@ One rule matters more than any other: **the markup must match what is visible on
 
 Google keeps the current list on its [search gallery of supported structured data](https://developers.google.com/search/docs/appearance/structured-data/search-gallery). If a type is not on that page, Google does not use it to change how your result looks.
 
+In our check for the [restaurant SEO in Surat](/insights/restaurant-seo-surat) guide, only 3 of 12 working restaurant websites had Restaurant markup at all.
+
 ### Organization and LocalBusiness
 
 This is the one to get right first. Google's [Organization](https://developers.google.com/search/docs/appearance/structured-data/organization) and [Local business](https://developers.google.com/search/docs/appearance/structured-data/local-business) guides list the details you can include. Use exactly the same business name, address and phone number as on your Google Business Profile, your website footer and your directory listings. Consistency is the whole point. If your Business Profile says "Shop 12, Ghod Dod Road" and your website says "12 Ghoddod Rd", you are giving Google two versions of the truth.
