@@ -453,6 +453,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-caterers': {
+    title: 'Best Caterer Web Design Company in Surat | Mago Labs',
+    description: 'Websites for caterers and catering services in Surat: wedding, Jain and corporate menus, per plate pricing, tasting bookings, FSSAI details, enquiries and SEO.',
+    ogTitle: 'Caterer and Catering Service Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat caterers that show real menus, real events and honest per plate prices, and turn a family planning a function into an enquiry.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-event-planners': {
     title: 'Best Event Planner Web Design Company in Surat | Mago Labs',
     description: 'Websites for event planners and wedding planners in Surat: event type pages, real event stories, corporate sections, date and guest count enquiries and SEO.',

@@ -67,6 +67,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-photographers': '/industries/photographers',
   'industry-event-planners': '/industries/event-planners',
   'industry-travel-agents': '/industries/travel-agents',
+  'industry-caterers': '/industries/caterers',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',
