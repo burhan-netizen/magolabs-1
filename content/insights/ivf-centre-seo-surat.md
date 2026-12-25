@@ -124,6 +124,8 @@ Reviews still affect map rankings, but fertility centres have less room here tha
 - Reply to reviews without confirming that the person was a patient or what treatment they had. Section 21 of the ART Act asks you to keep couples' information confidential.
 - Make sure your profile is complete and correct, so couples who choose to leave a review can find you.
 
+For what to do instead of review drives, including gynaecologist referrals and an honest cost sheet, see our guide on [how to get more patients for an IVF centre](/insights/how-to-get-more-patients-for-ivf-centre).
+
 ## Keep enquiries private and short
 
 A couple ready to ask about IVF often does it late at night on a phone. The form they meet decides whether they send it.

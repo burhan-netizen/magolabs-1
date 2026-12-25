@@ -132,6 +132,8 @@ What you must not do is pay. Clause 8.1 vii forbids any commission, rebate, refe
 
 Dermatologists who receive many of these referrals can find a skin specific version in our guide on [how to get more patients for a skin clinic](/insights/how-to-get-more-patients-for-skin-clinic).
 
+Fertility specialists, who depend on gynaecologist referrals more than most, can find a version for their field in our guide on [how to get more patients for an IVF centre](/insights/how-to-get-more-patients-for-ivf-centre).
+
 ### 7. Teach in public, without selling
 
 Health awareness talks at housing societies in Vesu or Adajan, school health sessions, corporate talks, local newspaper columns and patient leaflets are all allowed under clauses 5.1 and 8.2, provided they do not promote your practice, do not solicit patients and are not monetised. Speak in your own name and designation, explain the condition, and leave out the "visit my clinic" pitch. People remember a doctor who explained thyroid problems clearly at their society hall, and they look that doctor up later. That is exactly why the first three steps matter.
