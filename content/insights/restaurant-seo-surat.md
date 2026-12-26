@@ -130,7 +130,7 @@ We build this structure into every [restaurant website design in Surat](/industr
 
 ## Should a Surat restaurant stay on Zomato and Swiggy?
 
-Yes. They held half of the top 50 places in our check, and many diners in Surat start there. Keep complete listings on the platforms that show up for your cuisine, with the same name, address, phone and timings as your Google profile, current menu prices and recent photos. Treat them as shop windows you rent. Your page on a platform sits next to your competitors' pages and offers, the platform sets the rules, and the guest's details stay with the platform. Your own Google profile and website are the places where the guest finds you directly and calls you directly. A properly built [restaurant and cafe website in Surat](/industries/restaurants) is what your profile and your Instagram bio should point to.
+Yes. They held half of the top 50 places in our check, and many diners in Surat start there. Keep complete listings on the platforms that show up for your cuisine, with the same name, address, phone and timings as your Google profile, current menu prices and recent photos. Treat them as shop windows you rent. Your page on a platform sits next to your competitors' pages and offers, the platform sets the rules, and the guest's details stay with the platform. Your own Google profile and website are the places where the guest finds you directly and calls you directly. A properly built [restaurant and cafe website in Surat](/industries/restaurants) is what your profile and your Instagram bio should point to. If your restaurant also runs a banquet hall or rooms, our guide to [hotel and banquet hall SEO in Surat](/insights/hotel-seo-surat) covers the venue side.
 
 ## A 90 day restaurant SEO plan
 
