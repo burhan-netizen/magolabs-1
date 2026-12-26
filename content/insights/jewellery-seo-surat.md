@@ -136,7 +136,7 @@ Our step by step guide to [ranking on Google Maps in Surat](/insights/how-to-ran
 
 Reviews affect map rankings and, for an expensive purchase, they matter more than almost anything else on the profile. Ask every buyer when they collect their piece, with a direct review link on the invoice or a WhatsApp message. One site we read had a "Rate us on Google" link on the homepage, which is a simple start.
 
-[Google's review policy](https://support.google.com/contributionpolicy/answer/7400114) bans offering a discount, gift or anything else in return for a review, and bans conflict of interest reviews, such as staff reviewing their own employer. Reply to every review by name, including complaints, and never post customers' purchase details. Our guide on [how to get more Google reviews](/insights/how-to-get-more-google-reviews) has scripts you can use.
+[Google's review policy](https://support.google.com/contributionpolicy/answer/7400114) bans offering a discount, gift or anything else in return for a review, and bans conflict of interest reviews, such as staff reviewing their own employer. Reply to every review by name, including complaints, and never post customers' purchase details. Our guide on [how to get more Google reviews](/insights/how-to-get-more-google-reviews) has scripts you can use. For reviews, estimates, old gold exchange and the other ways a showroom wins families beyond search, see our guide on [how to get more customers for a jewellery shop](/insights/how-to-get-more-customers-for-jewellery-shop).
 
 ## The technical basics a jewellery website needs
 

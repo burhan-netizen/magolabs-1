@@ -55,7 +55,7 @@ If you export, write in clear international English, mention the markets you ser
 
 ## Should you sell jewellery online?
 
-For retail jewellers, an online catalogue with "enquire" or "book a showroom visit" buttons is often the right first step. Full ecommerce for high-value jewellery needs secure payments, insured shipping, returns policies and strong trust signals, so plan it carefully. Many jewellers use the website to bring customers into the showroom rather than to complete the sale online.
+For retail jewellers, an online catalogue with "enquire" or "book a showroom visit" buttons is often the right first step. Full ecommerce for high-value jewellery needs secure payments, insured shipping, returns policies and strong trust signals, so plan it carefully. Many jewellers use the website to bring customers into the showroom rather than to complete the sale online. Our guide on [how to get more customers for a jewellery shop](/insights/how-to-get-more-customers-for-jewellery-shop) covers what brings those families in.
 
 ## Getting found on Google
 
