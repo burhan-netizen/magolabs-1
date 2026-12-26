@@ -453,6 +453,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-bakeries': {
+    title: 'Best Bakery Web Design Company in Surat | Mago Labs',
+    description: 'Websites for bakeries and cake shops in Surat: cake catalogues, eggless options, custom cake orders, delivery areas, FSSAI details, Google profile and SEO.',
+    ogTitle: 'Bakery and Cake Shop Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat bakeries and cake shops that show real cakes with real prices, mark eggless clearly and turn a birthday plan into an order.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-caterers': {
     title: 'Best Caterer Web Design Company in Surat | Mago Labs',
     description: 'Websites for caterers and catering services in Surat: wedding, Jain and corporate menus, per plate pricing, tasting bookings, FSSAI details, enquiries and SEO.',

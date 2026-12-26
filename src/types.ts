@@ -63,6 +63,7 @@ export type PageId =
   | 'industry-event-planners'
   | 'industry-travel-agents'
   | 'industry-caterers'
+  | 'industry-bakeries'
   | 'insights'
   | 'insights-detail'
   | 'contact'
