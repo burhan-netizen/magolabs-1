@@ -121,7 +121,7 @@ B2B buyers read reviews too, especially for job work, spare parts and machinery 
 
 ## Should a Surat manufacturer stay on IndiaMART and other directories?
 
-Yes, if they bring real orders, because in our check directories held all 50 top places. Treat them as signposts that point to your own site, not as your only home. Keep each listing complete with the same name, address and phone as your Google profile. Our comparison of [IndiaMART and your own website](/insights/indiamart-vs-own-website-for-manufacturers) explains why manufacturers who rely only on a marketplace end up competing on price with every other seller on the same page. A well built [website for a Surat manufacturer](/industries/manufacturers) is what those listings should point to.
+Yes, if they bring real orders, because in our check directories held all 50 top places. Treat them as signposts that point to your own site, not as your only home. Keep each listing complete with the same name, address and phone as your Google profile. Our comparison of [IndiaMART and your own website](/insights/indiamart-vs-own-website-for-manufacturers) explains why manufacturers who rely only on a marketplace end up competing on price with every other seller on the same page. A well built [website for a Surat manufacturer](/industries/manufacturers) is what those listings should point to. For the sales side beyond search, from vendor registration to quote follow-up, see our guide on [how to get more buyers for a manufacturing business](/insights/how-to-get-more-buyers-for-manufacturing-business).
 
 ## A 90 day manufacturer SEO plan
 

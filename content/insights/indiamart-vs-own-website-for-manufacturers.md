@@ -65,7 +65,7 @@ Instead of forwarding fifty photos on WhatsApp, you send one link that has every
 2. **Put your website address on your listing**, catalogues, visiting cards, invoices and email signature.
 3. **Make sure your company name search shows your website**, Google Business Profile and listing, all with matching details.
 4. **Build a page for each product line** on your website with specifications, applications, MOQ and an enquiry button.
-5. **Track where orders come from.** Ask every new buyer how they found you. After a few months you'll know what each channel is worth.
+5. **Track where orders come from.** Ask every new buyer how they found you. After a few months you'll know what each channel is worth. Our guide on [how to get more buyers for a manufacturing business](/insights/how-to-get-more-buyers-for-manufacturing-business) adds a quote template and a vendor registration checklist.
 
 ## What a manufacturer's website should include
 
