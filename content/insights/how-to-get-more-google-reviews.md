@@ -43,6 +43,8 @@ Ask in person when you can, then follow up with the link. A personal "it would r
 
 If you run a restaurant or cafe, our guide to [restaurant SEO in Surat](/insights/restaurant-seo-surat) shows how table reviews fit with your Google profile, menu and website.
 
+For salons and spas, our guide to [salon SEO in Surat](/insights/salon-seo-surat) shows when to ask at the counter and why a review discount breaks Google's rules.
+
 ## Step 4: Use a short, honest message
 
 Keep the request short and do not tell the customer what to write or what rating to give. For example:
