@@ -453,6 +453,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-clothing-stores': {
+    title: 'Best Clothing Store Web Design Company in Surat | Mago Labs',
+    description: 'Websites for clothing stores and boutiques in Surat: collections with prices and sizes, bridal trial bookings, online stores, Google profile and SEO.',
+    ogTitle: 'Clothing Store and Boutique Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat clothing stores and boutiques that show the real collection with prices and sizes and turn a scroll into a store visit or an order.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-bakeries': {
     title: 'Best Bakery Web Design Company in Surat | Mago Labs',
     description: 'Websites for bakeries and cake shops in Surat: cake catalogues, eggless options, custom cake orders, delivery areas, FSSAI details, Google profile and SEO.',
