@@ -162,7 +162,7 @@ Ask four questions before you sign:
 1. **Will the site be on a domain I own?** If the answer is a free subdomain or the agency's account, keep looking.
 2. **How will you describe my qualification?** An agency that writes "best spine doctor" for a physiotherapist is creating a problem for you.
 3. **Will you guarantee first position?** The honest answer is no. Guarantees usually mean bought reviews or spam links.
-4. **Who owns the website, domain and Google profile?** You should. Our guide on [how to choose an SEO company in Surat](/insights/how-to-choose-seo-company-in-surat) has more checks, and our [doctor SEO guide](/insights/doctor-seo-surat) covers the NMC rules if your physio unit sits inside a doctor's clinic or hospital.
+4. **Who owns the website, domain and Google profile?** You should. Our guide on [how to choose an SEO company in Surat](/insights/how-to-choose-seo-company-in-surat) has more checks, and our [doctor SEO guide](/insights/doctor-seo-surat) covers the NMC rules if your physio unit sits inside a doctor's clinic or hospital. If you also run a gym floor, our guide to [gym SEO in Surat](/insights/gym-seo-surat) covers how members search for one.
 
 ## Physiotherapist SEO: FAQ
 

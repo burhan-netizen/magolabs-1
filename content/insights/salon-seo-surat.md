@@ -172,7 +172,7 @@ Ask four questions before you sign with any salon SEO company in Surat:
 3. **Will you add keywords to our Google profile name?** If they say yes, walk away. It is the quickest way to a suspended profile, and seven spa listings in our check were doing it.
 4. **Who owns the website, domain and Google profile?** You should. Two domains in our check did not exist when we looked. Our guide on [how to choose an SEO company in Surat](/insights/how-to-choose-seo-company-in-surat) has more checks, and our [SEO services](/services/seo) page explains how we work.
 
-If your clinic offers medical treatments such as laser, peels or hair transplants under a doctor, the rules are different. Our guide to [skin clinic SEO in Surat](/insights/skin-clinic-seo-surat) covers what changes.
+If your clinic offers medical treatments such as laser, peels or hair transplants under a doctor, the rules are different. Our guide to [skin clinic SEO in Surat](/insights/skin-clinic-seo-surat) covers what changes. If your spa sits inside a gym or fitness club, our guide to [gym SEO in Surat](/insights/gym-seo-surat) covers the gym side.
 
 ## Salon SEO: FAQ
 
