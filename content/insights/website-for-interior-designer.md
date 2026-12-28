@@ -85,7 +85,7 @@ Most local clients search with phrases like "interior designer in Surat" or "mod
 - Use **clear page titles and headings** that say what you do and where, such as "Home interior designer in Surat" on your services page.
 - Give each project page a **descriptive title and a few lines of text**, so Google understands what the photos show.
 
-For the full search plan, including what we found when we checked who ranks for Surat design searches, see our guide to [interior designer SEO in Surat](/insights/interior-designer-seo-surat).
+For the full search plan, including what we found when we checked who ranks for Surat design searches, see our guide to [interior designer SEO in Surat](/insights/interior-designer-seo-surat). For getting more clients beyond search, see [how to get more clients for interior designers](/insights/how-to-get-more-clients-for-interior-designers).
 
 ## Common mistakes on interior designer websites
 
