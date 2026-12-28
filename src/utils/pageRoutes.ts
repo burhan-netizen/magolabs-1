@@ -70,6 +70,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-caterers': '/industries/caterers',
   'industry-bakeries': '/industries/bakeries',
   'industry-clothing-stores': '/industries/clothing-stores',
+  'industry-optical-shops': '/industries/optical-shops',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',

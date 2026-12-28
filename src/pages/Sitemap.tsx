@@ -77,6 +77,7 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Websites for Caterers and Catering Services', id: 'industry-caterers' as PageId, description: 'Menu pages for weddings, Jain and corporate events, per plate pricing, tasting bookings, FSSAI details and event enquiry forms' },
         { name: 'Websites for Bakeries and Cake Shops', id: 'industry-bakeries' as PageId, description: 'Cake catalogues with eggless and with egg marked, custom cake order forms, delivery areas, FSSAI details and local SEO' },
         { name: 'Websites for Clothing Stores and Boutiques', id: 'industry-clothing-stores' as PageId, description: 'Collection pages with prices and sizes, size guides, bridal trial and video call bookings, online stores and outlet pages' },
+        { name: 'Websites for Optical Shops and Opticians', id: 'industry-optical-shops' as PageId, description: 'Frame and lens pages with honest prices, eye test bookings, contact lens pages, online stores and outlet pages' },
         { name: 'Websites for Consultants', id: 'industry-consultants' as PageId, description: 'Service pages, credentials and consultation booking' },
         { name: 'Sales Pages for Digital Products', id: 'industry-digital-products' as PageId, description: 'Sales pages for coaches, courses and digital products' },
         { name: 'Copywriting', id: 'service-copywriting' as PageId, description: 'Words that make visitors trust you and get in touch' },

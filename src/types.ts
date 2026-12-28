@@ -65,6 +65,7 @@ export type PageId =
   | 'industry-caterers'
   | 'industry-bakeries'
   | 'industry-clothing-stores'
+  | 'industry-optical-shops'
   | 'insights'
   | 'insights-detail'
   | 'contact'

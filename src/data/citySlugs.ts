@@ -20,6 +20,7 @@ export const CITY_SLUGS = [
   'bhavnagar',
   'anand',
   'vapi',
+  'ankleshwar',
 ] as const;
 
 export type CitySlug = (typeof CITY_SLUGS)[number];
@@ -34,5 +35,5 @@ export function isCityPageId(page: string): page is CityPageId {
 /** Display names, kept here (not in cities.ts) so the footer stays light. */
 export const CITY_NAMES: Record<CitySlug, string> = {
   mumbai: 'Mumbai', delhi: 'Delhi', bengaluru: 'Bengaluru', hyderabad: 'Hyderabad', chennai: 'Chennai',
-  kolkata: 'Kolkata', pune: 'Pune', ahmedabad: 'Ahmedabad', morbi: 'Morbi', vadodara: 'Vadodara', rajkot: 'Rajkot', jamnagar: 'Jamnagar', gandhinagar: 'Gandhinagar', bhavnagar: 'Bhavnagar', anand: 'Anand', vapi: 'Vapi',
+  kolkata: 'Kolkata', pune: 'Pune', ahmedabad: 'Ahmedabad', morbi: 'Morbi', vadodara: 'Vadodara', rajkot: 'Rajkot', jamnagar: 'Jamnagar', gandhinagar: 'Gandhinagar', bhavnagar: 'Bhavnagar', anand: 'Anand', vapi: 'Vapi', ankleshwar: 'Ankleshwar',
 };

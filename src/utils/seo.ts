@@ -453,6 +453,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-optical-shops': {
+    title: 'Best Optical Shop Web Design Company in Surat | Mago Labs',
+    description: 'Websites for optical shops and opticians in Surat: frames and lenses with honest prices, eye test bookings, contact lenses, Google profile and SEO.',
+    ogTitle: 'Optical Shop and Optician Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat optical shops and opticians that explain lenses clearly, show real frames and prices and turn a search into an eye test booking.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-clothing-stores': {
     title: 'Best Clothing Store Web Design Company in Surat | Mago Labs',
     description: 'Websites for clothing stores and boutiques in Surat: collections with prices and sizes, bridal trial bookings, online stores, Google profile and SEO.',
