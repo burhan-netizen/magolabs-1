@@ -63,7 +63,7 @@ Only build pages for services your firm genuinely offers, and keep each one fact
 - **Services:** list each service from the table above, with a one-line description.
 - **Business name:** use your real firm name exactly as registered. Adding keywords to the name breaks Google's guidelines and can get the profile suspended.
 - **Photos:** your office front, reception and team help people recognise you when they visit.
-- **Updates:** a short post about a filing deadline or a rule change keeps the profile active and useful.
+- **Updates:** a short post about a filing deadline or a rule change keeps the profile active and useful. Advocates who share offices or referrals with your firm face stricter rules, set out in our guide to [lawyer SEO in Surat](/insights/lawyer-seo-surat).
 
 ## Local SEO for accountants: FAQ
 

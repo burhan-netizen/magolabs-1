@@ -73,7 +73,7 @@ Your Google Business Profile helps local clients find your office. Keep the info
 
 ### 5. Keep the design professional and restrained
 
-A clean, well-organised website signals professionalism without saying "we're the best". Typography, spacing and clarity do the work.
+A clean, well-organised website signals professionalism without saying "we're the best". Typography, spacing and clarity do the work. Advocates work under even stricter limits, and our guide to [lawyer SEO in Surat](/insights/lawyer-seo-surat) shows how a law firm gets found within Rule 36.
 
 ## Compliance checklist for your CA website
 
