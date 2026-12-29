@@ -76,7 +76,7 @@ A coaching website earns its keep when it fills batches. Plan the path from page
 - **Call and WhatsApp buttons visible on mobile**, since most parents browse on their phones. Our guide on [adding a WhatsApp button to your website](/insights/add-whatsapp-button-to-website) explains how.
 - **Batch start dates in plain sight.** "New JEE batch starts 5 January" gives a reason to enquire now, without fake urgency.
 - **A downloadable prospectus** with the same course, fee and refund details as the website, so nothing contradicts.
-- **Fast replies during admission season.** Parents often enquire at three or four institutes in the same evening. The one that replies first with clear information usually gets the visit.
+- **Fast replies during admission season.** Parents often enquire at three or four institutes in the same evening. The one that replies first with clear information usually gets the visit. Our guide on [how to get more students for coaching classes](/insights/how-to-get-more-students-for-coaching-classes) has a demo class follow up plan and WhatsApp scripts.
 
 Enquiry forms collect personal data, often of students under 18. India's Digital Personal Data Protection rules have specific requirements for this, which we cover in our [DPDP Act checklist for small business websites](/insights/dpdp-act-website-checklist-small-business). And if you want to know which pages and ads actually bring admissions, see [how to track website enquiries in Google Analytics](/insights/track-website-enquiries-google-analytics).
 
