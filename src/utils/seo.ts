@@ -453,6 +453,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-electronics-shops': {
+    title: 'Best Electronics Shop Web Design Company in Surat | Mago Labs',
+    description: 'Websites for electronics shops and mobile shops in Surat: real stock and prices, EMI and exchange, used phones, repairs, Google profile and SEO.',
+    ogTitle: 'Electronics Shop and Mobile Shop Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat electronics and mobile shops that show real stock, honest prices and EMI terms and turn an online price check into a store visit.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-optical-shops': {
     title: 'Best Optical Shop Web Design Company in Surat | Mago Labs',
     description: 'Websites for optical shops and opticians in Surat: frames and lenses with honest prices, eye test bookings, contact lenses, Google profile and SEO.',

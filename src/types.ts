@@ -66,6 +66,7 @@ export type PageId =
   | 'industry-bakeries'
   | 'industry-clothing-stores'
   | 'industry-optical-shops'
+  | 'industry-electronics-shops'
   | 'insights'
   | 'insights-detail'
   | 'contact'
