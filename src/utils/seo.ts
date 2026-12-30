@@ -453,6 +453,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-sanitaryware-tiles-dealers': {
+    title: 'Best Tiles Showroom Web Design Company in Surat | Mago Labs',
+    description: 'Websites for sanitaryware dealers and tiles showrooms in Surat: live catalogues, box calculators, brand pages, showroom visits, Google profile and SEO.',
+    ogTitle: 'Sanitaryware Dealer and Tiles Showroom Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat tile and bathware dealers that show what is really on display and turn a search into a showroom visit or a quantity enquiry.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-electronics-shops': {
     title: 'Best Electronics Shop Web Design Company in Surat | Mago Labs',
     description: 'Websites for electronics shops and mobile shops in Surat: real stock and prices, EMI and exchange, used phones, repairs, Google profile and SEO.',

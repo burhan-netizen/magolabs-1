@@ -67,6 +67,7 @@ export type PageId =
   | 'industry-clothing-stores'
   | 'industry-optical-shops'
   | 'industry-electronics-shops'
+  | 'industry-sanitaryware-tiles-dealers'
   | 'insights'
   | 'insights-detail'
   | 'contact'

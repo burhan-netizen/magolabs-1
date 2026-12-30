@@ -72,6 +72,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-clothing-stores': '/industries/clothing-stores',
   'industry-optical-shops': '/industries/optical-shops',
   'industry-electronics-shops': '/industries/electronics-shops',
+  'industry-sanitaryware-tiles-dealers': '/industries/sanitaryware-tiles-dealers',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',

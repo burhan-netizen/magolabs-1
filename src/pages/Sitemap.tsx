@@ -79,6 +79,7 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Websites for Clothing Stores and Boutiques', id: 'industry-clothing-stores' as PageId, description: 'Collection pages with prices and sizes, size guides, bridal trial and video call bookings, online stores and outlet pages' },
         { name: 'Websites for Optical Shops and Opticians', id: 'industry-optical-shops' as PageId, description: 'Frame and lens pages with honest prices, eye test bookings, contact lens pages, online stores and outlet pages' },
         { name: 'Websites for Electronics Shops and Mobile Shops', id: 'industry-electronics-shops' as PageId, description: 'Product catalogues with real prices, used phone sections, EMI and exchange pages, repair bookings and outlet pages' },
+        { name: 'Websites for Sanitaryware Dealers and Tiles Showrooms', id: 'industry-sanitaryware-tiles-dealers' as PageId, description: 'Tile and bath fitting catalogues, box calculators, brand pages, showroom visit bookings and project enquiry forms' },
         { name: 'Websites for Consultants', id: 'industry-consultants' as PageId, description: 'Service pages, credentials and consultation booking' },
         { name: 'Sales Pages for Digital Products', id: 'industry-digital-products' as PageId, description: 'Sales pages for coaches, courses and digital products' },
         { name: 'Copywriting', id: 'service-copywriting' as PageId, description: 'Words that make visitors trust you and get in touch' },
