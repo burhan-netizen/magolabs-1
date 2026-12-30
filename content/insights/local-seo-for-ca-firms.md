@@ -57,6 +57,8 @@ These are the kinds of searches people make when they look for an accountant. Ea
 
 Only build pages for services your firm genuinely offers, and keep each one factual. That suits both Google and the ICAI guidelines.
 
+Our check of [who ranks for Surat tax and GST searches](/insights/tax-consultant-seo-surat) shows which of these searches local firms are winning and which go to directories.
+
 ## Google Business Profile for chartered accountants
 
 - **Primary category:** choose the category that best describes the firm, such as "Chartered accountant" or "Accountant". Add "Tax consultant" as a secondary category if you offer tax work.
