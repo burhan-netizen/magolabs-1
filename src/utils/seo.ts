@@ -462,6 +462,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-food-products': {
+    title: 'Best Food Products Web Design Company in Surat | Mago Labs',
+    description: 'Websites for food products companies and namkeen manufacturers in Surat: product catalogues, FSSAI label details, distributor pages, online stores and SEO.',
+    ogTitle: 'Food Products Company and Namkeen Manufacturer Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat food brands that show every product with its label facts and turn a search into a distributor enquiry, bulk order or online sale.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-electronics-shops': {
     title: 'Best Electronics Shop Web Design Company in Surat | Mago Labs',
     description: 'Websites for electronics shops and mobile shops in Surat: real stock and prices, EMI and exchange, used phones, repairs, Google profile and SEO.',

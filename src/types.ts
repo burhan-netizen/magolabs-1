@@ -68,6 +68,7 @@ export type PageId =
   | 'industry-optical-shops'
   | 'industry-electronics-shops'
   | 'industry-sanitaryware-tiles-dealers'
+  | 'industry-food-products'
   | 'insights'
   | 'insights-detail'
   | 'contact'
