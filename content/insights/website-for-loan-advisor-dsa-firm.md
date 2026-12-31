@@ -56,6 +56,8 @@ Read the full [Centurion Strategic Ventures case study](/work/centurion).
 - Is the copy calm and free of jargon and big promises?
 - Can someone reach you on WhatsApp in one tap?
 
+If you also sell insurance or mutual funds, our guide to [financial advisor SEO in Surat](/insights/financial-advisor-seo-surat) covers what AMFI and IRDAI rules mean for your pages and Google profile.
+
 ## Want a website like this for your firm?
 
 We build [websites for loan advisors and DSA firms](/industries/loan-advisors) and for [consultants and advisory firms](/industries/consultants), designed from a blank canvas around how your clients decide. [Get a free website audit](/contact), or see our [website packages and pricing](/pricing).

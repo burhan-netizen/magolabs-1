@@ -170,6 +170,8 @@ We build every [tax and GST consultant website in Surat](/industries/tax-consult
 
 Directories held 18 of the 50 places in our check, so a free, accurate listing on the big ones is worth keeping: it can send calls, and it is one more place your name, address and phone match. Paying for a premium position is a different question. It buys you a place on their page, among your competitors, for as long as you keep paying. Your own website and your Google profile are the two things you own, and they keep working after the subscription ends. That is why we treat a proper [website design for GST and tax consultants in Surat](/industries/tax-consultants) as the base and directories as extras. Start with those, and judge any paid listing by the calls it brings in, not by its rank.
 
+Insurance agents and mutual fund distributors face the same directory problem, as our guide to [financial advisor SEO in Surat](/insights/financial-advisor-seo-surat) shows.
+
 ## A 90 day tax consultant SEO plan
 
 | When | What to do |
