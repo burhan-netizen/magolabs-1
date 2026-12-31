@@ -102,7 +102,7 @@ If you do not use a booking engine yet, a smaller property can begin with a clea
 
 For a hotel, the best moment is check-out, when the guest has just said the stay was good. A card at the front desk or in the room with a QR code that opens your review form, or a WhatsApp message later that day with the review link, both work. For a banquet hall, ask the family a day or two after the event, when the photos are coming in, and ask the event manager or HR head after a corporate function.
 
-Two rules matter. [Google's review policy](https://support.google.com/contributionpolicy/answer/7400114) does not allow offering a discount, a free upgrade or any reward for a review, and it does not allow reviews of your property written by you or your staff. Reply to every review, the bad ones calmly. Our guide on [how to get more Google reviews](/insights/how-to-get-more-google-reviews) has request and reply scripts you can copy.
+Two rules matter. [Google's review policy](https://support.google.com/contributionpolicy/answer/7400114) does not allow offering a discount, a free upgrade or any reward for a review, and it does not allow reviews of your property written by you or your staff. Reply to every review, the bad ones calmly. Our guide on [how to get more Google reviews](/insights/how-to-get-more-google-reviews) has request and reply scripts you can copy. For enquiry replies, follow ups and filling empty dates, see our guide on [how to get more bookings for a banquet hall](/insights/how-to-get-more-bookings-for-banquet-hall).
 
 ## What should a hotel or banquet hall website have for SEO?
 

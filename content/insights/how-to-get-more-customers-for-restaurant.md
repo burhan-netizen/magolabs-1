@@ -135,7 +135,7 @@ One booking for 25 people at a fixed per plate price can be worth more than a do
 | Family function | Seating for 30 to 100, Jain or pure veg menu | Hall capacity, sample menus, photos of the space set up |
 | Festival and New Year | Special menu, timings, advance booking | A dated page or post you update each season |
 
-Answer party enquiries the same day with the package details in writing. Then follow up once after two days; many families compare three venues and pick the one that made it easy.
+Answer party enquiries the same day with the package details in writing. Then follow up once after two days; many families compare three venues and pick the one that made it easy. If you run a separate banquet hall or party plot, our guide on [how to get more bookings for a banquet hall](/insights/how-to-get-more-bookings-for-banquet-hall) goes further.
 
 ### 6. Turn regulars into direct customers
 
