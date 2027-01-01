@@ -43,7 +43,7 @@ Ask in person when you can, then follow up with the link. A personal "it would r
 
 If you run a restaurant or cafe, our guide to [restaurant SEO in Surat](/insights/restaurant-seo-surat) shows how table reviews fit with your Google profile, menu and website. Our guide on [how to get more customers for a restaurant](/insights/how-to-get-more-customers-for-restaurant) covers replying to reviews, party bookings and filling slow hours.
 
-For salons and spas, our guide to [salon SEO in Surat](/insights/salon-seo-surat) shows when to ask at the counter and why a review discount breaks Google's rules.
+For salons and spas, our guide to [salon SEO in Surat](/insights/salon-seo-surat) shows when to ask at the counter and why a review discount breaks Google's rules. Our guide on [how to get more customers for a salon](/insights/how-to-get-more-customers-for-salon) adds what we found when we counted owner replies on 796 Surat salon reviews.
 
 ## Step 4: Use a short, honest message
 
