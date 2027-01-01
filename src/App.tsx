@@ -111,6 +111,7 @@ function pageComponentFor(page: PageId): LazyPage | null {
     case 'industry-electronics-shops':
     case 'industry-sanitaryware-tiles-dealers':
     case 'industry-food-products':
+    case 'industry-wholesalers':
     case 'industry-real-estate': return IndustryDetail;
     case 'insights': return Insights;
     case 'insights-detail': return InsightDetail;
@@ -351,6 +352,7 @@ function AppContent({ initialPath }: AppProps) {
       case 'industry-electronics-shops':
       case 'industry-sanitaryware-tiles-dealers':
       case 'industry-food-products':
+      case 'industry-wholesalers':
       case 'industry-real-estate':
         return <IndustryDetail industryId={currentPage} onPageChange={handlePageChange} onOpenCaseStudy={handleOpenWork} />;
       case 'insights':

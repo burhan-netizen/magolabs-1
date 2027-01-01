@@ -74,6 +74,7 @@ export const PAGE_TO_PATH: Record<Exclude<PageId, 'not-found' | 'insights-detail
   'industry-electronics-shops': '/industries/electronics-shops',
   'industry-sanitaryware-tiles-dealers': '/industries/sanitaryware-tiles-dealers',
   'industry-food-products': '/industries/food-products',
+  'industry-wholesalers': '/industries/wholesalers',
   insights: '/insights',
   contact: '/contact',
   sitemap: '/sitemap',

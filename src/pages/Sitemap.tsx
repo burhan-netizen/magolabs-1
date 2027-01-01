@@ -81,6 +81,7 @@ export default function Sitemap({ onPageChange }: SitemapProps) {
         { name: 'Websites for Electronics Shops and Mobile Shops', id: 'industry-electronics-shops' as PageId, description: 'Product catalogues with real prices, used phone sections, EMI and exchange pages, repair bookings and outlet pages' },
         { name: 'Websites for Sanitaryware Dealers and Tiles Showrooms', id: 'industry-sanitaryware-tiles-dealers' as PageId, description: 'Tile and bath fitting catalogues, box calculators, brand pages, showroom visit bookings and project enquiry forms' },
         { name: 'Websites for Food Products Companies and Namkeen Manufacturers', id: 'industry-food-products' as PageId, description: 'Product catalogues with label details, distributor pages, bulk and horeca enquiries, online stores and outlet pages' },
+        { name: 'Websites for Wholesalers and Distributors', id: 'industry-wholesalers' as PageId, description: 'Brand catalogues, trade logins and order forms, pages for companies appointing distributors, coverage and delivery pages' },
         { name: 'Websites for Consultants', id: 'industry-consultants' as PageId, description: 'Service pages, credentials and consultation booking' },
         { name: 'Sales Pages for Digital Products', id: 'industry-digital-products' as PageId, description: 'Sales pages for coaches, courses and digital products' },
         { name: 'Copywriting', id: 'service-copywriting' as PageId, description: 'Words that make visitors trust you and get in touch' },

@@ -69,6 +69,7 @@ export type PageId =
   | 'industry-electronics-shops'
   | 'industry-sanitaryware-tiles-dealers'
   | 'industry-food-products'
+  | 'industry-wholesalers'
   | 'insights'
   | 'insights-detail'
   | 'contact'

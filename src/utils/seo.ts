@@ -471,6 +471,15 @@ export const SEO_CONFIG_MAP: Record<PageId, SEOConfig> = {
     ogType: 'website',
     twitterCard: 'summary_large_image'
   },
+  'industry-wholesalers': {
+    title: 'Best Wholesaler Web Design Company in Surat | Mago Labs',
+    description: 'Websites for wholesalers and distributors in Surat: brand catalogues, trade logins, retailer order forms, pages for new principals, and SEO.',
+    ogTitle: 'Wholesaler and Distributor Website Design in Surat | Mago Labs',
+    ogDescription: 'Websites for Surat wholesalers and distributors that make reordering easy for retailers and show companies you can be trusted with their brand.',
+    ogImage: 'https://www.magolabs.in/og-image-web-design.jpg',
+    ogType: 'website',
+    twitterCard: 'summary_large_image'
+  },
   'industry-electronics-shops': {
     title: 'Best Electronics Shop Web Design Company in Surat | Mago Labs',
     description: 'Websites for electronics shops and mobile shops in Surat: real stock and prices, EMI and exchange, used phones, repairs, Google profile and SEO.',
