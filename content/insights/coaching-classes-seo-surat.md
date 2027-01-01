@@ -53,6 +53,8 @@ You will not beat UrbanPro and Allen for "coaching classes in Surat" with a home
 
 The rows lower in the table bring fewer searches each, but the person searching usually has a child in that exact class and is choosing a batch this month.
 
+If your IELTS or PTE classes sit inside a visa or study abroad consultancy, our guide to [immigration consultant SEO in Surat](/insights/immigration-consultant-seo-surat) covers the consultancy side.
+
 ## What should a coaching class website have for SEO?
 
 Parents do not search for "coaching". They search for their child's class, board and subject. Build one page for each course you sell and one page for each branch, and link them to each other. This is the core of SEO for coaching classes.

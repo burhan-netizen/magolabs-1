@@ -24,7 +24,7 @@ Search your business name on Google Maps. If a listing exists, claim it; if not,
 
 ## Step 2: Pick the right primary category
 
-Your primary category is one of the strongest relevance signals. Be specific: "Dental clinic" rather than "Doctor", "Chartered accountant" rather than "Consultant", "Textile mill" or "Saree shop" rather than "Store". Add secondary categories only for things you genuinely do.
+Your primary category is one of the strongest relevance signals. Be specific: "Dental clinic" rather than "Doctor", "Chartered accountant" rather than "Consultant", "Textile mill" or "Saree shop" rather than "Store". Add secondary categories only for things you genuinely do. Our check of Surat visa and study abroad listings in the [immigration consultant SEO guide](/insights/immigration-consultant-seo-surat) found six calling themselves immigration attorneys, a category meant for lawyers.
 
 ## Step 3: Fill in every section
 
