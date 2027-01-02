@@ -106,7 +106,7 @@ Our step by step guide to [ranking on Google Maps in Surat](/insights/how-to-ran
 
 ## How should a gym get more Google reviews?
 
-The best moments are the ones members already talk about: the end of the first week, the first month's progress check, a personal best on the bar, finishing a transformation programme. Google lets every profile [create a review link or QR code](https://support.google.com/business/answer/16816815) to share. Put the QR code at the reception and on the locker room mirror, and send the link on WhatsApp after the first progress check.
+The best moments are the ones members already talk about: the end of the first week, the first month's progress check, a personal best on the bar, finishing a transformation programme. Google lets every profile [create a review link or QR code](https://support.google.com/business/answer/16816815) to share. Put the QR code at the reception and on the locker room mirror, and send the link on WhatsApp after the first progress check. Our guide on [how to get more members for a gym](/insights/how-to-get-more-members-for-gym) covers what to do once those searchers message you, from showing fees to keeping January joiners.
 
 One rule matters more than the rest. On that same page Google says that offering incentives, like free or discounted goods or services, in exchange for reviews is fake engagement and is strictly prohibited. "One extra month free for a 5 star review" breaks it, and so do reviews written by trainers or staff. Reply to every review, the angry ones about crowding or broken machines calmly and with what you fixed. Our guide on [how to get more Google reviews](/insights/how-to-get-more-google-reviews) has request and reply scripts you can copy.
 
