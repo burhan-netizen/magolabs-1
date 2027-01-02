@@ -38,7 +38,7 @@ Your primary category is one of the strongest relevance signals. Be specific: "D
 
 ## Step 4: Add real photos regularly
 
-Photos of your shop front, signboard, interior, team and work help customers recognise you and choose you. Add new photos every month or two instead of uploading everything once.
+Photos of your shop front, signboard, interior, team and work help customers recognise you and choose you. Add new photos every month or two instead of uploading everything once. For installers, photos of real rooftops you have fitted beat stock images, as our [solar company SEO guide](/insights/solar-company-seo-surat) explains.
 
 ## Step 5: Build reviews, steadily and honestly
 

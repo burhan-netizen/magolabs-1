@@ -52,6 +52,8 @@ Read the full [SolWay Energies case study](/work/solway).
 - Is there a clear way to send an enquiry on every page?
 - Does it look as modern as the technology you sell?
 
+Once the site is live, our guide to [solar company SEO in Surat](/insights/solar-company-seo-surat) shows what we found when we checked 70 Surat solar listings and their websites, and how to get found on Google.
+
 ## Want a website like this for your business?
 
 We build [solar company websites](/industries/solar) and websites for [manufacturers and B2B suppliers](/industries/manufacturers), designed from a blank canvas to support your sales team. [Get a free website audit](/contact), or see our [website packages and pricing](/pricing).
